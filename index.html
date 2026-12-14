@@ -637,7 +637,7 @@
 
     <div class="toolbar">
       <div class="filters" id="filters" role="tablist" aria-label="作品分类"></div>
-      <div class="count-pill" id="countPill">共 2 个作品</div>
+      <div class="count-pill" id="countPill">共 3 个作品</div>
     </div>
 
     <main class="grid" id="grid"></main>
@@ -665,6 +665,23 @@
 
   <script>
     const FALLBACK_PROJECTS = [
+      {
+        id: 'arcade-airplane',
+        title: '霓虹天穹 · 苍穹截击',
+        subtitle: 'Neon Sky Arcade',
+        category: '街机射击',
+        badge: '在线可玩',
+        date: '2026',
+        url: 'https://beyond565976.github.io/arcade-airplane-web/',
+        accent: '#38e8ff',
+        description: '轻松解压的赛博云海纵版街机打飞机，单手自动开火、3 系武器进化与 3 大炫酷消弹技能，午休 4 分钟爽快通关晒战报。',
+        highlights: ['赛博云海高清战机', '3系武器进化+三选一', 'EMP/浮游炮/轨道歼星炮', '一键战报卡与同事约战'],
+        controls: '鼠标/触屏单手跟手 · WASD/方向键兼容 · Q/左键 EMP · E/右键浮游炮 · 空格轨道歼星炮',
+        screenshots: [
+          { src: 'assets/covers/ns-sky.jpg', caption: '决战苍穹裁决者：霓虹浮空城云海、双翼巨型母舰与护卫编队' },
+          { src: 'assets/covers/ns-cruiser.jpg', caption: '雷霆巡洋舰突防：主角战机与四架浮游僚机迎战空中重炮舰队' }
+        ]
+      },
       {
         id: 'bottled-tides',
         title: '瓶中漂流',
