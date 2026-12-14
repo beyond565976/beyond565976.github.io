@@ -1,0 +1,70 @@
+[
+  {
+    "id": "bottled-tides",
+    "title": "瓶中漂流",
+    "subtitle": "Bottled Tides",
+    "category": "3D 互动沙盒",
+    "badge": "在线可玩",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/bottled-tides-web/",
+    "accent": "#5dd4c8",
+    "description": "一只盛着微缩海港、灯塔与双桅帆船的吹制玻璃漂流瓶，随海浪在辽阔大洋中自由起航。穿越晴日、疾风、骤雨与闪电暴风雨，伴着跃水海豚、鱼群与海鸥，驶向远方的童话城堡岛。",
+    "highlights": [
+      "吹制玻璃微缩港",
+      "童话城堡岛与旋转木马",
+      "海豚鱼群与海鸥生态",
+      "暴风雨闪电与雨后彩虹"
+    ],
+    "controls": "WASD / 方向键航行 · 拖拽旋转视角 · 滚轮缩放 · 底部切换天气与昼夜",
+    "screenshots": [
+      {
+        "src": "assets/covers/bt-dusk.jpg",
+        "caption": "黄昏全景：吹制玻璃瓶中海港、麻绳火漆挂牌与远方童话城堡"
+      },
+      {
+        "src": "assets/covers/bt-island.jpg",
+        "caption": "抵达潮汐彼岸：双热气球、复古旋转木马、彩旗与暖灯童话城堡"
+      },
+      {
+        "src": "assets/covers/bt-storm.jpg",
+        "caption": "暴风雨与闪电：风切变斜雨幕、翻涌巨浪与瓶内温暖灯火"
+      },
+      {
+        "src": "assets/covers/bt-dolphins.jpg",
+        "caption": "白昼海面生态：伴航跃水海豚群、表层鱼群、海鸥与航标灯浮"
+      }
+    ]
+  },
+  {
+    "id": "xiaobao-world",
+    "title": "小宝成长小世界",
+    "subtitle": "XiaoBao World",
+    "category": "3D 互动沙盒",
+    "badge": "在线可玩",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/xiaobao-world-web/",
+    "accent": "#f6b856",
+    "description": "一座悬浮在云海之间的 Q 版 Low-Poly 梦幻微缩幼儿园沙盘。从彩虹拱门、旋转木马、绕园小火车到小动物乐园与开放教室，支持 24 小时昼夜光影切换与第一人称视角漫游。",
+    "highlights": [
+      "云端浮岛微缩沙盘",
+      "24 小时昼夜实时光影",
+      "旋转木马与绕园小火车",
+      "第一人称「成为小宝」漫游"
+    ],
+    "controls": "左键拖拽旋转 · 右键平移 · 滚轮缩放 · 点击人物互动 · 切换「成为小宝」漫游",
+    "screenshots": [
+      {
+        "src": "assets/covers/xb-day.jpg",
+        "caption": "白昼云端浮岛：彩虹拱门、旋转木马、小火车、热气球与风筝"
+      },
+      {
+        "src": "assets/covers/xb-night.jpg",
+        "caption": "星夜亮灯全景：明月暖灯下的梦幻空中幼儿园与童话游乐场"
+      },
+      {
+        "src": "assets/covers/xb-garden.jpg",
+        "caption": "夜晚庭院近景：旋转木马、小火车轨道、小兔动物栏与锦鲤鸭池"
+      }
+    ]
+  }
+]
