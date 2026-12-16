@@ -94,5 +94,167 @@
         "caption": "夜晚庭院近景：旋转木马、小火车轨道、小兔动物栏与锦鲤鸭池"
       }
     ]
+  },
+  {
+    "id": "cloudloaf",
+    "title": "云上面包屋",
+    "subtitle": "Cloudloaf",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/cloudloaf-web/",
+    "accent": "#edaf68",
+    "description": "在云层上的小面包房揉好面团，送进烤炉，拉动风箱，等第一炉面包出炉。",
+    "highlights": [
+      "揉面烘焙",
+      "云海风车",
+      "昼夜切换"
+    ],
+    "controls": "点揉面台开始，按提示入炉、鼓风、出炉。",
+    "screenshots": [
+      {
+        "src": "assets/covers/cloudloaf-0.jpg",
+        "caption": "云端面包房"
+      },
+      {
+        "src": "assets/covers/cloudloaf-1.jpg",
+        "caption": "刚出炉的面包"
+      }
+    ]
+  },
+  {
+    "id": "fern-teatime",
+    "title": "森林茶会",
+    "subtitle": "Fern Teatime",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/fern-teatime-web/",
+    "accent": "#9abc79",
+    "description": "林间树桩上坐着三位小客人。打开茶罐，提起铜壶，为狐狸、刺猬和小鸟各斟一杯。",
+    "highlights": [
+      "林间茶席",
+      "铜壶冲泡",
+      "动物来客"
+    ],
+    "controls": "依次点茶罐、水壶和客人的茶杯。",
+    "screenshots": [
+      {
+        "src": "assets/covers/fern-teatime-0.jpg",
+        "caption": "朋友们围坐在树桩旁"
+      },
+      {
+        "src": "assets/covers/fern-teatime-1.jpg",
+        "caption": "铜壶斟茶"
+      }
+    ]
+  },
+  {
+    "id": "lantern-cove",
+    "title": "灯湾 · 初版",
+    "subtitle": "Lantern Cove",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/lantern-cove-web/",
+    "accent": "#efa65a",
+    "description": "暮色落下，海湾里还有一条船没有回家。转动视角找到五盏引航灯，为归船照亮水路。",
+    "highlights": [
+      "海湾寻灯",
+      "归船",
+      "初版"
+    ],
+    "controls": "拖动环绕海湾，点击点亮五盏灯。",
+    "screenshots": [
+      {
+        "src": "assets/covers/lantern-cove-0.jpg",
+        "caption": "海湾亮灯"
+      },
+      {
+        "src": "assets/covers/lantern-cove-1.jpg",
+        "caption": "走近灯塔"
+      }
+    ]
+  },
+  {
+    "id": "lantern-cove-v2",
+    "title": "灯湾 · 精修版",
+    "subtitle": "Lantern Cove II",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/lantern-cove-v2-web/",
+    "accent": "#ea9267",
+    "description": "从灯塔绕到石拱岸边，沿着暮色中的水面寻找引航灯。灯光连成一线时，等小船驶回港湾。",
+    "highlights": [
+      "海岸石拱",
+      "灯塔",
+      "归航"
+    ],
+    "controls": "拖动旋转，滚轮缩放，点亮五盏引航灯。",
+    "screenshots": [
+      {
+        "src": "assets/covers/lantern-cove-v2-0.jpg",
+        "caption": "暮色归航"
+      },
+      {
+        "src": "assets/covers/lantern-cove-v2-1.jpg",
+        "caption": "石拱下的水岸"
+      }
+    ]
+  },
+  {
+    "id": "maple-mill",
+    "title": "枫谷磨坊",
+    "subtitle": "Maple Valley Mill",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/maple-mill-web/",
+    "accent": "#e68a54",
+    "description": "秋天的溪谷里藏着一座木磨坊。拉开水闸，沿着引水槽看溪水怎样带动水轮。",
+    "highlights": [
+      "红枫溪谷",
+      "开闸放水",
+      "水轮传动"
+    ],
+    "controls": "点水闸开关水流，拖动旋转查看磨坊背面。",
+    "screenshots": [
+      {
+        "src": "assets/covers/maple-mill-0.jpg",
+        "caption": "开闸后的枫谷"
+      },
+      {
+        "src": "assets/covers/maple-mill-1.jpg",
+        "caption": "水轮与引水槽"
+      }
+    ]
+  },
+  {
+    "id": "rainlight-alley",
+    "title": "雨夜小巷",
+    "subtitle": "Rainlight Alley",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/rainlight-alley-web/",
+    "accent": "#68b8d9",
+    "description": "雨越下越大，小巷尽头还有一家店亮着灯。点亮门口的灯笼，迎接躲雨的小客人。",
+    "highlights": [
+      "雨夜街景",
+      "暖灯小馆",
+      "雨势切换"
+    ],
+    "controls": "点门口灯笼迎客，拖动查看巷子，切换雨量。",
+    "screenshots": [
+      {
+        "src": "assets/covers/rainlight-alley-0.jpg",
+        "caption": "雨中的小巷"
+      },
+      {
+        "src": "assets/covers/rainlight-alley-1.jpg",
+        "caption": "灯下避雨"
+      }
+    ]
   }
 ]
