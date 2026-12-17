@@ -8,9 +8,9 @@
     "date": "2026",
     "url": "https://beyond565976.github.io/arcade-airplane-web/",
     "accent": "#38e8ff",
-    "description": "单手操纵战机，从云海一路突入熔岩工业基地。击破两艘旗舰完成战役，或在无尽模式中反复迎战逐轮增强的敌军。",
+    "description": "单手操纵战机，穿过群岛军港和风暴舰队，深入火山下的机械要塞。挑战两关四场首领战，或在无尽模式迎战逐轮增强的敌军。",
     "highlights": [
-      "云海与熔岩双关战役",
+      "十段场景与四场首领战",
       "无尽循环与三系武器进化",
       "EMP/浮游炮/轨道歼星炮",
       "一键战报卡与同事约战"
@@ -19,15 +19,15 @@
     "screenshots": [
       {
         "src": "assets/covers/arcade-airplane-0.jpg",
-        "caption": "喷火战机封锁航道，横移避开烈焰"
+        "caption": "风暴云海，迎战天穹母舰「苍穹裁决者」"
       },
       {
         "src": "assets/covers/arcade-airplane-1.jpg",
-        "caption": "云海突防，等离子主炮与四架僚机齐射"
+        "caption": "冶炼区，避开「熔铁处刑者」的双臂火焰"
       },
       {
         "src": "assets/covers/arcade-airplane-2.jpg",
-        "caption": "熔炉要塞「赤焰熔心」引爆熔池"
+        "caption": "反应炉核心，「赤焰熔心」横扫航道"
       }
     ]
   },
