@@ -283,5 +283,32 @@
         "caption": "橱窗里的暖光"
       }
     ]
+  },
+  {
+    "id": "mirrortide",
+    "title": "镜海星仪",
+    "subtitle": "Mirrortide",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/mirrortide-web/",
+    "accent": "#5ef4eb",
+    "description": "化身星光鳐掠过倒映星月与极光的天空之镜海面，翼尖划出荧光涟漪，穿越五座大理石与鎏金黄铜古星门，唤醒极光星仪圣塔与群鳐巡游。",
+    "highlights": [
+      "实时镜面海反射",
+      "极光星仪圣塔",
+      "贴水掠光滑翔"
+    ],
+    "controls": "移动鼠标或 WASD 引导星光鳐，Space / 左键星光疾驰，E / 右键潮汐共鸣，C 切换环绕观景。",
+    "screenshots": [
+      {
+        "src": "assets/covers/mirrortide-0.jpg",
+        "caption": "暮光镜海与星光鳐"
+      },
+      {
+        "src": "assets/covers/mirrortide-1.jpg",
+        "caption": "五星归塔 · 极光共鸣"
+      }
+    ]
   }
 ]
