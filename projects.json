@@ -310,5 +310,32 @@
         "caption": "五星归塔 · 极光共鸣"
       }
     ]
+  },
+  {
+    "id": "sunwake",
+    "title": "逐日",
+    "subtitle": "Sunwake",
+    "category": "3D 飞行街机",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/sunwake-web/",
+    "accent": "#f69540",
+    "description": "化身朱雀，掠过霞海与千盏天灯，穿越云端山门。在 24 道日环中点亮至少 16 道，带领群鸟迎回太阳。",
+    "highlights": [
+      "水上飞行",
+      "日蚀灯海",
+      "圆心连击"
+    ],
+    "controls": "移动鼠标、按左右键或单指横滑，穿过日环。Esc 暂停，M 切换声音。",
+    "screenshots": [
+      {
+        "src": "assets/covers/sunwake-0.jpg",
+        "caption": "朱雀初啼，霞海启程"
+      },
+      {
+        "src": "assets/covers/sunwake-1.jpg",
+        "caption": "日蚀之下，星灯升空"
+      }
+    ]
   }
 ]
