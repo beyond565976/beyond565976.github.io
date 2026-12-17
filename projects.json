@@ -8,22 +8,26 @@
     "date": "2026",
     "url": "https://beyond565976.github.io/arcade-airplane-web/",
     "accent": "#38e8ff",
-    "description": "轻松解压的赛博云海纵版街机打飞机，单手自动开火、3 系武器进化与 3 大炫酷消弹技能，午休 4 分钟爽快通关晒战报。",
+    "description": "单手操纵战机，从云海一路突入熔岩工业基地。击破两艘旗舰完成战役，或在无尽模式中反复迎战逐轮增强的敌军。",
     "highlights": [
-      "赛博云海高清战机",
-      "3系武器进化+三选一",
+      "云海与熔岩双关战役",
+      "无尽循环与三系武器进化",
       "EMP/浮游炮/轨道歼星炮",
       "一键战报卡与同事约战"
     ],
     "controls": "鼠标/触屏单手跟手 · WASD/方向键兼容 · Q/左键 EMP · E/右键浮游炮 · 空格轨道歼星炮",
     "screenshots": [
       {
-        "src": "assets/covers/ns-sky.jpg",
-        "caption": "决战苍穹裁决者：霓虹浮空城云海、双翼巨型母舰与护卫编队"
+        "src": "assets/covers/arcade-airplane-0.jpg",
+        "caption": "熔炉要塞「赤焰熔心」交替封锁航道"
       },
       {
-        "src": "assets/covers/ns-cruiser.jpg",
-        "caption": "雷霆巡洋舰突防：主角战机与四架浮游僚机迎战空中重炮舰队"
+        "src": "assets/covers/arcade-airplane-1.jpg",
+        "caption": "云海突防，迎击侦察机编队"
+      },
+      {
+        "src": "assets/covers/arcade-airplane-2.jpg",
+        "caption": "赤翼与双管炮艇交叉齐射"
       }
     ]
   },
