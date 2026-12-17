@@ -337,5 +337,32 @@
         "caption": "日蚀之下，星灯升空"
       }
     ]
+  },
+  {
+    "id": "event-horizon",
+    "title": "视界",
+    "subtitle": "Event Horizon",
+    "category": "3D 飞行街机",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/event-horizon-web/",
+    "accent": "#ff9a4a",
+    "description": "驾驶玻璃翼的流萤，贴着实时光线追踪的黑洞采集星烬。离它越近，光越多，故乡的时间也走得越快。",
+    "highlights": [
+      "测地线光线追踪",
+      "时间膨胀取舍",
+      "坠入视界"
+    ],
+    "controls": "鼠标、WASD 或手指拖动。向左靠近黑洞，向右远离。",
+    "screenshots": [
+      {
+        "src": "assets/covers/event-horizon-0.jpg",
+        "caption": "飞掠吸积盘"
+      },
+      {
+        "src": "assets/covers/event-horizon-1.jpg",
+        "caption": "阴影中的标题"
+      }
+    ]
   }
 ]
