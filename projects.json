@@ -364,5 +364,167 @@
         "caption": "阴影中的标题"
       }
     ]
+  },
+  {
+    "id": "furpeak",
+    "title": "毛茸山",
+    "subtitle": "Furpeak",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/furpeak-web/",
+    "accent": "#ec9148",
+    "description": "替熟睡的山兽梳出一条小径，带背包客穿过绒毛和帐篷，去看耳尖晃动的吊桥。",
+    "highlights": [
+      "梳毛开路",
+      "逆毛扎营",
+      "耳尖吊桥"
+    ],
+    "controls": "在山背向右拖动梳毛，向左拖动起浪。拖空白环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/furpeak-0.jpg",
+        "caption": "睡在花丛里的毛茸山"
+      },
+      {
+        "src": "assets/covers/furpeak-1.jpg",
+        "caption": "山背上的梳痕和营地"
+      }
+    ]
+  },
+  {
+    "id": "drum-parade",
+    "title": "鼓楼游行",
+    "subtitle": "Drum Parade",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/drum-parade-web/",
+    "accent": "#d79047",
+    "description": "木鼓转过小镇，金顶拨响铜簧。挪一座塔改写旋律，和倒挂街上的居民一起游行。",
+    "highlights": [
+      "塔尖拨簧",
+      "移塔合奏",
+      "倒挂游行"
+    ],
+    "controls": "首次轻触开启声音，拖金顶塔换拍，点两座不同音的塔合奏。拖空白环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/drum-parade-0.jpg",
+        "caption": "会奏乐的木鼓小镇"
+      },
+      {
+        "src": "assets/covers/drum-parade-1.jpg",
+        "caption": "两座塔同拍拨响铜簧"
+      }
+    ]
+  },
+  {
+    "id": "foldtown",
+    "title": "折页小城",
+    "subtitle": "Foldtown",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/foldtown-web/",
+    "accent": "#d9644f",
+    "description": "一本半开的立体书里住着一条街。合上书页，纸猫从阳台跳到对面；展平成广场，绷直的晾衣绳送邮差滑过去。",
+    "highlights": [
+      "书页连续开合",
+      "猫过街与走绳邮差",
+      "楼背老鼠搬家"
+    ],
+    "controls": "拖书页或纸楼改变开合，拖桌面转视角，滚轮缩放，点窗户开关灯。",
+    "screenshots": [
+      {
+        "src": "assets/covers/foldtown-0.jpg",
+        "caption": "半开的纸楼小街"
+      },
+      {
+        "src": "assets/covers/foldtown-1.jpg",
+        "caption": "展成广场，邮差上绳"
+      }
+    ]
+  },
+  {
+    "id": "quilt-hills",
+    "title": "被窝山脉",
+    "subtitle": "Quilt Hills",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/quilt-hills-web/",
+    "accent": "#c8503c",
+    "description": "拼布被是一片会呼吸的山。捏起布面堆出山脊，纽扣小巴就得绕路或顺坡滑行；揪得太猛，床下的猫会扑上来。",
+    "highlights": [
+      "捏布成山",
+      "小巴沿缝线改道",
+      "猫扑与床沿寻车"
+    ],
+    "controls": "捏住被面往上提，慢提成缓坡，猛揪引来猫。掀右下被角找失踪小巴，拖回缝线。拖空处转视角，滚轮缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/quilt-hills-0.jpg",
+        "caption": "缝线上的纽扣小巴"
+      },
+      {
+        "src": "assets/covers/quilt-hills-1.jpg",
+        "caption": "掀开被角，猫爪和失踪的小巴"
+      }
+    ]
+  },
+  {
+    "id": "silk-wind",
+    "title": "染风竹架",
+    "subtitle": "Silk Wind",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/silk-wind-web/",
+    "accent": "#3c8c6e",
+    "description": "在山涧染坊拖动竹架滑轮控制垂绸浸深与提速，关挡风板静风匀染渐变，开风快提借蓝湿绸轻触黄绸染绿，绕到逆光背面观赏叠透隐纹。",
+    "highlights": [
+      "织物风摆与经纬晕染",
+      "快提借风接触染绿",
+      "逆光叠透隐藏纹样"
+    ],
+    "controls": "左键拖滑轮控浸深与提速，点挡风板切风势，拖拽空白处旋转视角。",
+    "screenshots": [
+      {
+        "src": "assets/covers/silk-wind-0.jpg",
+        "caption": "山涧染坊全景"
+      },
+      {
+        "src": "assets/covers/silk-wind-1.jpg",
+        "caption": "逆光叠透隐纹与青绿染迹"
+      }
+    ]
+  },
+  {
+    "id": "prism-bower",
+    "title": "棱镜花亭",
+    "subtitle": "Prism Bower",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/prism-bower-web/",
+    "accent": "#86a8ff",
+    "description": "在精致的黑铁八角玻璃花亭中拨转中央棱镜，引导随日光缓移的彩斑催开花苞、唤醒夜光菇，开百叶用白光卷苔，并借背面暗镜二次折光照开石缝秘花。",
+    "highlights": [
+      "棱镜分光与真实光路落点",
+      "红光催花与蓝光醒菇",
+      "百叶白光卷苔与暗镜二次折光"
+    ],
+    "controls": "左键左右拨转中央棱镜引彩斑，点百叶拉环开关白光，拖拽空白处旋转视角。",
+    "screenshots": [
+      {
+        "src": "assets/covers/prism-bower-0.jpg",
+        "caption": "黑铁八角玻璃花亭全景"
+      },
+      {
+        "src": "assets/covers/prism-bower-1.jpg",
+        "caption": "暗镜二次折光唤醒石缝秘花"
+      }
+    ]
   }
 ]
