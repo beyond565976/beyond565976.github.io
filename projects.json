@@ -8,7 +8,7 @@
     "date": "2026",
     "url": "https://beyond565976.github.io/arcade-airplane-web/",
     "accent": "#38e8ff",
-    "description": "单手操纵战机，穿过云海与熔炉，在沙海上空引导敌方轨道炮击穿装甲列车。挑战三关六场首领战，或在无尽模式迎战逐轮增强的敌军。",
+    "description": "单手操纵战机，从云海飞越沙海，穿过圣甲虫潮，引导太阳炮打破神鹰装甲，再突入熔炉。挑战三关六场首领战，或在无尽模式迎战逐轮增强的敌军。",
     "highlights": [
       "24 段场景与 6 场首领战",
       "无尽循环与三系武器进化",
@@ -23,7 +23,7 @@
       },
       {
         "src": "assets/covers/arcade-airplane-1.jpg",
-        "caption": "夜幕发射场，迎战三轨发射台「长夜号」"
+        "caption": "沙海遗迹，在太阳神祭坛迎战金翼神鹰"
       },
       {
         "src": "assets/covers/arcade-airplane-2.jpg",
