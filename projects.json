@@ -858,5 +858,32 @@
         "caption": "尾椎下的秘密"
       }
     ]
+  },
+  {
+    "id": "train-diner",
+    "title": "小火车餐车",
+    "subtitle": "Train Diner",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/train-diner-web/",
+    "accent": "#087970",
+    "description": "给小熊煎个蛋，或给小鸭切几颗草莓。早餐吃完，火车就开往雪山或海边。",
+    "highlights": [
+      "现做早餐",
+      "推车送餐",
+      "沿途风景"
+    ],
+    "controls": "点站台上的客人，照着气泡做早餐，再把餐盘放上推车送到桌边。",
+    "screenshots": [
+      {
+        "src": "assets/covers/train-diner-0.jpg",
+        "caption": "小熊和小鸭在站台等车"
+      },
+      {
+        "src": "assets/covers/train-diner-1.jpg",
+        "caption": "海边到站，车窗挂上了贝壳"
+      }
+    ]
   }
 ]
