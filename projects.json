@@ -696,5 +696,32 @@
         "caption": "雨雪相遇，搬进冰晶花园"
       }
     ]
+  },
+  {
+    "id": "noon-shade",
+    "title": "猫咪借影",
+    "subtitle": "Noon Shade",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/noon-shade-web/",
+    "accent": "#f44329",
+    "description": "正午的石阶晒得烫爪子。沿着钢索挪动花布篷，给橘猫搭一条通往鱼摊或钟楼的阴凉小路。",
+    "highlights": [
+      "布篷借影",
+      "猫咪敲钟",
+      "背街猫窝"
+    ],
+    "controls": "拖动猫爪布篷，拖空白处转动小城，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/noon-shade-0.jpg",
+        "caption": "烈日下等着过街的橘猫"
+      },
+      {
+        "src": "assets/covers/noon-shade-1.jpg",
+        "caption": "穿过斜斜的篷影，敲响钟楼的金钟"
+      }
+    ]
   }
 ]
