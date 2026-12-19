@@ -966,5 +966,32 @@
         "caption": "番茄、南瓜和蓝莓一起成熟了"
       }
     ]
+  },
+  {
+    "id": "lacquer-sushi",
+    "title": "回转寿司屋",
+    "subtitle": "Lacquer Sushi",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/lacquer-sushi-web/",
+    "accent": "#e65c35",
+    "description": "把做好的寿司送上转台。三文鱼让金鱼游进漆画，黄瓜卷让竹子长出来，玉子烧让月亮更圆。",
+    "highlights": [
+      "手捏寿司",
+      "回转送餐",
+      "会变的漆画"
+    ],
+    "controls": "看小木旗选食材，洗净切片，盛饭压成团，盖上切片，再点盘子送上转台。",
+    "screenshots": [
+      {
+        "src": "assets/covers/lacquer-sushi-0.jpg",
+        "caption": "月牙下的寿司屋"
+      },
+      {
+        "src": "assets/covers/lacquer-sushi-1.jpg",
+        "caption": "三盘寿司添了金鱼、翠竹和月光"
+      }
+    ]
   }
 ]
