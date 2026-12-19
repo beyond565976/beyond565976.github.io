@@ -885,5 +885,32 @@
         "caption": "海边到站，车窗挂上了贝壳"
       }
     ]
+  },
+  {
+    "id": "dusk-canteen",
+    "title": "楼下食堂",
+    "subtitle": "Dusk Canteen",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/dusk-canteen-web/",
+    "accent": "#f9bc59",
+    "description": "在楼下做碗热饭，拉绳把吊篮送上楼。邻居吃饱了，屋里就亮起灯，琴声也跟着响起来。",
+    "highlights": [
+      "两种晚饭",
+      "吊篮送餐",
+      "点亮三户人家"
+    ],
+    "controls": "点番茄或玉米，洗切下锅或送进微波炉。把饭放进吊篮，点圆环选楼层，再点邻居送餐。",
+    "screenshots": [
+      {
+        "src": "assets/covers/dusk-canteen-0.jpg",
+        "caption": "晚饭时间到了"
+      },
+      {
+        "src": "assets/covers/dusk-canteen-1.jpg",
+        "caption": "三户灯都亮了，花藤爬上楼"
+      }
+    ]
   }
 ]
