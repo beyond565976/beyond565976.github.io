@@ -939,5 +939,32 @@
         "caption": "小鱼顶着帆船游过水池"
       }
     ]
+  },
+  {
+    "id": "tomato-glasshouse",
+    "title": "番茄玻璃房",
+    "subtitle": "Tomato Glasshouse",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/tomato-glasshouse-web/",
+    "accent": "#f34a29",
+    "description": "在玻璃房里种番茄、南瓜和蓝莓。种什么，屋顶就垂下什么，摘下来还能烤成披萨。",
+    "highlights": [
+      "三种作物",
+      "屋顶果藤",
+      "现烤披萨"
+    ],
+    "controls": "把种子包和水壶依次拖到花池。摘下果子洗净切片，抹酱、铺料，再送进烤箱。",
+    "screenshots": [
+      {
+        "src": "assets/covers/tomato-glasshouse-0.jpg",
+        "caption": "小猫在玻璃房里等披萨"
+      },
+      {
+        "src": "assets/covers/tomato-glasshouse-1.jpg",
+        "caption": "番茄、南瓜和蓝莓一起成熟了"
+      }
+    ]
   }
 ]
