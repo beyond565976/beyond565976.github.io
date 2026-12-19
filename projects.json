@@ -912,5 +912,32 @@
         "caption": "三户灯都亮了，花藤爬上楼"
       }
     ]
+  },
+  {
+    "id": "plate-tales",
+    "title": "碗里的画",
+    "subtitle": "Plate Tales",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/plate-tales-web/",
+    "accent": "#2abdc4",
+    "description": "把橘猫递来的盘子洗干净，画里的小鱼就会跳进水池。再洗一只帆船盘，看小鱼顶着船游。",
+    "highlights": [
+      "手洗或机洗",
+      "小鱼顶船",
+      "花藤鸟窝"
+    ],
+    "controls": "把盘子拖到水池里搓洗，或拖进洗碗机。洗净后放上木架，切好草莓端给橘猫。",
+    "screenshots": [
+      {
+        "src": "assets/covers/plate-tales-0.jpg",
+        "caption": "橘猫递来一只小鱼盘"
+      },
+      {
+        "src": "assets/covers/plate-tales-1.jpg",
+        "caption": "小鱼顶着帆船游过水池"
+      }
+    ]
   }
 ]
