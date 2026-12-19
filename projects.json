@@ -588,5 +588,32 @@
         "caption": "截钩重甲头目满圈扫桥"
       }
     ]
+  },
+  {
+    "id": "drawer-haven",
+    "title": "百屉药铺",
+    "subtitle": "Drawer Haven",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/drawer-haven-web/",
+    "accent": "#4d8fa3",
+    "description": "老药柜里，蜂房隔着木梯望向晒参台。挪一挪木屉，让提灯人换条上山路，再绕到柜后逛一回灯街。",
+    "highlights": [
+      "错屉搭梯",
+      "檐下生景",
+      "柜后灯街"
+    ],
+    "controls": "轻点逐档或上下拖铜环收放木屉，拖空处环看，滚轮推近，背街可点茶炉沸茶。",
+    "screenshots": [
+      {
+        "src": "assets/covers/drawer-haven-0.jpg",
+        "caption": "蜂房旁的登顶木梯"
+      },
+      {
+        "src": "assets/covers/drawer-haven-1.jpg",
+        "caption": "柜后的灯街"
+      }
+    ]
   }
 ]
