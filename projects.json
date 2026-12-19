@@ -777,5 +777,32 @@
         "caption": "锁定头目，双向蹬踏"
       }
     ]
+  },
+  {
+    "id": "wall-riders",
+    "title": "飞墙马戏团",
+    "subtitle": "Wall Riders",
+    "category": "街机竞速",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/wall-riders-web/",
+    "accent": "#ed5735",
+    "description": "红盔小熊骑上复古摩托，在马戏木桶里飞驰。抢高度、跃缺口，挑战狮王与犀牛！",
+    "highlights": [
+      "一键飞墙",
+      "诱敌出界",
+      "双首领压轴"
+    ],
+    "controls": "按住屏幕、鼠标或空格爬高，松开俯冲。交会时从高处踩翻对手。",
+    "screenshots": [
+      {
+        "src": "assets/covers/wall-riders-0.jpg",
+        "caption": "小熊登场"
+      },
+      {
+        "src": "assets/covers/wall-riders-1.jpg",
+        "caption": "金环飞车"
+      }
+    ]
   }
 ]
