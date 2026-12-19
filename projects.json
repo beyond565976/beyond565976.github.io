@@ -669,5 +669,32 @@
         "caption": "露水唤醒花苞"
       }
     ]
+  },
+  {
+    "id": "foam-rooms",
+    "title": "泡泡公寓",
+    "subtitle": "Foam Rooms",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/foam-rooms-web/",
+    "accent": "#f2789c",
+    "description": "白瓷浴盆里挤满了天气泡泡。戳开隔墙，让松林的雪落进蘑菇雨里，看小绒球搬进冰晶花园。",
+    "highlights": [
+      "虹彩泡膜",
+      "混合天气",
+      "绒球搬家"
+    ],
+    "controls": "拖泡泡靠近，点隔墙上的星星合并，点外壁戳破。拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/foam-rooms-0.jpg",
+        "caption": "一盆天气小屋"
+      },
+      {
+        "src": "assets/covers/foam-rooms-1.jpg",
+        "caption": "雨雪相遇，搬进冰晶花园"
+      }
+    ]
   }
 ]
