@@ -750,5 +750,32 @@
         "caption": "刀痕接合，整块冰面断裂下沉"
       }
     ]
+  },
+  {
+    "id": "freefall-kick",
+    "title": "万米拆机",
+    "subtitle": "Freefall Kick",
+    "category": "街机动作",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/freefall-kick-web/",
+    "accent": "#ff953d",
+    "description": "货机在万米高空解体了！踢飞箱子，用钢琴借力，从三只浣熊头目手里抢回伞包零件。",
+    "highlights": [
+      "双向蹬踏",
+      "云海穿越",
+      "极限开伞"
+    ],
+    "controls": "按住亮边物体拖动，松手蹬出。黄线是物体，蓝线是自己。瞄准头目等绿圈，集齐三件点开伞。",
+    "screenshots": [
+      {
+        "src": "assets/covers/freefall-kick-0.jpg",
+        "caption": "机身断裂，迎风起跳"
+      },
+      {
+        "src": "assets/covers/freefall-kick-1.jpg",
+        "caption": "锁定头目，双向蹬踏"
+      }
+    ]
   }
 ]
