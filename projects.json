@@ -561,5 +561,32 @@
         "caption": "星夜小厨房"
       }
     ]
+  },
+  {
+    "id": "meteor-flail",
+    "title": "流星链锤",
+    "subtitle": "Meteor Flail",
+    "category": "街机动作",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/meteor-flail-web/",
+    "accent": "#ef711e",
+    "description": "雨夜高架上迎战四面扑来的机械猎犬群，短链急转护体，长链钩犬抡成重锤，迎面截钩冲锋重甲头目连同路障一起扫下深渊。",
+    "highlights": [
+      "短链护体与长链横扫",
+      "钩犬抡圈切线砸飞",
+      "借势截钩重甲扫桥"
+    ],
+    "controls": "手机单指或鼠标左键按住拖指绕圈甩链，钩住敌犬或冲锋头目后抡圆松手砸飞；桌面支持 WASD 辅助走位、Esc/P 暂停。",
+    "screenshots": [
+      {
+        "src": "assets/covers/meteor-flail-0.jpg",
+        "caption": "雨夜高架首屏对峙"
+      },
+      {
+        "src": "assets/covers/meteor-flail-1.jpg",
+        "caption": "截钩重甲头目满圈扫桥"
+      }
+    ]
   }
 ]
