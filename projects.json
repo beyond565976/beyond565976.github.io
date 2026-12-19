@@ -723,5 +723,32 @@
         "caption": "穿过斜斜的篷影，敲响钟楼的金钟"
       }
     ]
+  },
+  {
+    "id": "ice-breaker",
+    "title": "红围巾裂冰",
+    "subtitle": "Ice Breaker",
+    "category": "冰上街机",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/ice-breaker-web/",
+    "accent": "#28ccec",
+    "description": "极光下，小雪狐甩开红围巾，用冰刀画圈切开湖面，让黑甲雪怪扑通落水。",
+    "highlights": [
+      "冰刀合圈",
+      "借洞切冰",
+      "薄冰诱骑"
+    ],
+    "controls": "单指或鼠标相对拖动，也可用方向键或 WASD 滑行。圈住雪怪，撑过三波后单独圈住统帅和金圈。",
+    "screenshots": [
+      {
+        "src": "assets/covers/ice-breaker-0.jpg",
+        "caption": "红围巾与极光冰湖"
+      },
+      {
+        "src": "assets/covers/ice-breaker-1.jpg",
+        "caption": "刀痕接合，整块冰面断裂下沉"
+      }
+    ]
   }
 ]
