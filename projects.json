@@ -617,6 +617,33 @@
     ]
   },
   {
+    "id": "jelly-dive",
+    "title": "果冻跳水俱乐部",
+    "subtitle": "Jelly Dive",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/jelly-dive-web/",
+    "accent": "#ff4661",
+    "description": "在浮动的浅海跳水馆压一压大果冻，看小企鹅连跳、翻跟头、掀翻浮排，再坐着气泡回到跳台。",
+    "highlights": [
+      "果冻连跳",
+      "企鹅跳水",
+      "气泡升降梯"
+    ],
+    "controls": "下拉果冻弹跳，点球弹起，长按企鹅让它落水。点海面逗鱼，拖空白转动，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/jelly-dive-0.jpg",
+        "caption": "浅海果冻蹦床和小鲸鲨"
+      },
+      {
+        "src": "assets/covers/jelly-dive-1.jpg",
+        "caption": "夏日阳光下的果冻跳台"
+      }
+    ]
+  },
+  {
     "id": "dew-post",
     "title": "露珠快递",
     "subtitle": "Dew Post",
