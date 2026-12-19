@@ -804,5 +804,32 @@
         "caption": "金环飞车"
       }
     ]
+  },
+  {
+    "id": "downhill-riot",
+    "title": "白崖速降",
+    "subtitle": "Downhill Riot",
+    "category": "街机竞速",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/downhill-riot-web/",
+    "accent": "#cdff38",
+    "description": "骑着酸橙绿长板沿海崖飞驰。跟住对手借风，在弯心横板漂移，甩开扫尾的冰淇淋车。",
+    "highlights": [
+      "白崖海岸",
+      "尾流超车",
+      "反向漂移"
+    ],
+    "controls": "左右拖动或按方向键转向。右弯先左后右，左弯先右后左。",
+    "screenshots": [
+      {
+        "src": "assets/covers/downhill-riot-0.jpg",
+        "caption": "白猫的海崖挑战"
+      },
+      {
+        "src": "assets/covers/downhill-riot-1.jpg",
+        "caption": "借风漂移，切进内线"
+      }
+    ]
   }
 ]
