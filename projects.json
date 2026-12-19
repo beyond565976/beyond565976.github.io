@@ -530,5 +530,36 @@
         "caption": "暗镜二次折光唤醒石缝秘花"
       }
     ]
+  },
+  {
+    "id": "bunny-cloud-kitchen",
+    "title": "小宝的云朵厨房",
+    "subtitle": "Bunny Cloud Kitchen",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/bunny-cloud-kitchen-web/",
+    "accent": "#ef8057",
+    "description": "在云海边的玩具厨房洗菜、煮汤，把面团捏成兔子，烤好后和窗边的小兔分享。",
+    "highlights": [
+      "旋转玩具屋",
+      "烤兔子面包",
+      "喂小兔"
+    ],
+    "controls": "拖空白处旋转，双指或滚轮缩放，点右侧图标切换近景。点食材，再点砧板切菜。把菜拖进锅或铺到面团上，点烤箱装盘，再点开烤，叮响后取出喂小兔。",
+    "screenshots": [
+      {
+        "src": "assets/covers/bunny-cloud-kitchen-0.jpg",
+        "caption": "云海边的玩具厨房"
+      },
+      {
+        "src": "assets/covers/bunny-cloud-kitchen-1.jpg",
+        "caption": "小兔的午餐"
+      },
+      {
+        "src": "assets/covers/bunny-cloud-kitchen-2.jpg",
+        "caption": "星夜小厨房"
+      }
+    ]
   }
 ]
