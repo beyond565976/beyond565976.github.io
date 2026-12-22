@@ -101,17 +101,17 @@ function snippet(text){
 function toolDetail(x){
   const why=`<h2>${x.question}</h2><p>${x.body}</p><p>${x.use}</p>`
   if(x.id!=='project-memory')return why+`<h2>用虚构的队列命令试一试</h2>${snippet(x.sample)}
-    <p>示例文件与安装说明都在 ${ext('https://github.com/beyond565976/feature-skills','feature-skills','more')}，两个 Skill 可以分别安装。</p>
+    <p>示例文件与安装说明都在 ${ext('https://github.com/beyond565976/feature-skills/blob/main/README.zh-CN.md','feature-skills','more')}，两个 Skill 可以分别安装。</p>
     <div class="buttons">${ext(x.url,'查看源代码')}${ext(x.example,'完整示例','soft')}</div>`
-  return `<div class="buttons">${ext(x.url,icon('github')+' 查看安装说明')}${ext(x.url+'/blob/main/examples/MEMORY.md','记忆示例','soft')}</div><img class="wide" alt="装着项目经验的蓝色卡片盒" src="assets/memory.webp">${why}
+  return `<div class="buttons">${ext(x.url+'/blob/main/README.zh-CN.md',icon('github')+' 查看安装说明')}${ext(x.url+'/blob/main/examples/MEMORY.md','记忆示例','soft')}</div><img class="wide" alt="装着项目经验的蓝色卡片盒" src="assets/memory.webp">${why}
     <h2>一条经验怎么留下来？</h2><ol>
-    <li><b>收集候选。</b>会话结束时，Hook 收下值得保留的发现。候选暂时不会影响下一次回答。</li>
+    <li><b>收集候选。</b>助手在回复末尾提议值得保留的发现，Hook 把它收进候选队列。候选暂时不会影响下一次回答。</li>
     <li><b>整理记忆。</b>整理程序判断哪些值得留下，合并重复经验，更新项目的 Markdown 文件。使用模型整理时，选中的内容会交给配置的 CLI 处理。</li>
     <li><b>按需找回。</b>下一次提问时，在本地检索正式记忆，只带回和当前任务有关的部分。这一步不调用模型。</li></ol>
     <h2>用 Codex 写代码，也可以用其他工具整理吗？</h2>
-    <p>可以。比如在 Codex 里工作，等积累了一批候选，再交给 Antigravity 整理。整理也可以选择 Codex、WorkBuddy Code 的 <code>codebuddy</code> 或 Claude Code。</p>
+    <p>可以。比如在 Codex 里工作，等积累了一批候选，再交给 Antigravity 整理。整理也可以选择 Codex 或 Claude Code。</p>
     <p>默认不会自动调用整理工具。你可以手动运行，或者为一个可信项目配置定时检查。整理前请先确认候选经验和相关记忆可以交给所选服务。</p>
-    <aside>支持 macOS 和 Linux。安装后需要在指定的 Git 项目里启用。WorkBuddy 桌面端 Hook 仍为实验性支持。</aside>${jump('rules',notes[0].title)}<br>${jump('memory-art','查看封面插画提示词')}`
+    <aside>支持 Codex、Claude Code 和 Google Antigravity，可在 macOS 和 Linux 上使用。安装后需要在指定的 Git 项目里启用。</aside>${jump('rules',notes[0].title)}<br>${jump('memory-art','查看封面插画提示词')}`
 }
 function gameDetail(x){
   return `<div class="buttons">${ext(x.url,'立即玩')}<button class="soft" id="copy-game">${icon('copy')}复制游戏链接</button></div>

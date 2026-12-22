@@ -6,9 +6,9 @@ export const tools = [
   {id:'feature-map',name:'Feature Map',tag:'开源 Skill',icon:'map',desc:'把分散在多次提交里的改动，按功能入口整理成地图。',title:'隔了两周，哪里还在处理旧任务？',
    body:'“只看待办时混进了旧任务。”收到这样的反馈，按时间翻提交往往要绕一圈。我更想从用户碰到问题的那个入口出发，先找到过滤逻辑。',
    use:'给出提交范围，按功能查到入口、实现和已知问题。有定稿时还可以对照当初的决定，看代码走到了哪里、为什么有差异。',sample:'$feature-map 为「队列待办」生成改动地图，范围是 HEAD~2..HEAD。请参考需求文档 examples/queue-request.txt，标出和定稿不同的地方。'},
-  {id:'project-memory',name:'Project Memory',tag:'开源工具',url:'https://github.com/beyond565976/project-memory',icon:'box',desc:'把值得留下的经验写进项目，下次开工时按需找回来。',title:'换一个会话，AI 还记得这个项目吗？',
+  {id:'project-memory',name:'Project Memory',tag:'开源工具',url:'https://github.com/beyond565976/project-memory',icon:'box',desc:'项目里踩过的坑，换个会话、换个助手也能找回来。',title:'换一个会话，AI 还记得这个项目吗？',
    body:'我不想每次开新会话都重新解释一遍项目，也不希望一次偶然的猜想变成永久规则。于是我把“先记下来”和“以后都要用”分开了。',
-   use:'例如这次发现“空列表时命令会输出文字”。先保留这个观察。等确认它影响了脚本读取，再把适用条件和证据整理进正式记忆。下次处理命令输出时，只取回相关片段。'}
+   use:'比如某个 3D 项目做截图对比，固定了场景种子，两次画面还是不一样。查到最后，是 GTAOPass 的去噪纹理另有随机源。这条经验连同验证方法写进项目后，下次再问“为什么截图还有差异”，检索命中时，助手就能先从这里查起。'}
 ]
 for (const t of tools.slice(0,2)) {
   t.url = repository + '/tree/main/skills/' + t.id
