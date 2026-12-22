@@ -32,6 +32,25 @@ export const films = [
  ['sunwake','万羽朝阳','15 秒'],['foldtown','书脊两边','21 秒'],['furpeak','云上露营','15 秒'],
  ['event-horizon','引力回旋','19 秒'],['arcade-airplane','双域破阵','16.5 秒']
 ]
+// 首页放映台，画面在 assets/stage/<id>.mp4 和同名 .jpg
+export const spotlight = [
+ ['sunwake','化身朱雀，追着日环穿过霞海。'],
+ ['bottled-tides','一座小港口住进玻璃瓶，跟着它漂过晴天和风暴。'],
+ ['event-horizon','贴着黑洞飞行，随时决定返航，还是再深一点。'],
+ ['foldtown','一条街住在立体书里，合上书页，两栋楼就挨到一起。'],
+ ['furpeak','替熟睡的山兽梳毛，给背包客开出一条小径。']
+]
+// 第一张截图不适合当封面时，指定用第几张（从 0 数）
+export const coverShots = {'arcade-airplane':1,'meteor-flail':1}
+// 封面自带标题的作品，列表里不放大裁切
+export const titled = ['sunwake','ice-breaker','freefall-kick','wall-riders','downhill-riot']
+// 新游戏未列入时，按 projects.json 的 category 归类
+export const collections = [
+ {id:'toys',name:'小机关',desc:'梳毛、折书、戳泡泡',cover:'foam-rooms',games:['furpeak','foldtown','drum-parade','quilt-hills','silk-wind','prism-bower','jelly-dive','dew-post','foam-rooms','noon-shade','fossil-basin']},
+ {id:'kitchen',name:'厨房与茶会',desc:'煎蛋、煮汤、捏寿司',cover:'train-diner',games:['cloudloaf','fern-teatime','bunny-cloud-kitchen','train-diner','dusk-canteen','plate-tales','tomato-glasshouse','lacquer-sushi']},
+ {id:'scenes',name:'灯火与风景',desc:'点一盏灯，慢慢逛',cover:'tsukimi-mart',games:['bottled-tides','tsukimi-mart','lantern-cove-v2','lantern-cove','rainlight-alley','maple-mill','drawer-haven','xiaobao-world']},
+ {id:'action',name:'飞行与街机',desc:'冲刺、漂移、打头目',cover:'mirrortide',games:['sunwake','event-horizon','mirrortide','arcade-airplane','downhill-riot','wall-riders','freefall-kick','ice-breaker','meteor-flail']}
+]
 export const prompts = [
  {id:'bottle-prompt',game:'bottled-tides',title:'瓶中漂流 · 风暴里的灯',desc:'从一张黄昏海景出发，设计一镜到底的天气变化。',spec:'图生视频 · 6 秒 · 横屏',text:'低机位贴近海面，镜头缓慢推近玻璃漂流瓶。前两秒，瓶子随浪抬起，瓶内灯塔的暖光透过玻璃。接着乌云遮住夕阳，斜雨扫过海面。最后一秒，远处闪电照亮浪尖，瓶里的灯保持明亮。全程一个镜头，保持瓶口朝向、船帆数量与灯塔位置一致，海水留在瓶外。',check:'先检查瓶口有没有转向、海水有没有穿透玻璃，再看风暴中还能不能看见灯光。'},
  {id:'paper-prompt',game:'foldtown',title:'折页小城 · 纸猫的跳跃',desc:'让两栋房子在书页合拢时靠近，接住一只纸猫。',spec:'图生视频 · 5 秒 · 横屏',text:'微距拍摄半开的立体书。固定镜头，两侧纸楼随书页缓慢靠近，折痕和裁切边缘清晰可见。一只白色纸猫蹲低，从左边的阳台跃起，落到右边窗台，纸尾巴轻轻弹动一次。夕阳穿过纸窗，投下柔软的橙色光斑。保留原有街道布局和纸张质感。',check:'检查书页是否沿书脊转动，纸猫是否完整起跳和落地。'}

@@ -27,4 +27,5 @@ https://beyond565976.github.io/
 }
 ```
 
-3. `git commit && git push origin main`，GitHub Pages 将自动刷新主页。
+3. 首页放映台和游戏分类在 `content.js` 的 `spotlight`、`collections` 中维护。新游戏没列入分类时，会按 `category` 归类，含“街机”或“飞行”的进“飞行与街机”，其余进“灯火与风景”。
+4. `git commit && git push origin main`，GitHub Pages 将自动刷新主页。
