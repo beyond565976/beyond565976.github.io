@@ -182,28 +182,28 @@
   },
   {
     "id": "tsukimi-mart",
-    "title": "月見便利店",
-    "subtitle": "Tsukimi Mart",
-    "category": "3D 微缩场景",
+    "title": "越界便利店",
+    "subtitle": "Midnight Crossing",
+    "category": "3D 互动沙盒",
     "badge": "试玩 Demo",
     "date": "2026",
     "url": "https://beyond565976.github.io/tsukimi-mart-web/",
-    "accent": "#f3ad45",
-    "description": "雨夜街角还亮着灯的便利店。拉近橱窗看饭团、关东煮和咖啡机，转到背后，还有安静的后巷。",
+    "accent": "#54ddcf",
+    "description": "雨夜的鲸落港，一瓶汽水就能让街道涨潮。等鲸鱼游过斑马线，点一点水面，看看银鱼会游向哪里。",
     "highlights": [
-      "三渲二雨夜街角",
-      "看得清的店内陈设",
-      "湿路倒影与自动门"
+      "鲸骨拱顶下的夜航补给站",
+      "铜舵售货机与海洋汽水",
+      "让座头鲸游过街角，点水引鱼"
     ],
-    "controls": "拖动旋转，滚轮缩放。停一会儿，可以看到自动门开合和信号灯变化。",
+    "controls": "点售货机铜舵，接住发光的汽水，再点店前积水。涨潮时点水引鱼。拖动旋转，滚轮或双指缩放，右上角可复位。",
     "screenshots": [
       {
         "src": "assets/covers/tsukimi-mart-0.jpg",
-        "caption": "雨夜街角"
+        "caption": "潮水漫过斑马线，座头鲸从灯下穿过"
       },
       {
         "src": "assets/covers/tsukimi-mart-1.jpg",
-        "caption": "橱窗里的暖光"
+        "caption": "雨夜的鲸落港，转动铜舵取一瓶海洋汽水"
       }
     ]
   },
