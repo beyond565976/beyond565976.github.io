@@ -1294,5 +1294,32 @@
         "caption": "从花下看卷起的花瓣和金色花蕊"
       }
     ]
+  },
+  {
+    "id": "reef-night-market",
+    "title": "珊瑚夜市",
+    "subtitle": "Reef Night Market",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/reef-night-market-web/",
+    "accent": "#ff7985",
+    "description": "拨一拨海扇，让水母灯串领着小丑鱼去两旁开摊。等主街暗下来，看看谁从石阶后探出了头。",
+    "highlights": [
+      "水母灯串",
+      "海扇分流",
+      "贝壳小厨"
+    ],
+    "controls": "点按或左右拨动蓝色海扇，让灯串聚拢或分开。拖动画面环视，滚轮或双指缩放，点「逛后巷」去看章鱼煮汤。",
+    "screenshots": [
+      {
+        "src": "assets/covers/reef-night-market-0.jpg",
+        "caption": "水母亮起，珊瑚摊开市"
+      },
+      {
+        "src": "assets/covers/reef-night-market-1.jpg",
+        "caption": "灯串分到两巷，海胆溜上主街"
+      }
+    ]
   }
 ]
