@@ -1078,5 +1078,32 @@
         "caption": "水位退去，火烈鸟围着三座盐柱觅食"
       }
     ]
+  },
+  {
+    "id": "windmill-cliff",
+    "title": "晴崖风车驿",
+    "subtitle": "Windmill Cliff",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/windmill-cliff-web/",
+    "accent": "#158fcc",
+    "description": "收起红顶风车的白帆，跟着蒲公英看黄筐把乐手和小毛驴送上山。再张开帆，去花瀑下的阳伞旁喝杯咖啡。",
+    "highlights": [
+      "收帆引风",
+      "索道驴队",
+      "峡湾船坞"
+    ],
+    "controls": "点风车收放帆，拖动环视，滚轮或双指缩放。点右上角去山顶广场或峡湾船坞。",
+    "screenshots": [
+      {
+        "src": "assets/covers/windmill-cliff-0.jpg",
+        "caption": "白帆下的花街和柠檬黄索道"
+      },
+      {
+        "src": "assets/covers/windmill-cliff-1.jpg",
+        "caption": "乐手和驮着柠檬的小毛驴抵达山顶"
+      }
+    ]
   }
 ]
