@@ -1267,5 +1267,32 @@
         "caption": "蓝釉搭桥，红釉蓄水，两群小鹿走上不同的路"
       }
     ]
+  },
+  {
+    "id": "fuchsia-hum",
+    "title": "倒挂金钟的蜂鸟花园",
+    "subtitle": "Fuchsia Hum",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/fuchsia-hum-web/",
+    "accent": "#ee407c",
+    "description": "拖起一朵倒挂金钟，用花蕊轻扫蜂鸟的额头。跟着它飞，看看哪朵浅色花会先长出白星，哪朵会把白星和红纹一起留在裙摆上。",
+    "highlights": [
+      "花蕊沾粉",
+      "白星与红纹",
+      "苔枝背后的小巢"
+    ],
+    "controls": "把有花纹的花拖到蜂鸟额头。拖空白处环视，滚轮或双指缩放。点「鸟巢」绕到枝后。",
+    "screenshots": [
+      {
+        "src": "assets/covers/fuchsia-hum-0.jpg",
+        "caption": "逆光里，蜂鸟悬停在倒挂金钟旁"
+      },
+      {
+        "src": "assets/covers/fuchsia-hum-1.jpg",
+        "caption": "从花下看卷起的花瓣和金色花蕊"
+      }
+    ]
   }
 ]
