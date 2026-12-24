@@ -997,5 +997,32 @@
         "caption": "鹤颈桥与飞向松台的纸鹤"
       }
     ]
+  },
+  {
+    "id": "jade-terraces",
+    "title": "瑶池盐阶",
+    "subtitle": "Jade Terraces",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/jade-terraces-web/",
+    "accent": "#1bb6ad",
+    "description": "提一提池沿的金花，让山泉换条路。白鹭追着新水落脚，退水的地方露出石阶，戴斗笠的小人正好走过去。",
+    "highlights": [
+      "捏池沿引水",
+      "白鹭逐水",
+      "山背探暗河"
+    ],
+    "controls": "上提金花拦水，下拉放水，轻点开合。拖空白环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/jade-terraces-0.jpg",
+        "caption": "杜鹃花下，山泉沿着奶白的池沿分作几道水帘"
+      },
+      {
+        "src": "assets/covers/jade-terraces-1.jpg",
+        "caption": "泉水转向右岸，白鹭也飞到了新池子里"
+      }
+    ]
   }
 ]
