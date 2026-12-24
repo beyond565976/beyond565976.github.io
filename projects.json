@@ -1132,5 +1132,32 @@
         "caption": "孔雀落到星形高台，耳廓狐溜上露台"
       }
     ]
+  },
+  {
+    "id": "eave-flyers",
+    "title": "雪檐飞行俱乐部",
+    "subtitle": "Eave Flyers",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/eave-flyers-web/",
+    "accent": "#539acf",
+    "description": "捏一捏雪道尽头的雪檐，让红衣滑雪者钻进蓝冰洞、滑过木屋，或一头扎进远处的粉雪。转到屋后，还能看见沿着屋檐绕下来的雪槽。",
+    "highlights": [
+      "捏雪檐起跳",
+      "穿过蓝冰洞",
+      "屋顶滑雪"
+    ],
+    "controls": "上下拖动雪道尽头的红色圆标改变坡度。拖空白处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/eave-flyers-0.jpg",
+        "caption": "晨光里，红衣滑雪者飞过亮着灯的木屋"
+      },
+      {
+        "src": "assets/covers/eave-flyers-1.jpg",
+        "caption": "翘起雪檐，看滑雪者带着雪花腾空"
+      }
+    ]
   }
 ]
