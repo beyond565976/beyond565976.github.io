@@ -1186,5 +1186,32 @@
         "caption": "双层巴士从尾巴下钻出来"
       }
     ]
+  },
+  {
+    "id": "mushroom-gorge",
+    "title": "菌伞峡谷",
+    "subtitle": "Mushroom Gorge",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/mushroom-gorge-web/",
+    "accent": "#f77670",
+    "description": "晨光穿过粉色菌伞，金甲虫沿着菌柄排队往上爬。把孢子甩上倒木，给蜗牛搭一座菌桥，或让球菇在溪里拦出一汪水。",
+    "highlights": [
+      "甩出孢子",
+      "菌桥与球菇坝",
+      "伞下的蝾螈"
+    ],
+    "controls": "按住粉色菌盖，往两侧或溪里拖动后松手。拖动空白处环顾，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/mushroom-gorge-0.jpg",
+        "caption": "金甲虫爬上晨光里的三层菌伞"
+      },
+      {
+        "src": "assets/covers/mushroom-gorge-1.jpg",
+        "caption": "甲虫和蜗牛爬上倒木旁的新菌桥"
+      }
+    ]
   }
 ]
