@@ -993,5 +993,198 @@
         "caption": "三盘寿司添了金鱼、翠竹和月光"
       }
     ]
+  },
+  {
+    "id": "kite-archipelago-a",
+    "title": "牵风浮岛",
+    "subtitle": "Kite Archipelago",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/kite-archipelago-a-web/",
+    "accent": "#eb7349",
+    "description": "在云海上改扣风筝线，牵来一座浮岛。让瀑布注满镜池，或穿过铜环下的水帘走进松间回廊。",
+    "highlights": [
+      "丝鸢牵岛",
+      "镜池晚霞",
+      "水帘吊桥"
+    ],
+    "controls": "拖动绳头改扣，E 收放，WASD 行走，拖动环视，滚轮缩放，R 回台。触屏点牵引按钮切换路线，按住箭头行走，房子回台。",
+    "screenshots": [
+      {
+        "src": "assets/covers/kite-archipelago-a-0.jpg",
+        "caption": "风铃台上的三只巨鸢"
+      },
+      {
+        "src": "assets/covers/kite-archipelago-a-1.jpg",
+        "caption": "迎风桩牵来的虹与镜池"
+      }
+    ]
+  },
+  {
+    "id": "silver-shoal-a",
+    "title": "鲸落之前",
+    "subtitle": "Silver Shoal",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/silver-shoal-a-web/",
+    "accent": "#58cddd",
+    "description": "潜入碎金闪动的海底峡谷，画一圈气泡，看母鲸穿过银鱼的旋涡。",
+    "highlights": [
+      "气泡围捕",
+      "母子鲸",
+      "银鱼风暴"
+    ],
+    "controls": "下方起笔画圈、留缺口或分两笔画弧。上方拖动环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/silver-shoal-a-0.jpg",
+        "caption": "银潮与座头鲸"
+      },
+      {
+        "src": "assets/covers/silver-shoal-a-1.jpg",
+        "caption": "冲破气泡幕"
+      }
+    ]
+  },
+  {
+    "id": "mossback-walkers-a",
+    "title": "苔背行者",
+    "subtitle": "Mossback Walkers",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/mossback-walkers-a-web/",
+    "accent": "#81c987",
+    "description": "在巨兽背上的小松林播一粒种子。摇响铜铃，驮水穿过枯谷，或借晨风让断崖开出一座花桥。",
+    "highlights": [
+      "苔背松庭",
+      "双瀑复绿",
+      "花藤吊桥"
+    ],
+    "controls": "WASD 行走，E 互动和摇铃，岔路按 A 或 D。触屏用方向键与互动按钮，左右箭头选路。拖动环绕，滚轮缩放，R 或回正按钮复位镜头。",
+    "screenshots": [
+      {
+        "src": "assets/covers/mossback-walkers-a-0.jpg",
+        "caption": "初苔台的枝角来客"
+      },
+      {
+        "src": "assets/covers/mossback-walkers-a-1.jpg",
+        "caption": "双瀑穿过枯苔谷"
+      }
+    ]
+  },
+  {
+    "id": "borrowed-shells-a",
+    "title": "借壳海岸",
+    "subtitle": "Borrowed Shells",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/borrowed-shells-a-web/",
+    "accent": "#fd8967",
+    "description": "把凤尾螺递给浅滩上那只挤在小壳里的红蟹，看空出来的房子一路传到浪花边。",
+    "highlights": [
+      "连锁换壳",
+      "礁后潮池",
+      "珊瑚窄缝"
+    ],
+    "controls": "拖动空壳或点选后放下，拖动沙面环绕，滚轮缩放。拿起小宝螺时也能切换至礁后。",
+    "screenshots": [
+      {
+        "src": "assets/covers/borrowed-shells-a-0.jpg",
+        "caption": "白沙上的粉橙凤尾螺"
+      },
+      {
+        "src": "assets/covers/borrowed-shells-a-1.jpg",
+        "caption": "从大到小，搬进新家"
+      }
+    ]
+  },
+  {
+    "id": "silken-nocturne-a",
+    "title": "银丝夜曲",
+    "subtitle": "Silken Nocturne",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/silken-nocturne-a-web/",
+    "accent": "#97dafa",
+    "description": "月光下，白蛾轻轻落在鸢尾花上。替小蛛接起一根银丝，让落脚声跟着露珠传回网心。",
+    "highlights": [
+      "月夜鸢尾",
+      "露珠传振",
+      "自由织网"
+    ],
+    "controls": "轻点拨丝，选择织线后从花瓣金点拖到网结。拖动空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/silken-nocturne-a-0.jpg",
+        "caption": "月下守网"
+      },
+      {
+        "src": "assets/covers/silken-nocturne-a-1.jpg",
+        "caption": "循丝而来"
+      }
+    ]
+  },
+  {
+    "id": "velvet-echo-a",
+    "title": "天鹅绒剧院",
+    "subtitle": "Velvet Echo",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/velvet-echo-a-web/",
+    "accent": "#ffca89",
+    "description": "在月光下拖动白裙瓷偶。乐句回到开头，金裙舞伴带着你刚才的舞步登场。",
+    "highlights": [
+      "八秒回声",
+      "四人共舞",
+      "旋转音乐盒"
+    ],
+    "controls": "拖白裙编舞，拖空处环视，滚轮或双指缩放。点右上角切换观赏位置。",
+    "screenshots": [
+      {
+        "src": "assets/covers/velvet-echo-a-0.jpg",
+        "caption": "月下独舞"
+      },
+      {
+        "src": "assets/covers/velvet-echo-a-1.jpg",
+        "caption": "与过去的自己共舞"
+      }
+    ]
+  },
+  {
+    "id": "shadow-play-valley-a",
+    "title": "叠影山谷",
+    "subtitle": "Shadow Play Valley",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/shadow-play-valley-a-web/",
+    "accent": "#efb05a",
+    "description": "走进青山与镜河间的皮影戏台，拖动两盏日灯，让木偶鹿踏着影子去松台或水台。",
+    "highlights": [
+      "推灯合影",
+      "景轮翻面",
+      "墨桥渡鹿"
+    ],
+    "controls": "左上拖左灯架起鹿角桥。翻轮后左下拖右灯架起鹤颈桥。桌面用 WASD 行走、E 翻轮、滚轮缩放，手机用屏幕方向键、翻轮和远近按钮。拖空白处环绕。",
+    "screenshots": [
+      {
+        "src": "assets/covers/shadow-play-valley-a-0.jpg",
+        "caption": "双灯映山谷"
+      },
+      {
+        "src": "assets/covers/shadow-play-valley-a-1.jpg",
+        "caption": "木偶鹿走上鹿角桥"
+      },
+      {
+        "src": "assets/covers/shadow-play-valley-a-2.jpg",
+        "caption": "鹤颈桥与飞向松台的纸鹤"
+      }
+    ]
   }
 ]
