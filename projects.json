@@ -1240,5 +1240,32 @@
         "caption": "把热泉引到上池，等小水獭滑过冰面"
       }
     ]
+  },
+  {
+    "id": "porcelain-peaks",
+    "title": "青花瓷山",
+    "subtitle": "Porcelain Peaks",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/porcelain-peaks-web/",
+    "accent": "#28629c",
+    "description": "往白瓷山的裂纹里浇一勺釉。钴蓝流过山沟，烧出一座小桥。铜红凝成坝，池水漫上来，瓷鹿就绕去走窑道。",
+    "highlights": [
+      "沿裂纹浇釉",
+      "瓷鹿过桥",
+      "窑背的橘猫"
+    ],
+    "controls": "选钴蓝或铜红，点左边或右边的金色水滴浇釉。拖动环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/porcelain-peaks-0.jpg",
+        "caption": "晨光照进青花山谷，龙窑刚生起火"
+      },
+      {
+        "src": "assets/covers/porcelain-peaks-1.jpg",
+        "caption": "蓝釉搭桥，红釉蓄水，两群小鹿走上不同的路"
+      }
+    ]
   }
 ]
