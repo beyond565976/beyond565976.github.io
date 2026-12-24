@@ -29,6 +29,7 @@ export const notes = [
  ['让下一个人有路可走','我会在入口旁边放需求决定、代码位置和验证方法。接手的人能沿着它重新判断，地图也能随着下一批提交更新。']]}
 ]
 export const films = [
+ ['kite-archipelago-a','镜池晚霞','18 秒'],['silver-shoal-a','气泡围猎','15 秒'],['mossback-walkers-a','驮水归林','15 秒'],
  ['sunwake','万羽朝阳','15 秒'],['foldtown','书脊两边','21 秒'],['furpeak','云上露营','15 秒'],
  ['event-horizon','引力回旋','19 秒'],['arcade-airplane','双域破阵','16.5 秒']
 ]
@@ -46,9 +47,9 @@ export const coverShots = {'arcade-airplane':1,'meteor-flail':1}
 export const titled = ['sunwake','ice-breaker','freefall-kick','wall-riders','downhill-riot']
 // 新游戏未列入时，按 projects.json 的 category 归类
 export const collections = [
- {id:'toys',name:'小机关',desc:'梳毛、折书、戳泡泡',cover:'foam-rooms',games:['furpeak','foldtown','drum-parade','quilt-hills','silk-wind','prism-bower','jelly-dive','dew-post','foam-rooms','noon-shade','fossil-basin']},
+ {id:'toys',name:'小机关',desc:'梳毛、折书、戳泡泡',cover:'foam-rooms',games:['borrowed-shells-a','silken-nocturne-a','velvet-echo-a','shadow-play-valley-a','furpeak','foldtown','drum-parade','quilt-hills','silk-wind','prism-bower','jelly-dive','dew-post','foam-rooms','noon-shade','fossil-basin']},
  {id:'kitchen',name:'厨房与茶会',desc:'煎蛋、煮汤、捏寿司',cover:'train-diner',games:['cloudloaf','fern-teatime','bunny-cloud-kitchen','train-diner','dusk-canteen','plate-tales','tomato-glasshouse','lacquer-sushi']},
- {id:'scenes',name:'灯火与风景',desc:'点一盏灯，慢慢逛',cover:'tsukimi-mart',games:['bottled-tides','tsukimi-mart','lantern-cove-v2','lantern-cove','rainlight-alley','maple-mill','drawer-haven','xiaobao-world']},
+ {id:'scenes',name:'灯火与风景',desc:'点一盏灯，慢慢逛',cover:'tsukimi-mart',games:['kite-archipelago-a','silver-shoal-a','mossback-walkers-a','bottled-tides','tsukimi-mart','lantern-cove-v2','lantern-cove','rainlight-alley','maple-mill','drawer-haven','xiaobao-world']},
  {id:'action',name:'飞行与街机',desc:'冲刺、漂移、打头目',cover:'mirrortide',games:['sunwake','event-horizon','mirrortide','arcade-airplane','downhill-riot','wall-riders','freefall-kick','ice-breaker','meteor-flail']}
 ]
 export const prompts = [
