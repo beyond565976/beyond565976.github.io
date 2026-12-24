@@ -1321,5 +1321,32 @@
         "caption": "灯串分到两巷，海胆溜上主街"
       }
     ]
+  },
+  {
+    "id": "carp-lantern-tower",
+    "title": "千灯飞檐阁",
+    "subtitle": "Carp Lantern Tower",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/carp-lantern-tower-web/",
+    "accent": "#ea573d",
+    "description": "月亮爬上山头，一尾胭脂红的鲤鱼灯正游过飞檐。转动木桥，换个地方挂母灯，看提灯人排队登台，或在竹林和水榭边放起孔明灯。",
+    "highlights": [
+      "鱼灯游廊",
+      "转桥引路",
+      "竹林放灯"
+    ],
+    "controls": "点木桥转向，点母灯换挂处，也可以直接选桥和灯的去处。拖动画面环看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/carp-lantern-tower-0.jpg",
+        "caption": "月下飞檐，鱼灯过桥"
+      },
+      {
+        "src": "assets/covers/carp-lantern-tower-1.jpg",
+        "caption": "桥转向竹林，孔明灯飞上山间夜空"
+      }
+    ]
   }
 ]
