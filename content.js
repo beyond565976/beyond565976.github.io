@@ -42,15 +42,15 @@ export const spotlight = [
  ['furpeak','替熟睡的山兽梳毛，给背包客开出一条小径。']
 ]
 // 第一张截图不适合当封面时，指定用第几张（从 0 数）
-export const coverShots = {'arcade-airplane':1,'meteor-flail':1}
+export const coverShots = {'arcade-airplane':1}
 // 封面自带标题的作品，列表里不放大裁切
 export const titled = ['sunwake','ice-breaker','freefall-kick','wall-riders','downhill-riot']
 // 新游戏未列入时，按 projects.json 的 category 归类
 export const collections = [
- {id:'toys',name:'小机关',desc:'梳毛、折书、戳泡泡',cover:'foam-rooms',games:['borrowed-shells-a','silken-nocturne-a','velvet-echo-a','shadow-play-valley-a','furpeak','foldtown','drum-parade','quilt-hills','silk-wind','prism-bower','jelly-dive','dew-post','foam-rooms','noon-shade','fossil-basin']},
- {id:'kitchen',name:'厨房与茶会',desc:'煎蛋、煮汤、捏寿司',cover:'train-diner',games:['cloudloaf','fern-teatime','bunny-cloud-kitchen','train-diner','dusk-canteen','plate-tales','tomato-glasshouse','lacquer-sushi']},
- {id:'scenes',name:'灯火与风景',desc:'点一盏灯，慢慢逛',cover:'tsukimi-mart',games:['kite-archipelago-a','silver-shoal-a','mossback-walkers-a','bottled-tides','tsukimi-mart','lantern-cove-v2','lantern-cove','rainlight-alley','maple-mill','drawer-haven','xiaobao-world']},
- {id:'action',name:'飞行与街机',desc:'冲刺、漂移、打头目',cover:'mirrortide',games:['sunwake','event-horizon','mirrortide','arcade-airplane','downhill-riot','wall-riders','freefall-kick','ice-breaker','meteor-flail']}
+ {id:'toys',name:'小机关',desc:'梳毛、折书、戳泡泡',cover:'foam-rooms',games:['borrowed-shells-a','silken-nocturne-a','velvet-echo-a','shadow-play-valley-a','furpeak','foldtown','drum-parade','quilt-hills','jelly-dive','dew-post','foam-rooms','noon-shade']},
+ {id:'kitchen',name:'厨房与茶会',desc:'煎蛋、煮汤、捏寿司',cover:'train-diner',games:['bunny-cloud-kitchen','train-diner','dusk-canteen','plate-tales','tomato-glasshouse','lacquer-sushi']},
+ {id:'scenes',name:'灯火与风景',desc:'点一盏灯，慢慢逛',cover:'tsukimi-mart',games:['kite-archipelago-a','silver-shoal-a','mossback-walkers-a','bottled-tides','tsukimi-mart','lantern-cove-v2','rainlight-alley','maple-mill','drawer-haven','xiaobao-world']},
+ {id:'action',name:'飞行与街机',desc:'冲刺、漂移、打头目',cover:'mirrortide',games:['sunwake','event-horizon','mirrortide','arcade-airplane','downhill-riot','wall-riders','freefall-kick','ice-breaker']}
 ]
 export const prompts = [
  {id:'bottle-prompt',game:'bottled-tides',title:'瓶中漂流 · 风暴里的灯',desc:'从一张黄昏海景出发，设计一镜到底的天气变化。',spec:'图生视频 · 6 秒 · 横屏',text:'低机位贴近海面，镜头缓慢推近玻璃漂流瓶。前两秒，瓶子随浪抬起，瓶内灯塔的暖光透过玻璃。接着乌云遮住夕阳，斜雨扫过海面。最后一秒，远处闪电照亮浪尖，瓶里的灯保持明亮。全程一个镜头，保持瓶口朝向、船帆数量与灯塔位置一致，海水留在瓶外。',check:'先检查瓶口有没有转向、海水有没有穿透玻璃，再看风暴中还能不能看见灯光。'},

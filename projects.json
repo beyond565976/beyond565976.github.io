@@ -100,87 +100,6 @@
     ]
   },
   {
-    "id": "cloudloaf",
-    "title": "云上面包屋",
-    "subtitle": "Cloudloaf",
-    "category": "3D 互动沙盒",
-    "badge": "试玩 Demo",
-    "date": "2026",
-    "url": "https://beyond565976.github.io/cloudloaf-web/",
-    "accent": "#edaf68",
-    "description": "在云层上的小面包房揉好面团，送进烤炉，拉动风箱，等第一炉面包出炉。",
-    "highlights": [
-      "揉面烘焙",
-      "云海风车",
-      "昼夜切换"
-    ],
-    "controls": "点揉面台开始，按提示入炉、鼓风、出炉。",
-    "screenshots": [
-      {
-        "src": "assets/covers/cloudloaf-0.jpg",
-        "caption": "云端面包房"
-      },
-      {
-        "src": "assets/covers/cloudloaf-1.jpg",
-        "caption": "刚出炉的面包"
-      }
-    ]
-  },
-  {
-    "id": "fern-teatime",
-    "title": "森林茶会",
-    "subtitle": "Fern Teatime",
-    "category": "3D 互动沙盒",
-    "badge": "试玩 Demo",
-    "date": "2026",
-    "url": "https://beyond565976.github.io/fern-teatime-web/",
-    "accent": "#9abc79",
-    "description": "林间树桩上坐着三位小客人。打开茶罐，提起铜壶，为狐狸、刺猬和小鸟各斟一杯。",
-    "highlights": [
-      "林间茶席",
-      "铜壶冲泡",
-      "动物来客"
-    ],
-    "controls": "依次点茶罐、水壶和客人的茶杯。",
-    "screenshots": [
-      {
-        "src": "assets/covers/fern-teatime-0.jpg",
-        "caption": "朋友们围坐在树桩旁"
-      },
-      {
-        "src": "assets/covers/fern-teatime-1.jpg",
-        "caption": "铜壶斟茶"
-      }
-    ]
-  },
-  {
-    "id": "lantern-cove",
-    "title": "灯湾 · 初版",
-    "subtitle": "Lantern Cove",
-    "category": "3D 互动沙盒",
-    "badge": "试玩 Demo",
-    "date": "2026",
-    "url": "https://beyond565976.github.io/lantern-cove-web/",
-    "accent": "#efa65a",
-    "description": "暮色落下，海湾里还有一条船没有回家。转动视角找到五盏引航灯，为归船照亮水路。",
-    "highlights": [
-      "海湾寻灯",
-      "归船",
-      "初版"
-    ],
-    "controls": "拖动环绕海湾，点击点亮五盏灯。",
-    "screenshots": [
-      {
-        "src": "assets/covers/lantern-cove-0.jpg",
-        "caption": "海湾亮灯"
-      },
-      {
-        "src": "assets/covers/lantern-cove-1.jpg",
-        "caption": "走近灯塔"
-      }
-    ]
-  },
-  {
     "id": "lantern-cove-v2",
     "title": "灯湾 · 精修版",
     "subtitle": "Lantern Cove II",
@@ -478,60 +397,6 @@
     ]
   },
   {
-    "id": "silk-wind",
-    "title": "染风竹架",
-    "subtitle": "Silk Wind",
-    "category": "3D 互动沙盒",
-    "badge": "试玩 Demo",
-    "date": "2026",
-    "url": "https://beyond565976.github.io/silk-wind-web/",
-    "accent": "#3c8c6e",
-    "description": "在山涧染坊拖动竹架滑轮控制垂绸浸深与提速，关挡风板静风匀染渐变，开风快提借蓝湿绸轻触黄绸染绿，绕到逆光背面观赏叠透隐纹。",
-    "highlights": [
-      "织物风摆与经纬晕染",
-      "快提借风接触染绿",
-      "逆光叠透隐藏纹样"
-    ],
-    "controls": "左键拖滑轮控浸深与提速，点挡风板切风势，拖拽空白处旋转视角。",
-    "screenshots": [
-      {
-        "src": "assets/covers/silk-wind-0.jpg",
-        "caption": "山涧染坊全景"
-      },
-      {
-        "src": "assets/covers/silk-wind-1.jpg",
-        "caption": "逆光叠透隐纹与青绿染迹"
-      }
-    ]
-  },
-  {
-    "id": "prism-bower",
-    "title": "棱镜花亭",
-    "subtitle": "Prism Bower",
-    "category": "3D 互动沙盒",
-    "badge": "试玩 Demo",
-    "date": "2026",
-    "url": "https://beyond565976.github.io/prism-bower-web/",
-    "accent": "#86a8ff",
-    "description": "在精致的黑铁八角玻璃花亭中拨转中央棱镜，引导随日光缓移的彩斑催开花苞、唤醒夜光菇，开百叶用白光卷苔，并借背面暗镜二次折光照开石缝秘花。",
-    "highlights": [
-      "棱镜分光与真实光路落点",
-      "红光催花与蓝光醒菇",
-      "百叶白光卷苔与暗镜二次折光"
-    ],
-    "controls": "左键左右拨转中央棱镜引彩斑，点百叶拉环开关白光，拖拽空白处旋转视角。",
-    "screenshots": [
-      {
-        "src": "assets/covers/prism-bower-0.jpg",
-        "caption": "黑铁八角玻璃花亭全景"
-      },
-      {
-        "src": "assets/covers/prism-bower-1.jpg",
-        "caption": "暗镜二次折光唤醒石缝秘花"
-      }
-    ]
-  },
-  {
     "id": "bunny-cloud-kitchen",
     "title": "小宝的云朵厨房",
     "subtitle": "Bunny Cloud Kitchen",
@@ -559,33 +424,6 @@
       {
         "src": "assets/covers/bunny-cloud-kitchen-2.jpg",
         "caption": "星夜小厨房"
-      }
-    ]
-  },
-  {
-    "id": "meteor-flail",
-    "title": "流星链锤",
-    "subtitle": "Meteor Flail",
-    "category": "街机动作",
-    "badge": "试玩 Demo",
-    "date": "2026",
-    "url": "https://beyond565976.github.io/meteor-flail-web/",
-    "accent": "#ef711e",
-    "description": "雨夜高架上迎战四面扑来的机械猎犬群，短链急转护体，长链钩犬抡成重锤，迎面截钩冲锋重甲头目连同路障一起扫下深渊。",
-    "highlights": [
-      "短链护体与长链横扫",
-      "钩犬抡圈切线砸飞",
-      "借势截钩重甲扫桥"
-    ],
-    "controls": "手机单指或鼠标左键按住拖指绕圈甩链，钩住敌犬或冲锋头目后抡圆松手砸飞；桌面支持 WASD 辅助走位、Esc/P 暂停。",
-    "screenshots": [
-      {
-        "src": "assets/covers/meteor-flail-0.jpg",
-        "caption": "雨夜高架首屏对峙"
-      },
-      {
-        "src": "assets/covers/meteor-flail-1.jpg",
-        "caption": "截钩重甲头目满圈扫桥"
       }
     ]
   },
@@ -829,33 +667,6 @@
       {
         "src": "assets/covers/downhill-riot-1.jpg",
         "caption": "借风漂移，切进内线"
-      }
-    ]
-  },
-  {
-    "id": "fossil-basin",
-    "title": "藏骨沙海",
-    "subtitle": "Fossil Basin",
-    "category": "3D 互动沙盒",
-    "badge": "试玩 Demo",
-    "date": "2026",
-    "url": "https://beyond565976.github.io/fossil-basin-web/",
-    "accent": "#1baab8",
-    "description": "带小鲸飞过海边的沙丘，吸走细沙，从几节尾骨出发，沿着弯弯的脊柱挖出横跨沙丘的巨龙。",
-    "highlights": [
-      "流沙回落",
-      "巨龙骨架",
-      "全岛探索"
-    ],
-    "controls": "拖动小鲸吸沙，拖空白旋转，滚轮或双指缩放。点俯瞰，再点沙地飞往远处。",
-    "screenshots": [
-      {
-        "src": "assets/covers/fossil-basin-0.jpg",
-        "caption": "沙丘上的小鲸"
-      },
-      {
-        "src": "assets/covers/fossil-basin-1.jpg",
-        "caption": "尾椎下的秘密"
       }
     ]
   },
