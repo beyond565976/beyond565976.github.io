@@ -17,6 +17,7 @@ if (!games) {
 }
 const game = id => games.find(g=>g.id===id)
 const cover = id => (game(id).screenshots[coverShots[id]] || game(id).screenshots[0]).src
+const preview = id => `assets/thumbs/${id}.webp`
 const collectionOf = g => collections.find(c=>c.games.includes(g.id)) || collections.find(c=>c.id===(/街机|飞行/.test(g.category)?'action':'scenes'))
 const inCollection = c => games.filter(g=>collectionOf(g)===c).sort((a,b)=>rank(c.games,a.id)-rank(c.games,b.id))
 const rank = (ids,id) => ids.includes(id)?ids.indexOf(id):ids.length
@@ -40,7 +41,7 @@ const hero = `<section class="hero">
     <p>我做开源的 AI 编程工具，<br>也做打开浏览器就能玩的小世界。</p>
     <div class="buttons">${jump('tools','探索开源项目','btn')}<button class="soft" data-random>${icon('dice')}随便玩一个</button></div>
   </div>
-  <a href="#studio-art" class="art-link" aria-label="查看海岛工作台的插画提示词" title="查看这张插画的提示词"><img class="art" src="assets/studio.webp" width="1536" height="1024" alt="海岛上的工作台，放着电脑、手柄、场记板和笔记本"></a>
+  <a href="#studio-art" class="art-link" aria-label="查看海岛工作台的插画提示词" title="查看这张插画的提示词"><img class="art" src="assets/thumbs/studio-art.webp" fetchpriority="high" width="1536" height="1024" alt="海岛上的工作台，放着电脑、手柄、场记板和笔记本"></a>
 </section>`
 
 function arcade(){
@@ -48,8 +49,8 @@ function arcade(){
     <div class="section-head"><div><h2>打开就能玩</h2><p>不用下载，也不用注册，点开就开始。</p></div>${jump('games',`全部 ${games.length} 个游戏`)}</div>
     <div class="screen"><img id="still" alt=""><video id="reel" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
       <button class="pause" id="pause"></button><div class="caption" id="caption"></div></div>
-    <div class="picker" role="group" aria-label="切换展示的游戏">${shows.map(([id])=>`<button data-show="${id}">${img(`assets/stage/${id}.jpg`,'')}<span>${esc(game(id).title)}</span></button>`).join('')}</div>
-    <div class="moods">${collections.map(c=>`<a href="#games/${c.id}">${img(cover(c.cover),'')}<div><h3>${c.name}</h3><p>${c.desc}</p></div><b>${inCollection(c).length}</b></a>`).join('')}</div>
+    <div class="picker" role="group" aria-label="切换展示的游戏">${shows.map(([id])=>`<button data-show="${id}">${img(preview('stage-'+id),'')}<span>${esc(game(id).title)}</span></button>`).join('')}</div>
+    <div class="moods">${collections.map(c=>`<a href="#games/${c.id}">${img(preview(c.cover),'')}<div><h3>${c.name}</h3><p>${c.desc}</p></div><b>${inCollection(c).length}</b></a>`).join('')}</div>
   </div></section>`
 }
 let stopArcade = ()=>{}
@@ -78,7 +79,7 @@ function startArcade(){
   video.onplaying=()=>video.classList.add('ready')
   pause.onclick=()=>{playing=!playing;sync()}
   document.querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>show(b.dataset.show))
-  const watcher=new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()},{threshold:.25})
+  const watcher=new IntersectionObserver(([e])=>{visible=e.intersectionRatio>=.25;sync()},{threshold:.25})
   watcher.observe($('.screen'))
   stopArcade=()=>{watcher.disconnect();video.pause();stopArcade=()=>{}}
   show(shows[0][0])
@@ -86,7 +87,7 @@ function startArcade(){
 function toolGrid(){
   const [spec,map,memory]=['feature-spec','feature-map','project-memory'].map(id=>tools.find(t=>t.id===id))
   const card=(t,when)=>`<a class="tool" href="#${t.id}"><div><span class="tile ${t.icon}">${icon(t.icon)}</span><small>${when}</small></div><h3>${t.name} ${icon('arrow')}</h3><p>${t.desc}</p></a>`
-  return `<div class="bento"><a class="tool lead-tool" href="#${memory.id}"><div class="art-side">${img('assets/memory.webp','')}</div><div class="copy"><small>一直留着</small><h3>${memory.name} ${icon('arrow')}</h3><p>${memory.desc}</p><p class="hosts">Codex · Claude Code · Google Antigravity</p></div></a>
+  return `<div class="bento"><a class="tool lead-tool" href="#${memory.id}"><div class="art-side">${img(preview('memory-art'),'')}</div><div class="copy"><small>一直留着</small><h3>${memory.name} ${icon('arrow')}</h3><p>${memory.desc}</p><p class="hosts">Codex · Claude Code · Google Antigravity</p></div></a>
     ${card(spec,'开工前')}${card(map,'开发后')}</div>`
 }
 function rows(list,showTag=true) {
@@ -94,7 +95,7 @@ function rows(list,showTag=true) {
 }
 function mediaGrid(list,cls='') {
   return `<div class="grid ${cls}">${list.map(x=>`<article class="media">
-    <a class="pick" href="#${x.id}"><div class="visual stage">${img(x.image,x.title,titled.includes(x.id)?'titled':'')}
+    <a class="pick" href="#${x.id}"><div class="visual stage">${img(preview(x.game||x.id),x.title,titled.includes(x.id)?'titled':'')}
     ${x.group==='games'?'':`<span class="badge">${esc(x.tag)}</span>`}${x.duration?`<span class="play">${icon('play')}</span><span class="time">${x.duration}</span>`:''}</div>${x.group==='games'?`<small>${esc(x.tag)}</small>`:''}<h3>${esc(x.title)}${icon('arrow')}</h3></a>
     <p>${esc(x.desc)}</p>${x.group==='games'?`<div class="gamebuttons">${ext(x.url,'立即玩','btn btn-play')}${jump(x.id,'截图与玩法')}</div>`:''}</article>`).join('')}</div>`
 }
