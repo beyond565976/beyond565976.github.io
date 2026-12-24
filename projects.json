@@ -1024,5 +1024,32 @@
         "caption": "泉水转向右岸，白鹭也飞到了新池子里"
       }
     ]
+  },
+  {
+    "id": "lavender-herd",
+    "title": "薰衣草山坡的牧羊犬",
+    "subtitle": "Lavender Herd",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/lavender-herd-web/",
+    "accent": "#8960ce",
+    "description": "风吹过一垄垄薰衣草，红领巾边牧正回头等你。跟在羊群后面跑，看它们汇成一条白色长河。试试从中间穿过去，两队羊会绕着山顶的小石屋跑向背坡。",
+    "highlights": [
+      "边牧赶羊",
+      "风吹花田",
+      "石墙牧道"
+    ],
+    "controls": "拖动小狗赶羊，拖空地转动视角。用滚轮或双指拉近，找找戴耳标的小羊。",
+    "screenshots": [
+      {
+        "src": "assets/covers/lavender-herd-0.jpg",
+        "caption": "红领巾边牧和花坡上的羊群"
+      },
+      {
+        "src": "assets/covers/lavender-herd-1.jpg",
+        "caption": "从中间穿过去，羊群分成两队绕山跑"
+      }
+    ]
   }
 ]
