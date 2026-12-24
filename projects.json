@@ -1159,5 +1159,32 @@
         "caption": "翘起雪檐，看滑雪者带着雪花腾空"
       }
     ]
+  },
+  {
+    "id": "croc-jam",
+    "title": "鳄鱼嘴大塞车",
+    "subtitle": "Croc Jam",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/croc-jam-web/",
+    "accent": "#3bd8a6",
+    "description": "把鳄鱼下巴往上推，让小跑车从牙缝里溜过去。等双层巴士排满外环，再把大嘴拉开，看它们一辆接一辆钻进隧道。",
+    "highlights": [
+      "牙缝限高",
+      "双层巴士绕行",
+      "车窗里的小挂件"
+    ],
+    "controls": "上下拖动下巴或红舌头，改变能通过的车高。拖空白处转动，滚轮或双指缩放，点「看尾巴」找出口。",
+    "screenshots": [
+      {
+        "src": "assets/covers/croc-jam-0.jpg",
+        "caption": "薄荷绿鳄鱼和它的两圈高架"
+      },
+      {
+        "src": "assets/covers/croc-jam-1.jpg",
+        "caption": "双层巴士从尾巴下钻出来"
+      }
+    ]
   }
 ]
