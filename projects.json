@@ -1105,5 +1105,32 @@
         "caption": "乐手和驮着柠檬的小毛驴抵达山顶"
       }
     ]
+  },
+  {
+    "id": "peacock-court",
+    "title": "彩釉孔雀庭",
+    "subtitle": "Peacock Court",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/peacock-court-web/",
+    "accent": "#168f88",
+    "description": "摇下一颗红石榴，拨动釉砖滑槽里的黄铜片。果子滚上星形高台，孔雀就滑翔下来开屏，耳廓狐趁机跑上露台撞铃。",
+    "highlights": [
+      "两条石榴滑道",
+      "孔雀开屏",
+      "耳廓狐撞铃"
+    ],
+    "controls": "点石榴树摇果子，点或拖黄铜片改道。拖空白处环顾，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/peacock-court-0.jpg",
+        "caption": "晨光落在石榴树和孔雀的尾羽上"
+      },
+      {
+        "src": "assets/covers/peacock-court-1.jpg",
+        "caption": "孔雀落到星形高台，耳廓狐溜上露台"
+      }
+    ]
   }
 ]
