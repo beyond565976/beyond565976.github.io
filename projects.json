@@ -1402,5 +1402,32 @@
         "caption": "背后多了一扇窗，蝙蝠穿堂飞向稻草人"
       }
     ]
+  },
+  {
+    "id": "petal-isle",
+    "title": "落樱成洲",
+    "subtitle": "Petal Isle",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/petal-isle-web/",
+    "accent": "#e87ba4",
+    "description": "摇一摇花枝，花瓣顺着翠绿河水漂走。堵住桥洞就积成花洲，狸猫来铺席，小舟绕去茶屋；漂进回湾，鸳鸯就来安家。",
+    "highlights": [
+      "摇枝落花",
+      "花瓣成洲",
+      "流水改道"
+    ],
+    "controls": "轻点或拉动花枝摇落花瓣，按住花洲可以拨开。拖动空白处环视，滚轮或双指缩放，点「桥背」看水位线。",
+    "screenshots": [
+      {
+        "src": "assets/covers/petal-isle-0.jpg",
+        "caption": "两株樱树夹着一弯翠绿河水"
+      },
+      {
+        "src": "assets/covers/petal-isle-1.jpg",
+        "caption": "花瓣堵住桥洞，狸猫在花洲上野餐"
+      }
+    ]
   }
 ]
