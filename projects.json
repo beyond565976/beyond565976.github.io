@@ -1348,5 +1348,32 @@
         "caption": "桥转向竹林，孔明灯飞上山间夜空"
       }
     ]
+  },
+  {
+    "id": "gacha-tower",
+    "title": "扭蛋塔",
+    "subtitle": "Gacha Tower",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/gacha-tower-web/",
+    "accent": "#e83c65",
+    "description": "糖果店的猫耳扭蛋机里住着糖纸小人。攒三颗青蛋压下秤盘，让左边的小屋开窗。换颗大粉蛋堵住右坡，看看谁会滚进前院。",
+    "highlights": [
+      "推塔分流",
+      "秤盘吊桥",
+      "糖纸滑梯"
+    ],
+    "controls": "点或拨旋钮选色，按星星键出蛋。左右推玻璃舱改变落点。拖空白处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/gacha-tower-0.jpg",
+        "caption": "糖果橱窗里的猫耳扭蛋机"
+      },
+      {
+        "src": "assets/covers/gacha-tower-1.jpg",
+        "caption": "左窗打开，糖纸小人借着粉蛋滚进前院"
+      }
+    ]
   }
 ]
