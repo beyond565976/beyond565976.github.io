@@ -1780,5 +1780,32 @@
         "caption": "低射开出巨花，暗藤退去，月蛾飞出石门"
       }
     ]
+  },
+  {
+    "id": "giraffe-bridge",
+    "title": "长颈鹿桥",
+    "subtitle": "Giraffe Bridge",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/giraffe-bridge-web/",
+    "accent": "#f0916c",
+    "description": "拿嫩枝逗长颈鹿，脖子跟着你的手弯。举高，颈梯接上树屋，猴子去搬新家；压低，脖子变滑梯，小象溅起的水会把乌龟送去后山。",
+    "highlights": [
+      "弯脖成桥",
+      "猴子搬家",
+      "小象滑水"
+    ],
+    "controls": "拖动小鸟衔着的嫩枝弯脖子，拖动空白处环视，滚轮或双指缩放。点尾巴上的门铃，或点「看后山」。",
+    "screenshots": [
+      {
+        "src": "assets/covers/giraffe-bridge-0.jpg",
+        "caption": "花斑是小窗，脖子绕着楼梯"
+      },
+      {
+        "src": "assets/covers/giraffe-bridge-1.jpg",
+        "caption": "脖子压低成滑梯，小象冲向水塘"
+      }
+    ]
   }
 ]
