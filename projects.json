@@ -1537,5 +1537,32 @@
         "caption": "霜桥接上灯台，小鼠从融孔里钻出来"
       }
     ]
+  },
+  {
+    "id": "balloon-market",
+    "title": "气球早市",
+    "subtitle": "Balloon Market",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/balloon-market-web/",
+    "accent": "#ee5545",
+    "description": "湖上晨雾还没散，热气球已经挂着吊篮出摊了。把气球压低，风送它去码头接鸭子。升高，它会飘到崖边，山羊下来支摊。两只气球停得一样高，中间就自己搭起木板。",
+    "highlights": [
+      "高度选风向",
+      "等高搭桥",
+      "山羊开市"
+    ],
+    "controls": "上下拖动气球改变高度，拖动空白处环视，滚轮或双指缩放。点「球囊背面」看晾衣绳，点「邮差的床」去看吊篮底下。",
+    "screenshots": [
+      {
+        "src": "assets/covers/balloon-market-0.jpg",
+        "caption": "晨雾湖面上，热气球挂着吊篮出摊"
+      },
+      {
+        "src": "assets/covers/balloon-market-1.jpg",
+        "caption": "红气球飘到崖边，山羊下来开早市"
+      }
+    ]
   }
 ]
