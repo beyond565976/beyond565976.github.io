@@ -1591,5 +1591,32 @@
         "caption": "左枝回弹，松鼠走到鸟巢旁"
       }
     ]
+  },
+  {
+    "id": "ribbon-fir",
+    "title": "缎带圣诞树",
+    "subtitle": "Ribbon Fir",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/ribbon-fir-web/",
+    "accent": "#b3203a",
+    "description": "捏住金铃往旁边拉，冷杉就转起来，把酒红缎带缠上身。缠得密，姜饼人沿缓坡挨户串门；缠得疏，礼物顺着滑梯冲到雪地，驯鹿雪橇捡满就飞走。",
+    "highlights": [
+      "疏密成坡",
+      "姜饼人串门",
+      "雪橇出发"
+    ],
+    "controls": "拖住金铃往右缠、往左退，手抬平是缓坡，压低是滑梯。拖动空白处环视，滚轮或双指缩放。点「树后」看小鼠拆礼物。",
+    "screenshots": [
+      {
+        "src": "assets/covers/ribbon-fir-0.jpg",
+        "caption": "雪夜里，酒红缎带从树冠垂到雪地"
+      },
+      {
+        "src": "assets/covers/ribbon-fir-1.jpg",
+        "caption": "一圈压一圈，家家亮灯，姜饼人出门串门"
+      }
+    ]
   }
 ]
