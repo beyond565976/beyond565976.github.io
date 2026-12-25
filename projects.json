@@ -1726,5 +1726,32 @@
         "caption": "雪堆接上窗台，雪兔从二楼回家"
       }
     ]
+  },
+  {
+    "id": "strawberry-dock",
+    "title": "草莓船坞",
+    "subtitle": "Strawberry Dock",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/strawberry-dock-web/",
+    "accent": "#e92f49",
+    "description": "从大蛋糕上切一块，它就是一条船。两边草莓一样多就直驶对岸，一边多就往另一边拐，全坐一侧只会原地兜圈。看看它们会泡进茶里，还是坐上布丁的头顶。",
+    "highlights": [
+      "切蛋糕造船",
+      "草莓划桨",
+      "四个港口"
+    ],
+    "controls": "按住蛋糕绕圆心拖出一块，松手下刀。点船上的草莓换边划。拖动空白处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/strawberry-dock-0.jpg",
+        "caption": "缺了一角的草莓蛋糕，停在薄荷蓝的牛奶湾里"
+      },
+      {
+        "src": "assets/covers/strawberry-dock-1.jpg",
+        "caption": "草莓跳进茶里泡澡，小老鼠在方糖码头接船"
+      }
+    ]
   }
 ]
