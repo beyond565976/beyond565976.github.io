@@ -1483,5 +1483,32 @@
         "caption": "顶针小鼠走过花桥，拽紧的线把溪水引去浇花"
       }
     ]
+  },
+  {
+    "id": "stitch-plush",
+    "title": "缝一只滚滚",
+    "subtitle": "Stitch a Plush",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/stitch-plush-web/",
+    "accent": "#e8387a",
+    "description": "在绒布上画一圈，剪下来的布会鼓成一只活玩偶。圆团顺坡滚进床底找尘球，长豆荚横在线轴之间搭成桥，后来的小家伙踩着它去窗台。",
+    "highlights": [
+      "画出玩偶",
+      "圆团找尘球",
+      "豆荚搭桥"
+    ],
+    "controls": "在绒布上画圈剪出玩偶，按住玩偶可以拎起来挪位置。拖空白处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/stitch-plush-0.jpg",
+        "caption": "胖星星扒着线轴，想去对面的窗台"
+      },
+      {
+        "src": "assets/covers/stitch-plush-1.jpg",
+        "caption": "缝条长豆荚搭桥，大家排队过去"
+      }
+    ]
   }
 ]
