@@ -1618,5 +1618,32 @@
         "caption": "一圈压一圈，家家亮灯，姜饼人出门串门"
       }
     ]
+  },
+  {
+    "id": "bougainvillea-town",
+    "title": "九重葛白城",
+    "subtitle": "Bougainvillea Town",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/bougainvillea-town-web/",
+    "accent": "#e3127c",
+    "description": "正午的海崖白城，一股九重葛探出墙角。拖着藤尖走，跨过窄巷长成花拱，猫就从拱顶去钟楼；垂下海崖织成藤梯，渔夫爬上来，空院变成鱼市。藤只有这么长，给谁用由你定。",
+    "highlights": [
+      "牵藤生长",
+      "猫过花拱",
+      "崖上鱼市"
+    ],
+    "controls": "拖动藤尖牵藤，抓住藤身任意处可以改道。拖动空白处环视，滚轮或双指缩放，点「城背」看层叠内院。",
+    "screenshots": [
+      {
+        "src": "assets/covers/bougainvillea-town-0.jpg",
+        "caption": "玫红花藤探出墙角，猫坐在屋檐上等一条路"
+      },
+      {
+        "src": "assets/covers/bougainvillea-town-1.jpg",
+        "caption": "藤梯垂到礁台，渔夫上来开了鱼市"
+      }
+    ]
   }
 ]
