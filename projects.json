@@ -1429,5 +1429,32 @@
         "caption": "花瓣堵住桥洞，狸猫在花洲上野餐"
       }
     ]
+  },
+  {
+    "id": "duckling-parade",
+    "title": "跟错啦，小鸭",
+    "subtitle": "Duckling Parade",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/duckling-parade-web/",
+    "accent": "#f2b705",
+    "description": "把快要破壳的彩蛋放到谁身边，小鸭就认谁当妈妈。跟着红鲤钻石桥，骑上龟背翻过堤坝，或者排成一串跟着哥哥走。堤后的水巷里，真正的鸭妈妈还在打盹。",
+    "highlights": [
+      "认错妈妈",
+      "骑龟过堤",
+      "浮萍水巷"
+    ],
+    "controls": "拖动彩蛋或小鸭，松手后它会认最近的游伴。拖空白处环视，滚轮或双指缩放。点「看水巷」绕到堤后。",
+    "screenshots": [
+      {
+        "src": "assets/covers/duckling-parade-0.jpg",
+        "caption": "刚破壳的小鸭站在睡莲上，头顶还扣着半只蛋壳"
+      },
+      {
+        "src": "assets/covers/duckling-parade-1.jpg",
+        "caption": "两只小鸭骑着乌龟翻过堤坝，在浮萍水巷遇见熟睡的鸭妈妈"
+      }
+    ]
   }
 ]
