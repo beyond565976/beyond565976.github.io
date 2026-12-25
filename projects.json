@@ -1510,5 +1510,32 @@
         "caption": "缝条长豆荚搭桥，大家排队过去"
       }
     ]
+  },
+  {
+    "id": "frost-window",
+    "title": "霜窗",
+    "subtitle": "Frost Window",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/frost-window-web/",
+    "accent": "#6fb7f5",
+    "description": "雪夜里，一扇爬满霜蕨的窗。快划，指尖后面冻出一道霜桥，银蛾顺着它滑向灯台；按住，冰融成小孔，窗里的小鼠提着灯钻了出来。",
+    "highlights": [
+      "快划结桥",
+      "慢按融孔",
+      "窗里窗外"
+    ],
+    "controls": "在玻璃上快划结霜桥，按住融孔，轻点结一朵冰星。拖动窗外空处环视，滚轮或双指缩放，点「进屋」绕到烛火那一侧。",
+    "screenshots": [
+      {
+        "src": "assets/covers/frost-window-0.jpg",
+        "caption": "霜蕨爬满窗，银蛾停在冰花上"
+      },
+      {
+        "src": "assets/covers/frost-window-1.jpg",
+        "caption": "霜桥接上灯台，小鼠从融孔里钻出来"
+      }
+    ]
   }
 ]
