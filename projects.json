@@ -243,21 +243,21 @@
     "date": "2026",
     "url": "https://beyond565976.github.io/sunwake-web/",
     "accent": "#f69540",
-    "description": "化身朱雀，循日环穿过山峡，乘风冲刺，俯瞰霞海与天阙。五章十五关，通关开启无尽模式。",
+    "description": "化身朱雀，贴着墨浪和悬云的金线盗火。带两束回羽，还是攒满三束穿环化凤？飞过五章十五关，开启无尽逐日。",
     "highlights": [
-      "穿环冲刺",
-      "星灯牵引",
-      "御风滑翔"
+      "掠潮盗火",
+      "穿环化凤",
+      "涅槃重飞"
     ],
-    "controls": "移动鼠标、按方向键或 WASD、单指拖动，控制上下左右和斜飞。跟着远处的日环飞，靠近时用青羽对准环心，穿环保持全速，正中额外提速。Esc 暂停，M 切换声音。",
+    "controls": "移动鼠标、按方向键或 WASD、单指拖动。贴金线取火，远离浪尖落袋，两束起回一羽。满三束穿环化凤，赤环火值翻倍。Esc 暂停，M 切换声音。",
     "screenshots": [
       {
         "src": "assets/covers/sunwake-0.jpg",
-        "caption": "朱雀初啼，霞海启程"
+        "caption": "霞海初羽，贴浪掠火"
       },
       {
         "src": "assets/covers/sunwake-1.jpg",
-        "caption": "日蚀之下，星灯升空"
+        "caption": "星河夜渡，灯火映潮"
       }
     ]
   },
