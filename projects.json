@@ -1753,5 +1753,32 @@
         "caption": "草莓跳进茶里泡澡，小老鼠在方糖码头接船"
       }
     ]
+  },
+  {
+    "id": "firework-garden",
+    "title": "花火夜园",
+    "subtitle": "Firework Garden",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/firework-garden-web/",
+    "accent": "#ff5c93",
+    "description": "在石桥上点一支纸壳烟花。高抛，火种散落池面，长成一路发光的花，夜蛾沿花跳去对岸。低射，整颗开成一朵巨花，照退暗藤，石门就开了。",
+    "highlights": [
+      "弹道种花",
+      "夜蛾花路",
+      "照开石门"
+    ],
+    "controls": "按住烟花筒蓄力，拖动调方向和仰角，松手点放。拖动空白处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/firework-garden-0.jpg",
+        "caption": "石桥上五支烟花筒，池心一株光花"
+      },
+      {
+        "src": "assets/covers/firework-garden-1.jpg",
+        "caption": "低射开出巨花，暗藤退去，月蛾飞出石门"
+      }
+    ]
   }
 ]
