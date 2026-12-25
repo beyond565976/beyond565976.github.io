@@ -1375,5 +1375,32 @@
         "caption": "左窗打开，糖纸小人借着粉蛋滚进前院"
       }
     ]
+  },
+  {
+    "id": "pumpkin-lantern",
+    "title": "南瓜灯里的夜航",
+    "subtitle": "Pumpkin Lantern",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/pumpkin-lantern-web/",
+    "accent": "#ff8a2a",
+    "description": "在巨型南瓜灯上下刀。戳几个小孔，萤火虫就搬进来，光也变成薄荷色。前后各开一扇窗，倒吊的蝙蝠便穿堂而过，飞去点亮稻草人、铃铛巢屋或月池。从南瓜的眼睛往里看，籽壳吊床上还睡着一只睡鼠。",
+    "highlights": [
+      "雕刻瓜灯",
+      "蝙蝠航线",
+      "夜行旅馆"
+    ],
+    "controls": "在瓜皮上点一下戳小孔，画个圈挖一扇窗。拖动空白处环视，滚轮或双指缩放。前后两扇窗相望时，蝙蝠从后开的那扇飞出去。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pumpkin-lantern-0.jpg",
+        "caption": "月夜果园，蝙蝠倒吊在瓜藤上"
+      },
+      {
+        "src": "assets/covers/pumpkin-lantern-1.jpg",
+        "caption": "背后多了一扇窗，蝙蝠穿堂飞向稻草人"
+      }
+    ]
   }
 ]
