@@ -1699,5 +1699,32 @@
         "caption": "花苞亮灯沉下，刺猬和小蝾螈在水底喝茶"
       }
     ]
+  },
+  {
+    "id": "hourglass-snow",
+    "title": "两头下雪的村庄",
+    "subtitle": "Hourglass Snow",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/hourglass-snow-web/",
+    "accent": "#f3c469",
+    "description": "水晶沙漏里住着两座红顶雪村，尖顶对着尖顶，共用同一份雪。往一侧倒，雪堆接上阁楼窗台，雪兔从二楼回家。缓缓横扫，雪橇就能穿村而过，而上面那座村庄正一点点开春。",
+    "highlights": [
+      "倾倒沙漏",
+      "两村共雪",
+      "雪兔回家"
+    ],
+    "controls": "按住金色腰环拖动，沙漏跟着倾倒。拖空白处环视，滚轮或双指缩放。点「翻转沙漏」换另一座村庄等雪。",
+    "screenshots": [
+      {
+        "src": "assets/covers/hourglass-snow-0.jpg",
+        "caption": "两座钟楼的金尖，几乎在漏口相碰"
+      },
+      {
+        "src": "assets/covers/hourglass-snow-1.jpg",
+        "caption": "雪堆接上窗台，雪兔从二楼回家"
+      }
+    ]
   }
 ]
