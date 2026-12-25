@@ -1645,5 +1645,32 @@
         "caption": "藤梯垂到礁台，渔夫上来开了鱼市"
       }
     ]
+  },
+  {
+    "id": "dragon-bridge",
+    "title": "借龙过街",
+    "subtitle": "Dragon Bridge",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/dragon-bridge-web/",
+    "accent": "#e2391f",
+    "description": "拖着绣球引一条朱红长龙飞过水乡。牵它过河，两岸的小狮子踩着龙背会师。绕鼓楼盘上去，龙身就成了通往楼顶的梯子。龙只有这么长，前面铺一段，尾巴就收一段。",
+    "highlights": [
+      "绣球引龙",
+      "狮子会师",
+      "登楼擂鼓"
+    ],
+    "controls": "拖绣球引龙，松手龙身停在空中。拖空白处环视，滚轮或双指缩放。点「鼓楼内窗」从楼里往外看。",
+    "screenshots": [
+      {
+        "src": "assets/covers/dragon-bridge-0.jpg",
+        "caption": "墨青夜色里，长龙翻过黛瓦回头看你"
+      },
+      {
+        "src": "assets/covers/dragon-bridge-1.jpg",
+        "caption": "两只小狮子踩着龙背在河心会师"
+      }
+    ]
   }
 ]
