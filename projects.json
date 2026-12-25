@@ -1564,5 +1564,32 @@
         "caption": "红气球飘到崖边，山羊下来开早市"
       }
     ]
+  },
+  {
+    "id": "butterfly-bough",
+    "title": "蝶压枝头",
+    "subtitle": "Butterfly Bough",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/butterfly-bough-web/",
+    "accent": "#238bd8",
+    "description": "一群蓝闪蝶有多重？朝另一枝挥挥手，看悬屋弹到鸟巢边，或轻轻落下接小鹿回家。转到树背，等一双枯叶色的翅膀合拢。",
+    "highlights": [
+      "挥手赶蝶",
+      "悬屋升降",
+      "树洞藏灯"
+    ],
+    "controls": "点左右蝶群互送，或从蝶群朝另一枝划动。拖动空白环视，滚轮、双指或加减按钮缩放。点 ↺ 回到初始状态。",
+    "screenshots": [
+      {
+        "src": "assets/covers/butterfly-bough-0.jpg",
+        "caption": "蓝闪蝶停满晨光中的枝头"
+      },
+      {
+        "src": "assets/covers/butterfly-bough-1.jpg",
+        "caption": "左枝回弹，松鼠走到鸟巢旁"
+      }
+    ]
   }
 ]
