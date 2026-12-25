@@ -1672,5 +1672,32 @@
         "caption": "两只小狮子踩着龙背在河心会师"
       }
     ]
+  },
+  {
+    "id": "lotus-court",
+    "title": "睡莲浮沉水庭",
+    "subtitle": "Lotus Court",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/lotus-court-web/",
+    "accent": "#f58fb2",
+    "description": "一盆清水里浮着一朵巨莲。把花瓣往外拨，花就浮起来，刺猬踩着花瓣去对岸喝茶；往中间拢，天色转暮，花苞亮着灯沉下去，小蝾螈从藕洞游进气泡小屋。",
+    "highlights": [
+      "开合定浮沉",
+      "水上花桥",
+      "水下藕洞"
+    ],
+    "controls": "捏住花瓣往外拨或往中间拢，拖动空白处环视，滚轮或双指缩放。点「潜到水下」抬头看叶脉透光。",
+    "screenshots": [
+      {
+        "src": "assets/covers/lotus-court-0.jpg",
+        "caption": "巨莲半开，小青蛙坐在金蕊里"
+      },
+      {
+        "src": "assets/covers/lotus-court-1.jpg",
+        "caption": "花苞亮灯沉下，刺猬和小蝾螈在水底喝茶"
+      }
+    ]
   }
 ]
