@@ -1456,5 +1456,32 @@
         "caption": "两只小鸭骑着乌龟翻过堤坝，在浮萍水巷遇见熟睡的鸭妈妈"
       }
     ]
+  },
+  {
+    "id": "embroidery-hoop",
+    "title": "双面绣绷花墟",
+    "subtitle": "Two-Sided Hoop",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/embroidery-hoop-web/",
+    "accent": "#3fb3a6",
+    "description": "一根彩线穿过两个绣眼，正反两面同时变样。往上提，正面拱起花桥，小老鼠过溪去卖花。往下拽，正面勒出水沟、浇开雏菊，背面垂下吊床，夜蛾点灯开市。",
+    "highlights": [
+      "正反两面",
+      "提线成桥",
+      "吊床夜市"
+    ],
+    "controls": "从一个绣眼拖线到另一个绣眼，再捏住线上提或下拽。拖动空白处环视，滚轮或双指缩放，点「看背面」绕到绣绷后面。",
+    "screenshots": [
+      {
+        "src": "assets/covers/embroidery-hoop-0.jpg",
+        "caption": "水碧亚麻上的刺绣小村，镜子里照着背面的线轴街"
+      },
+      {
+        "src": "assets/covers/embroidery-hoop-1.jpg",
+        "caption": "顶针小鼠走过花桥，拽紧的线把溪水引去浇花"
+      }
+    ]
   }
 ]
