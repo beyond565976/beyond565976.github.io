@@ -2054,5 +2054,36 @@
         "caption": "窗侧变成了地面"
       }
     ]
+  },
+  {
+    "id": "oven-bloom",
+    "title": "铸铁酵面炉",
+    "subtitle": "Oven Bloom",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/oven-bloom-web/",
+    "accent": "#128599",
+    "description": "循着面团下的气泡划一刀，拉动红把手。看麦穗耳沿刀痕翻起，或让果仁从侧腹蹦进接盘。",
+    "highlights": [
+      "自由割纹",
+      "分区泄压",
+      "蒸汽铜风叶"
+    ],
+    "controls": "在面团上拖刀，下拉红把手烘烤。拖空处环看，滚轮或双指缩放，点重揉再试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/oven-bloom-0.jpg",
+        "caption": "气泡正从薄皮下面升起"
+      },
+      {
+        "src": "assets/covers/oven-bloom-1.jpg",
+        "caption": "沿斜刀翘起的焦脆麦穗耳"
+      },
+      {
+        "src": "assets/covers/oven-bloom-2.jpg",
+        "caption": "侧腹翻开，果仁落进接盘"
+      }
+    ]
   }
 ]
