@@ -2000,5 +2000,32 @@
         "caption": "沿泥滑道来到花伞集市"
       }
     ]
+  },
+  {
+    "id": "whalefall-vents",
+    "title": "鲸落热泉箱",
+    "subtitle": "Whale Fall",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/whalefall-vents-web/",
+    "accent": "#4edcca",
+    "description": "小鳗钻过鲸颅，红管虫在断肋间探头。拨一拨热泉上的骨片，看看谁会循着养分而来。",
+    "highlights": [
+      "骨腔分流",
+      "髓雾沉降",
+      "等足虫掘锚"
+    ],
+    "controls": "左右移骨片、向上撬髓腔，也可轻点。拖空处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/whalefall-vents-0.jpg",
+        "caption": "鲸颅中的小鳗"
+      },
+      {
+        "src": "assets/covers/whalefall-vents-1.jpg",
+        "caption": "热流托起水母"
+      }
+    ]
   }
 ]
