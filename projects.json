@@ -1892,5 +1892,32 @@
         "caption": "熔岩改道，留下黑曜石滩"
       }
     ]
+  },
+  {
+    "id": "orbital-salvage",
+    "title": "星轨拆船坞",
+    "subtitle": "Orbital Salvage",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/orbital-salvage-web/",
+    "accent": "#70dcff",
+    "description": "蔚蓝行星上空，科考船还在缓缓翻转。划开支梁让金帆接住阳光，或先放出一股冷气，看机械蟹追着冰晶绕过船底。",
+    "highlights": [
+      "金帆供电",
+      "双向喷气",
+      "机械蟹追冰"
+    ],
+    "controls": "按住黄标划开放帆，蓝标划开泄压。拖动空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/orbital-salvage-0.jpg",
+        "caption": "极光号与红色机械蟹"
+      },
+      {
+        "src": "assets/covers/orbital-salvage-1.jpg",
+        "caption": "展开金箔帆，舱灯接连亮起"
+      }
+    ]
   }
 ]
