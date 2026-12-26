@@ -2027,5 +2027,32 @@
         "caption": "热流托起水母"
       }
     ]
+  },
+  {
+    "id": "sixway-flat",
+    "title": "六面公寓",
+    "subtitle": "Sixway Flat",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/sixway-flat-web/",
+    "accent": "#61cfbe",
+    "description": "小猫在珊瑚沙发上打盹，泳池却挂在墙上。轻轻转动重力，看猫借势跃上窗台。再甩一下，水珠撞上灯罩，沙发翻过唱片柜。",
+    "highlights": [
+      "六面重力",
+      "空中改向",
+      "窗边睡猫"
+    ],
+    "controls": "将金珠拖向房间周围的方位，松手落定。拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/sixway-flat-0.jpg",
+        "caption": "泳池旁的午睡"
+      },
+      {
+        "src": "assets/covers/sixway-flat-1.jpg",
+        "caption": "窗侧变成了地面"
+      }
+    ]
   }
 ]
