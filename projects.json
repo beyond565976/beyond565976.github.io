@@ -1834,5 +1834,36 @@
         "caption": "铜鸟报时，暖窝开饭"
       }
     ]
+  },
+  {
+    "id": "magnet-mutt",
+    "title": "磁力废品湾",
+    "subtitle": "Magnet Mutt",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/magnet-mutt-web/",
+    "accent": "#29bdb2",
+    "description": "铁皮狗拖着锅盖等在浅湾。吸起船边的长腿，跨过水坎叼回浮果，或换上宽轮，在沙滩轧出两道弯弯的车辙。",
+    "highlights": [
+      "磁力换装",
+      "浅滩捞果",
+      "幼犬追果"
+    ],
+    "controls": "拖长腿或宽轮到肩、髋装上，拖关节拆换。点红果或地面出发，拖空处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/magnet-mutt-0.jpg",
+        "caption": "拖着锅盖的铁皮狗"
+      },
+      {
+        "src": "assets/covers/magnet-mutt-1.jpg",
+        "caption": "长腿把浮果带上沙滩"
+      },
+      {
+        "src": "assets/covers/magnet-mutt-2.jpg",
+        "caption": "宽轮推果留下车辙"
+      }
+    ]
   }
 ]
