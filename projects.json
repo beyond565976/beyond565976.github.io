@@ -1946,5 +1946,32 @@
         "caption": "满载的红列车"
       }
     ]
+  },
+  {
+    "id": "mirror-menagerie",
+    "title": "镜后动物园",
+    "subtitle": "Mirror Menagerie",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/mirror-menagerie-web/",
+    "accent": "#28aa9f",
+    "description": "白鹿在尝一颗镜中果，长耳兔倒挂在月光下。慢慢拉开两扇金框，看谁先追着红果穿过镜子。",
+    "highlights": [
+      "倒悬庭院",
+      "开镜分果",
+      "自由环视"
+    ],
+    "controls": "向外拉金钮开镜，向内合拢，上下换落点。拖空处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/mirror-menagerie-0.jpg",
+        "caption": "白鹿尝果与倒挂的庭院"
+      },
+      {
+        "src": "assets/covers/mirror-menagerie-1.jpg",
+        "caption": "小兔分果，白鹿跃入镜中"
+      }
+    ]
   }
 ]
