@@ -1865,5 +1865,32 @@
         "caption": "宽轮推果留下车辙"
       }
     ]
+  },
+  {
+    "id": "obsidian-breakers",
+    "title": "黑曜熔岩岛",
+    "subtitle": "Obsidian Breakers",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/obsidian-breakers-web/",
+    "accent": "#ff632d",
+    "description": "掀起蓝色碎浪，在熔河上凝出黑曜石。看岩壳被顶出红裂纹，或让滚烫的河流转进侧洞。",
+    "highlights": [
+      "提浪冷却",
+      "蓄压破壳",
+      "熔河改道"
+    ],
+    "controls": "从海面拖向窄口松手，或沿河口划过多段。拖岩壁旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/obsidian-breakers-0.jpg",
+        "caption": "破火山口下的熔河"
+      },
+      {
+        "src": "assets/covers/obsidian-breakers-1.jpg",
+        "caption": "熔岩改道，留下黑曜石滩"
+      }
+    ]
   }
 ]
