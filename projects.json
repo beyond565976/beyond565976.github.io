@@ -1807,5 +1807,32 @@
         "caption": "脖子压低成滑梯，小象冲向水塘"
       }
     ]
+  },
+  {
+    "id": "dust-ranch",
+    "title": "尘埃牧场",
+    "subtitle": "Dust Ranch",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/dust-ranch-web/",
+    "accent": "#69cecf",
+    "description": "怀表停了，卡在齿间的银绒却是瓢虫一家的口粮。用小风箱沿表盘搬运绒尘，翻到背面看看发条边的运粮队。",
+    "highlights": [
+      "双向风箱",
+      "齿轮报时",
+      "瓢虫暖窝"
+    ],
+    "controls": "按住风箱左右两侧吸或吹，拖喷嘴瞄准。拖空白转动，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/dust-ranch-0.jpg",
+        "caption": "星图表盘上的绒尘"
+      },
+      {
+        "src": "assets/covers/dust-ranch-1.jpg",
+        "caption": "铜鸟报时，暖窝开饭"
+      }
+    ]
   }
 ]
