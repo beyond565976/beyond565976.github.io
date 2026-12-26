@@ -1973,5 +1973,32 @@
         "caption": "小兔分果，白鹿跃入镜中"
       }
     ]
+  },
+  {
+    "id": "clay-orbit",
+    "title": "拉坯星球",
+    "subtitle": "Clay Orbit",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/clay-orbit-web/",
+    "accent": "#ef795c",
+    "description": "青瓷转盘上睡着一只猫耳杯。把杯沿摊开，让戴芽的小泥人滑到花伞集市，或向上收出细颈，让菜藤落进窗台花盆里开花。",
+    "highlights": [
+      "湿泥拉坯",
+      "杯中小街",
+      "垂藤搭桥"
+    ],
+    "controls": "拖金色杯沿向外摊开或向上收口，拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/clay-orbit-0.jpg",
+        "caption": "晾衣绳下的猫耳杯城"
+      },
+      {
+        "src": "assets/covers/clay-orbit-1.jpg",
+        "caption": "沿泥滑道来到花伞集市"
+      }
+    ]
   }
 ]
