@@ -1919,5 +1919,32 @@
         "caption": "展开金箔帆，舱灯接连亮起"
       }
     ]
+  },
+  {
+    "id": "borrowed-distance",
+    "title": "借远山",
+    "subtitle": "Borrowed Distance",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/borrowed-distance-web/",
+    "accent": "#32a7aa",
+    "description": "窗外是远山，杯口坐着小钓客。把红列车推向书架深处接走旅客，或把茶杯拉近，看金鱼跃进桌边的鱼缸。",
+    "highlights": [
+      "透视变形",
+      "书架车站",
+      "杯中金鱼"
+    ],
+    "controls": "按住红车或茶杯，上推放大、下拉缩小，松手落稳。拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/borrowed-distance-0.jpg",
+        "caption": "晨光下的远山站"
+      },
+      {
+        "src": "assets/covers/borrowed-distance-1.jpg",
+        "caption": "满载的红列车"
+      }
+    ]
   }
 ]
