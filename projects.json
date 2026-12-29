@@ -2112,5 +2112,32 @@
         "caption": "冰山翻身，船舷出水"
       }
     ]
+  },
+  {
+    "id": "chickzilla",
+    "title": "怪兽借位片场",
+    "subtitle": "Chickzilla",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/chickzilla-web/",
+    "accent": "#f5c444",
+    "description": "推动海边片场的摄影车，让一只发条小黄鸡长成巨兽。快门一响，空货车会被掀入海里，还是载着小鸡驶过灯塔？",
+    "highlights": [
+      "实时借位取景",
+      "巨喙撬翻货车",
+      "环岛搭便车"
+    ],
+    "controls": "拖摄影车调远近和横移，点红快门拍照。拖空白转动，滚轮或双指缩放，重拍复位。",
+    "screenshots": [
+      {
+        "src": "assets/covers/chickzilla-0.jpg",
+        "caption": "海堤上的借位片场"
+      },
+      {
+        "src": "assets/covers/chickzilla-1.jpg",
+        "caption": "巨鸡掀车入海"
+      }
+    ]
   }
 ]
