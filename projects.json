@@ -2301,5 +2301,32 @@
         "caption": "一条宽弧送雪球出门"
       }
     ]
+  },
+  {
+    "id": "scrap-swing",
+    "title": "废车钓塔",
+    "subtitle": "Scrap Swing",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/scrap-swing-web/",
+    "accent": "#ffb10b",
+    "description": "在浮动修车场吊起一串糖果色废车，逐辆压成铁饼。抽出底轴，看两辆车一起冲进咬口。",
+    "highlights": [
+      "穿窗钢轴",
+      "电磁吊机",
+      "液压卡床"
+    ],
+    "controls": "拖车顶提起，移到压床上方松手，再点吸盘放下一辆。横拉红色轴头抽轴，拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/scrap-swing-0.jpg",
+        "caption": "歪塔下的斜轨"
+      },
+      {
+        "src": "assets/covers/scrap-swing-1.jpg",
+        "caption": "穿窗轴吊起双车"
+      }
+    ]
   }
 ]
