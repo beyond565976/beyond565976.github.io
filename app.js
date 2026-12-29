@@ -166,7 +166,7 @@ function gameDetail(x){
     <div class="thumbs">${x.screenshots.map((s,i)=>`<button aria-pressed="${i===0}" data-shot="${i}">${img(s.src,s.caption)}</button>`).join('')}</div>
     <div class="howto"><div><h2>怎么玩</h2><p>${esc(x.controls||x.description)}</p></div>${x.highlights?.length?`<div><h2>看点</h2><ul>${x.highlights.map(h=>`<li>${esc(h)}</li>`).join('')}</ul></div>`:''}</div>
     ${[...clips,...prompts].filter(p=>p.game===x.id).map(p=>jump(p.id,p.title)).join(' ')}
-    ${x.id.startsWith('lantern-cove')?jump('lights',notes[1].title):''}
+    ${x.id==='lantern-cove-v2'?jump('lights',notes[1].title):''}
     <section class="block">${heading('game','同类作品',jump('games/'+collectionOf(x).id,collectionOf(x).name))}${mediaGrid(similar(x),'games')}</section>`
 }
 function detail(x){
@@ -179,7 +179,7 @@ function detail(x){
   else if(x.text&&!x.game)body=`<figure>${img(x.image,x.title,'illustration')}<figcaption>使用内置 imagegen 工具生成 · 下方为原始提示词</figcaption></figure><h2>${x.spec}</h2><p>${x.check}</p>${snippet(x.text)}${x.id==='studio-art'?jump('home','回到首页'):jump('project-memory','阅读 Project Memory 介绍')}`
   else if(x.text)body=`<figure>${img(x.image,'游戏截图','wide')}<figcaption>参考画面来自游戏实机。以下为创作草案，尚未试生成。</figcaption></figure><h2>${x.spec}</h2>${snippet(x.text)}<h2>试生成时看什么</h2><p>${x.check}</p>${jump(x.game,'查看原作与其他画面')}`
   else if(x.duration)body=`<video class="wide" controls playsinline preload="metadata" poster="${x.image}" src="videos/${x.game}.mp4"></video><p>游戏实机录制 · ${x.duration}</p><div class="buttons">${ext(game(x.game).url,'玩这款游戏')}${jump(x.game,'截图与玩法')}</div>`
-  else body=(x.id==='lights'?`<div class="pair"><a href="https://beyond565976.github.io/lantern-cove-web/" target="_blank" rel="noopener">${img('assets/covers/lantern-cove-0.jpg','灯湾 · 初版')}灯湾 · 初版 →</a><a href="#lantern-cove-v2">${img(cover('lantern-cove-v2'),game('lantern-cove-v2').title)}${game('lantern-cove-v2').title} →</a></div>`:'')+x.sections.map(([h,p])=>`<h2>${h}</h2><p>${p}</p>`).join('')+jump(x.related,'相关作品 · '+item(x.related).title)
+  else body=(x.id==='lights'?`<div class="pair"><div>${img('assets/covers/lantern-cove-0.jpg','灯湾 · 初版')}灯湾 · 初版（已下线）</div><a href="#lantern-cove-v2">${img(cover('lantern-cove-v2'),game('lantern-cove-v2').title)}${game('lantern-cove-v2').title} →</a></div>`:'')+x.sections.map(([h,p])=>`<h2>${h}</h2><p>${p}</p>`).join('')+jump(x.related,'相关作品 · '+item(x.related).title)
   app.innerHTML=`<article class="reader ${x.group==='games'?'wide-reader':''}"><div class="row"><a class="plain" href="#${x.group==='games'?gamesView:x.group}">${icon('back')}${pages[x.group]}</a><button class="plain" id="share">${icon('share')}复制链接</button></div>
     <small>${esc(x.tag)}</small><h1>${esc(x.title)}</h1><p class="lead">${esc(x.desc)}</p>${body}</article>`
   $('#share').onclick=()=>copy(location.href)
