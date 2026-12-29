@@ -2085,5 +2085,32 @@
         "caption": "侧腹翻开，果仁落进接盘"
       }
     ]
+  },
+  {
+    "id": "keelberg",
+    "title": "冰山翻身",
+    "subtitle": "Keelberg",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/keelberg-web/",
+    "accent": "#58d8ec",
+    "description": "蓝冰里冻着一艘老帆船。凿掉承托它的冰脚，看冰山侧翻，或削薄峰顶，给海豹腾出晒太阳的地方。",
+    "highlights": [
+      "冰山翻转",
+      "古船出水",
+      "海豹上岸"
+    ],
+    "controls": "点凿或短划有裂纹的冰块，拖空白转动视角，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/keelberg-0.jpg",
+        "caption": "水线下的日轮帆"
+      },
+      {
+        "src": "assets/covers/keelberg-1.jpg",
+        "caption": "冰山翻身，船舷出水"
+      }
+    ]
   }
 ]
