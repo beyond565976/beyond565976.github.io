@@ -2193,5 +2193,32 @@
         "caption": "顺流入锯，板架渐满"
       }
     ]
+  },
+  {
+    "id": "hat-trick-stands",
+    "title": "前排请坐",
+    "subtitle": "Hat Trick Stands",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/hat-trick-stands-web/",
+    "accent": "#ec394a",
+    "description": "海上拳台开赛了。挪动三顶礼帽，看谁会站起来，谁又挡住了末排摄影师。",
+    "highlights": [
+      "观众换座",
+      "看台人浪",
+      "末排快照"
+    ],
+    "controls": "拖动观众交换座位，拖空白处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/hat-trick-stands-0.jpg",
+        "caption": "海上的发条拳赛"
+      },
+      {
+        "src": "assets/covers/hat-trick-stands-1.jpg",
+        "caption": "三顶礼帽挡住了拳头"
+      }
+    ]
   }
 ]
