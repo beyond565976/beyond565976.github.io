@@ -3030,5 +3030,329 @@
         "caption": "隔带前的火与新芽"
       }
     ]
+  },
+  {
+    "id": "boot-parade",
+    "title": "套娃巡游",
+    "subtitle": "Boot Parade",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/boot-parade-web/",
+    "accent": "#dc4946",
+    "description": "把漆木套娃罩上小靴子。蓝靴拐弯钻低门，黄靴直走敲双鼓，绕到背后看看谁带着谁走。",
+    "highlights": [
+      "层层套娃",
+      "低门脱壳",
+      "双鼓齐转"
+    ],
+    "controls": "拖动外壳套上木偶，拖到空处取下。拖空处转动视角，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/boot-parade-0.jpg",
+        "caption": "十字拱廊里的两支队伍"
+      },
+      {
+        "src": "assets/covers/boot-parade-1.jpg",
+        "caption": "漆木花纹和小靴子"
+      }
+    ]
+  },
+  {
+    "id": "airlock-waltz",
+    "title": "沉船气室",
+    "subtitle": "Airlock Waltz",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/airlock-waltz-web/",
+    "accent": "#25babb",
+    "description": "一艘歪在海底的客轮，三间舱室分着最后一团空气。转开铜门或压低船头，看舞厅会迎来水獭还是鱼群。",
+    "highlights": [
+      "气室连通",
+      "船身倾斜",
+      "水獭换窝"
+    ],
+    "controls": "点铜轮开关舱门，按住微调船头。拖动空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/airlock-waltz-0.jpg",
+        "caption": "金色水线下的客轮"
+      },
+      {
+        "src": "assets/covers/airlock-waltz-1.jpg",
+        "caption": "船头下沉，鱼群穿过舞厅"
+      }
+    ]
+  },
+  {
+    "id": "pinwall",
+    "title": "针墙双城",
+    "subtitle": "Pinwall",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/pinwall-web/",
+    "accent": "#ecad6b",
+    "description": "朝霞镇的一方低地，是晚风镇的一座高台。推一推共用的木针，翻过墙去，看纸鸢落在哪里，邮差又绕向哪条街。",
+    "highlights": [
+      "双面木针",
+      "纸鸢落台",
+      "穿墙邮路"
+    ],
+    "controls": "点按或划动木针，拖空处旋转，滚轮或双指缩放。翻面可推回木针。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pinwall-0.jpg",
+        "caption": "朝霞镇的木针长街"
+      },
+      {
+        "src": "assets/covers/pinwall-1.jpg",
+        "caption": "晚风镇接住纸鸢"
+      }
+    ]
+  },
+  {
+    "id": "burr-run",
+    "title": "苍耳滚球场",
+    "subtitle": "Burr Run",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/burr-run-web/",
+    "accent": "#e99032",
+    "description": "在苇根下滚一颗长着倒钩的苍耳。裹上飞絮，漂过水洼去播种。换一边粘上红刺果，顺着偏出的弧线，给甲虫搭一座小桥。",
+    "highlights": [
+      "空钩挂物",
+      "浮渡播种",
+      "偏滚搭桥"
+    ],
+    "controls": "拖球或地面滚动，拖画面上方绕看，滚轮或双指缩放。点重来换条路线。",
+    "screenshots": [
+      {
+        "src": "assets/covers/burr-run-0.jpg",
+        "caption": "苇根间的苍耳、银絮与红刺果"
+      },
+      {
+        "src": "assets/covers/burr-run-1.jpg",
+        "caption": "石缝边的甲虫与刺果桥"
+      }
+    ]
+  },
+  {
+    "id": "uphill-spindle",
+    "title": "逆坡纺锤",
+    "subtitle": "Uphill Spindle",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/uphill-spindle-web/",
+    "accent": "#3798ba",
+    "description": "蓝釉纺锤沿朱漆双轨滚上高台，叩磬转磨。把轨道收窄一点，让它滑回底门弹起一把彩豆。",
+    "highlights": [
+      "双锥逆爬",
+      "临界平衡",
+      "珠辊风磨"
+    ],
+    "controls": "拖两端金柄开合轨距，拖空处环视，滚轮或双指缩放，侧看轴心揭晓原理。",
+    "screenshots": [
+      {
+        "src": "assets/covers/uphill-spindle-0.jpg",
+        "caption": "青瓷水庭里的逆坡双锥"
+      },
+      {
+        "src": "assets/covers/uphill-spindle-1.jpg",
+        "caption": "高台叩磬，珠落风磨"
+      }
+    ]
+  },
+  {
+    "id": "porcelain-print",
+    "title": "青花游行",
+    "subtitle": "Porcelain Parade",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/porcelain-print-web/",
+    "accent": "#66bfb8",
+    "description": "沿荷塘石桥走一趟。长耳卷走一段青花，小鹿的颈圈还能接得上吗？",
+    "highlights": [
+      "兔耳转印",
+      "花筒留白",
+      "间距调节"
+    ],
+    "controls": "拖兔耳改变姿势，调间距后开始游行。拖空处绕背，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/porcelain-print-0.jpg",
+        "caption": "耳尖取花"
+      },
+      {
+        "src": "assets/covers/porcelain-print-1.jpg",
+        "caption": "长耳分走的青花"
+      }
+    ]
+  },
+  {
+    "id": "quickmire",
+    "title": "快慢泥沼",
+    "subtitle": "Quickmire",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/quickmire-web/",
+    "accent": "#58b9a0",
+    "description": "雨滴在白泥上敲出青绿硬斑。替鹿群拍出一条花路，或慢慢压沉朱亭，看看长脚鸟会在哪里筑巢。",
+    "highlights": [
+      "踏泥播种",
+      "移泥筑巢",
+      "倒悬根廊"
+    ],
+    "controls": "从鹿脚边连拍或快速划过白泥，按住亭脚缓压。拖空处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/quickmire-0.jpg",
+        "caption": "朱亭下的倒悬根廊"
+      },
+      {
+        "src": "assets/covers/quickmire-1.jpg",
+        "caption": "梅花鹿踏过新开的花路"
+      }
+    ]
+  },
+  {
+    "id": "balance-hamlet",
+    "title": "悬秤山村",
+    "subtitle": "Balance Hamlet",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/balance-hamlet-web/",
+    "accent": "#db5836",
+    "description": "在云谷两级木秤间改挂一袋金粮，让磨坊靠上溪阶，或接松鼠到晾衣院做客。",
+    "highlights": [
+      "两级木秤",
+      "移粮接桥",
+      "云谷吊屋"
+    ],
+    "controls": "拖金粮袋到亮环，拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/balance-hamlet-0.jpg",
+        "caption": "雾起山村"
+      },
+      {
+        "src": "assets/covers/balance-hamlet-1.jpg",
+        "caption": "磨坊与溪阶"
+      }
+    ]
+  },
+  {
+    "id": "paper-gnaw",
+    "title": "扑克牌虫巢",
+    "subtitle": "Paper Gnaw",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/paper-gnaw-web/",
+    "accent": "#cb2546",
+    "description": "在两座扑克牌塔上接出新纸边。看裁叶虫啃松支点，搭起纸桥，翻开红心屋檐下的育儿室。",
+    "highlights": [
+      "花牌双塔",
+      "沿边啃纸",
+      "藏在屋顶的幼虫"
+    ],
+    "controls": "点墙打孔，点屋顶剪缝。拖动绕看，滚轮或双指缩放，复位重搭。",
+    "screenshots": [
+      {
+        "src": "assets/covers/paper-gnaw-0.jpg",
+        "caption": "裁叶虫的花牌双塔"
+      },
+      {
+        "src": "assets/covers/paper-gnaw-1.jpg",
+        "caption": "屋顶下的育儿室"
+      }
+    ]
+  },
+  {
+    "id": "zip-under",
+    "title": "拉链峡谷",
+    "subtitle": "Zip Under",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/zip-under-web/",
+    "accent": "#f5ac43",
+    "description": "拉开草原的黄铜拉链，放出地街的热风。把缝隙挪到西边，看看旅队和桥上的摊主会去哪儿。",
+    "highlights": [
+      "双拉头开合",
+      "热风花田",
+      "倒挂街市"
+    ],
+    "controls": "拖红拉环调宽窄，拖缝隙平移，拖空处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/zip-under-0.jpg",
+        "caption": "黄铜齿间的飞鼠"
+      },
+      {
+        "src": "assets/covers/zip-under-1.jpg",
+        "caption": "草根下的灯市"
+      }
+    ]
+  },
+  {
+    "id": "twin-drift",
+    "title": "双生滴",
+    "subtitle": "Twin Drift",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/twin-drift-web/",
+    "accent": "#ff77ae",
+    "description": "在糖玻璃水道捏开一只粉色软团。彩尾长在膜上，金珠却一直在滑，换个时机下手，看谁能带着金珠游回星环。",
+    "highlights": [
+      "划线分身",
+      "彩尾逆流",
+      "金珠漂移"
+    ],
+    "controls": "按住粉团划线后松手，子团还能再分一次。拖空处绕背，滚轮或双指缩放，重置再试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/twin-drift-0.jpg",
+        "caption": "糖玻璃水道里的彩尾与金珠"
+      },
+      {
+        "src": "assets/covers/twin-drift-1.jpg",
+        "caption": "双生滴各带着金珠游向星环"
+      }
+    ]
+  },
+  {
+    "id": "chimney-mound",
+    "title": "烟囱蚁丘",
+    "subtitle": "Chimney Mound",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/chimney-mound-web/",
+    "accent": "#dd7148",
+    "description": "沿白雾走进红土蚁丘，改变风孔，看看扛叶的工蚁会留在菌圃筑拱，还是搬着菌球爬向高处。",
+    "highlights": [
+      "冷井穿堂风",
+      "工蚁筑拱",
+      "搬运折返"
+    ],
+    "controls": "点泥鳃或底孔开闭风路，拖动绕看，滚轮或双指缩放，复位后换一种做法。",
+    "screenshots": [
+      {
+        "src": "assets/covers/chimney-mound-0.jpg",
+        "caption": "日光下的菌圃与冷井"
+      },
+      {
+        "src": "assets/covers/chimney-mound-1.jpg",
+        "caption": "沿右侧泥坡搬往耳室"
+      }
+    ]
   }
 ]
