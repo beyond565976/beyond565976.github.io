@@ -2274,5 +2274,32 @@
         "caption": "对岸的回信"
       }
     ]
+  },
+  {
+    "id": "ice-scribes",
+    "title": "弯道留痕",
+    "subtitle": "Ice Scribes",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/ice-scribes-web/",
+    "accent": "#50bae0",
+    "description": "雪松林里的发条木鸭正在滑圈。给它们刻一条小急弯，看谁会栽进雪里，再试试借雪球撞开木门。",
+    "highlights": [
+      "自由刻冰",
+      "木鸭压弯",
+      "雪球开门"
+    ],
+    "controls": "点冰面放刀，拖动冰刀刻线，沿原路重描加深。拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/ice-scribes-0.jpg",
+        "caption": "滑过松林的发条木鸭"
+      },
+      {
+        "src": "assets/covers/ice-scribes-1.jpg",
+        "caption": "一条宽弧送雪球出门"
+      }
+    ]
   }
 ]
