@@ -3354,5 +3354,491 @@
         "caption": "沿右侧泥坡搬往耳室"
       }
     ]
+  },
+  {
+    "id": "shutter-square",
+    "title": "快门留城",
+    "subtitle": "Shutter Square",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/shutter-square-web/",
+    "accent": "#24afbc",
+    "description": "在喷泉沿架起相机，截住斜飞的白鸽，让孩子踏着石鸽一步步登高。也可以多等两秒，看看长椅上的老人。",
+    "highlights": [
+      "两次曝光",
+      "飞鸽成阶",
+      "围观石廊"
+    ],
+    "controls": "拖框取景，短按或长按快门。拖框外绕行，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/shutter-square-0.jpg",
+        "caption": "白鸽掠过钟楼广场"
+      },
+      {
+        "src": "assets/covers/shutter-square-1.jpg",
+        "caption": "踩着石鸽往上走"
+      }
+    ]
+  },
+  {
+    "id": "brake-wave",
+    "title": "堵车虫",
+    "subtitle": "Brake Wave",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/brake-wave-web/",
+    "accent": "#26bdb3",
+    "description": "在花岛环桥上按停一辆糖果色小车，看红灯沿车队向后传。等花贩提篮穿过车缝，再试着让车流平顺起来。",
+    "highlights": [
+      "刹车波",
+      "提篮过街",
+      "环桥漫游"
+    ],
+    "controls": "按住小车急停，轻拖缓行，松开跟车。拖空处绕看，滚轮或双指缩放，点重置重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/brake-wave-0.jpg",
+        "caption": "花岛上的糖果车队"
+      },
+      {
+        "src": "assets/covers/brake-wave-1.jpg",
+        "caption": "车灯亮起，提篮过街"
+      }
+    ]
+  },
+  {
+    "id": "laundry-loop",
+    "title": "天井错衣记",
+    "subtitle": "Laundry Loop",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/laundry-loop-web/",
+    "accent": "#177e86",
+    "description": "一只馋嘴橘猫，一根穿过六户的晾衣绳。挂上咸鱼引猫追，或借拐角的风，把花衣送错窗。",
+    "highlights": [
+      "窗台追鱼",
+      "床单借风",
+      "六窗环绳"
+    ],
+    "controls": "把咸鱼或床单拖到夹子上，点开动。拖空处环看，滚轮或双指缩放，上屋顶看全局。",
+    "screenshots": [
+      {
+        "src": "assets/covers/laundry-loop-0.jpg",
+        "caption": "橘猫盯上花衣旁的夹子"
+      },
+      {
+        "src": "assets/covers/laundry-loop-1.jpg",
+        "caption": "拐角起风，花衣飞过窗台"
+      }
+    ]
+  },
+  {
+    "id": "glass-collars",
+    "title": "玻璃锁环",
+    "subtitle": "Glass Collars",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/glass-collars-web/",
+    "accent": "#61dfde",
+    "description": "把玻璃烧到泛白，吹出两道鼓肩。倾斜吹杆，看铜环擦过细颈，或在半路轻轻一碰就停住。",
+    "highlights": [
+      "灯工吹制",
+      "截面锁环",
+      "倾杆碰撞"
+    ],
+    "controls": "沿管拖火头，按住吹气，冷却后拖动倾杆。拖空处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/glass-collars-0.jpg",
+        "caption": "焰尖烧热旋转的玻璃管"
+      },
+      {
+        "src": "assets/covers/glass-collars-1.jpg",
+        "caption": "双肩把中环锁在细腰间"
+      }
+    ]
+  },
+  {
+    "id": "dune-inn",
+    "title": "会走的沙丘",
+    "subtitle": "Dune Inn",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/dune-inn-web/",
+    "accent": "#efad51",
+    "description": "风把一弯沙丘吹向客栈。在沙脊划一道豁口，或拍实迎风坡，看旅客从哪一层收货。",
+    "highlights": [
+      "风搬流沙",
+      "二楼吊箱",
+      "旧街开市"
+    ],
+    "controls": "点按或拖划沙脊，切换划开与拍实。拖空处环视，滚轮或双指缩放，重置后换个做法。",
+    "screenshots": [
+      {
+        "src": "assets/covers/dune-inn-0.jpg",
+        "caption": "一街之隔的沙丘与客栈"
+      },
+      {
+        "src": "assets/covers/dune-inn-1.jpg",
+        "caption": "风穿沙脊，旧街开市"
+      }
+    ]
+  },
+  {
+    "id": "firefly-curtain",
+    "title": "萤火盲区",
+    "subtitle": "Firefly Curtain",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/firefly-curtain-web/",
+    "accent": "#9cdfb8",
+    "description": "在月下的荷塘拉起苇帘，让三群萤火虫看见彼此。等光浪汇成一拍，小蛙就能趁暗跃向水心。",
+    "highlights": [
+      "斜拉苇帘",
+      "萤火合拍",
+      "月下蛙影"
+    ],
+    "controls": "上下或斜拖红绳环，拖空处环看，滚轮或双指缩放。点重置可重新尝试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/firefly-curtain-0.jpg",
+        "caption": "月下的两道苇帘"
+      },
+      {
+        "src": "assets/covers/firefly-curtain-1.jpg",
+        "caption": "萤光齐灭，小蛙凌空"
+      }
+    ]
+  },
+  {
+    "id": "dino-crank",
+    "title": "恐龙调步室",
+    "subtitle": "Dino Crank",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/dino-crank-web/",
+    "accent": "#eeba72",
+    "description": "在沙盘上给机械三角龙调步。四枚彩销决定哪只脚先落地，走一趟，看看标本箱还站着吗？",
+    "highlights": [
+      "曲柄调步",
+      "三趾足印",
+      "扫沙摆尾"
+    ],
+    "controls": "拖彩销调节落脚先后，点开走。拖空处旋转，滚轮或双指缩放，俯视看脚印。",
+    "screenshots": [
+      {
+        "src": "assets/covers/dino-crank-0.jpg",
+        "caption": "肋骨下的四枚曲柄"
+      },
+      {
+        "src": "assets/covers/dino-crank-1.jpg",
+        "caption": "对角交替，尾尖扫过沙脊"
+      }
+    ]
+  },
+  {
+    "id": "rush-hour-cake",
+    "title": "早高峰蛋糕",
+    "subtitle": "Rush Hour Cake",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/rush-hour-cake-web/",
+    "accent": "#58d6b7",
+    "description": "薄荷线又要过弯了。叫醒瞌睡猫，或让背包犬蹲低，看看那一盒草莓蛋糕会落到谁手里。",
+    "highlights": [
+      "八位毛毡乘客",
+      "肩碰肩传力",
+      "头顶接力"
+    ],
+    "controls": "轻点门边戴蓝帽的猫，下拖黄衣背包犬。拖空处环绕，滚轮或双指缩放，重置后换个办法。",
+    "screenshots": [
+      {
+        "src": "assets/covers/rush-hour-cake-0.jpg",
+        "caption": "薄荷线早班车"
+      },
+      {
+        "src": "assets/covers/rush-hour-cake-1.jpg",
+        "caption": "过弯时的头顶接力"
+      }
+    ]
+  },
+  {
+    "id": "shy-leaf",
+    "title": "含羞草连锁",
+    "subtitle": "Shy Leaf",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/shy-leaf-web/",
+    "accent": "#80cf83",
+    "description": "拨动含羞草，让叶尖扫过三层绿荫。先合拢中间一簇，给洞口的树蛙留一小块阴凉。",
+    "highlights": [
+      "叶尖接力",
+      "树蛙避光",
+      "蜻蜓振翅"
+    ],
+    "controls": "轻点合叶，下拨叶柄，拖空处绕看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/shy-leaf-0.jpg",
+        "caption": "三层含羞草与苔洞"
+      },
+      {
+        "src": "assets/covers/shy-leaf-1.jpg",
+        "caption": "从叶隙看树蛙"
+      }
+    ]
+  },
+  {
+    "id": "rain-choir",
+    "title": "雨蛙露天剧院",
+    "subtitle": "Rain Choir",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/rain-choir-web/",
+    "accent": "#63dbce",
+    "description": "夜雨穿过残顶，落在六只铜蛙嘴里。让一只蛙接满雨水长鸣，或把半杯雨沿石阶传到台口，听最后一滴的回声。",
+    "highlights": [
+      "浮舌蛙鸣",
+      "逐阶传水",
+      "合流接雨"
+    ],
+    "controls": "上下拖蛙嘴接雨或倒水，左右拖动转头。拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/rain-choir-0.jpg",
+        "caption": "雨夜开场"
+      },
+      {
+        "src": "assets/covers/rain-choir-1.jpg",
+        "caption": "半杯雨的接力"
+      }
+    ]
+  },
+  {
+    "id": "queue-fair",
+    "title": "队尾开市",
+    "subtitle": "Queue Fair",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/queue-fair-web/",
+    "accent": "#ef6736",
+    "description": "一班兔子出了港湾站。挪动橘子车和黄栏杆，看队尾把客人赶进茶巷，或给小丑腾出一圈舞台。",
+    "highlights": [
+      "摊车换位",
+      "排队绕巷",
+      "街头抛球"
+    ],
+    "controls": "左右拖果车，拖黄栏折队。拖空处环看，滚轮或双指缩放，重置再来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/queue-fair-0.jpg",
+        "caption": "港湾站的橘子车"
+      },
+      {
+        "src": "assets/covers/queue-fair-1.jpg",
+        "caption": "让出圆场，抛球开演"
+      }
+    ]
+  },
+  {
+    "id": "crater-catch",
+    "title": "月面回填师",
+    "subtitle": "Crater Catch",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/crater-catch-web/",
+    "accent": "#85dafa",
+    "description": "用两枚撞击器改变微型月球。削开旧坑的薄壁，或让两股银石在黑天里迎面相撞，落成一条新山脊。",
+    "highlights": [
+      "弧面地形",
+      "低重力抛射",
+      "银石回填"
+    ],
+    "controls": "拖撞击器到坑边松手，或点两枚同放。拖空处绕行，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/crater-catch-0.jpg",
+        "caption": "红杆与两枚撞击器"
+      },
+      {
+        "src": "assets/covers/crater-catch-1.jpg",
+        "caption": "银石在山脊上相遇"
+      }
+    ]
+  },
+  {
+    "id": "elephant-gale",
+    "title": "巨象过街",
+    "subtitle": "Elephant Gale",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/elephant-gale-web/",
+    "accent": "#278fd6",
+    "description": "牵着蓝布巨象穿过云上街市，卷鼻停在晾衣的阳台边。让风吹着象身打个转，看看背上多坐一个人，街口有几只风偶会弯下腰。",
+    "highlights": [
+      "双绳牵象",
+      "阳台接客",
+      "风偶接力"
+    ],
+    "controls": "向左收鼻绳接客，向右放尾绳转身。拖空处环绕，滚轮或双指缩放，右上角重置。",
+    "screenshots": [
+      {
+        "src": "assets/covers/elephant-gale-0.jpg",
+        "caption": "蓝象飘过云上的阳台"
+      },
+      {
+        "src": "assets/covers/elephant-gale-1.jpg",
+        "caption": "满载转身，街口的风偶接连弯腰"
+      }
+    ]
+  },
+  {
+    "id": "ribbon-bandit",
+    "title": "彩带偷帽贼",
+    "subtitle": "Ribbon Bandit",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/ribbon-bandit-web/",
+    "accent": "#ff6251",
+    "description": "八只小熊绕着花杆编彩带，卷尾猴正惦记领舞的高礼帽。换一次穿法，给它留个能钻过去的斜孔。",
+    "highlights": [
+      "交错编带",
+      "钻孔取帽",
+      "毛毡舞会"
+    ],
+    "controls": "横拖红衣领舞，向左内穿，向右外绕。拖空处环看，滚轮或双指缩放，重置可再编。",
+    "screenshots": [
+      {
+        "src": "assets/covers/ribbon-bandit-0.jpg",
+        "caption": "花杆上的卷尾猴"
+      },
+      {
+        "src": "assets/covers/ribbon-bandit-1.jpg",
+        "caption": "斜孔里的偷帽贼"
+      }
+    ]
+  },
+  {
+    "id": "thermal-cliff",
+    "title": "秃鹫的升降梯",
+    "subtitle": "Thermal Cliff",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/thermal-cliff-web/",
+    "accent": "#e56748",
+    "description": "红崖上铺着三张吸热毯。把飞絮聚成一股热流，托起抓着白骨的秃鹫，看看谷底哪块岩石能敲出骨髓。",
+    "highlights": [
+      "岩台聚热",
+      "高空落骨",
+      "小鸟抢食"
+    ],
+    "controls": "拖黑毯到空岩台，拖空处环绕，滚轮或双指缩放，重置后试试另一种铺法。",
+    "screenshots": [
+      {
+        "src": "assets/covers/thermal-cliff-0.jpg",
+        "caption": "白领秃鹫携骨入谷"
+      },
+      {
+        "src": "assets/covers/thermal-cliff-1.jpg",
+        "caption": "三毯相邻，随热流攀升"
+      }
+    ]
+  },
+  {
+    "id": "hatch-tracks",
+    "title": "捏出来的步子",
+    "subtitle": "Hatch Tracks",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/hatch-tracks-web/",
+    "accent": "#ff9860",
+    "description": "隔着玻璃卵捏一捏绒毛小兽。两排脚长短不同，它就踩出一圈浅巢。拉长身子，看看拱起的土垄把谁滚到了一起。",
+    "highlights": [
+      "捏出步态",
+      "环形脚印",
+      "拱土滚卵"
+    ],
+    "controls": "按住主卵一侧或中央，松开可换位置。拖空处环看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/hatch-tracks-0.jpg",
+        "caption": "草尖上的玻璃卵"
+      },
+      {
+        "src": "assets/covers/hatch-tracks-1.jpg",
+        "caption": "两排脚印围成的浅巢"
+      }
+    ]
+  },
+  {
+    "id": "jade-core",
+    "title": "岩芯里的象",
+    "subtitle": "Jade Core",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/jade-core-web/",
+    "accent": "#42d8ad",
+    "description": "让履带车停在砂岩崖上。直钻看条纹，斜钻追长玉，把六支岩芯悬回原孔，拼出埋藏的象鼻。",
+    "highlights": [
+      "自由布孔",
+      "沿脉取芯",
+      "悬回断面"
+    ],
+    "controls": "拖车选点，调倾角抽芯。点悬回看玉段，拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/jade-core-0.jpg",
+        "caption": "砂岩崖顶的取芯车"
+      },
+      {
+        "src": "assets/covers/jade-core-1.jpg",
+        "caption": "沿钻线悬回玉芯"
+      }
+    ]
+  },
+  {
+    "id": "twister-attic",
+    "title": "龙卷风家具行",
+    "subtitle": "Twister Attic",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/twister-attic-web/",
+    "accent": "#32aebd",
+    "description": "奶牛掠过钟面，浴缸飞到窗前。压下龙卷风给街坊装一座浴缸阳台，或让它搭着彩伞飘出海港。",
+    "highlights": [
+      "风眼仰望",
+      "屋脊落缸",
+      "挂伞出海"
+    ],
+    "controls": "下拖风柱压低云底，横拖收腰。拖空处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/twister-attic-0.jpg",
+        "caption": "奶牛经过钟楼街"
+      },
+      {
+        "src": "assets/covers/twister-attic-1.jpg",
+        "caption": "阁楼外的浴缸阳台"
+      }
+    ]
   }
 ]
