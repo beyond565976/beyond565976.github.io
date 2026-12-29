@@ -2247,5 +2247,32 @@
         "caption": "柱朽台斜，绣球滚进猫儿席"
       }
     ]
+  },
+  {
+    "id": "cylinder-post",
+    "title": "筒城抛件",
+    "subtitle": "Cylinder Post",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/cylinder-post-web/",
+    "accent": "#149a9c",
+    "description": "邮差在卷上天空的梯田边等你。借筒城的转速把红邮包投上对岸晒架，或反手轻送，让吊架把慢件捞回去。",
+    "highlights": [
+      "旋转筒城",
+      "惯性抛件",
+      "住户回信"
+    ],
+    "controls": "拖红邮包瞄准，松手抛出。拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/cylinder-post-0.jpg",
+        "caption": "梯田上的邮差"
+      },
+      {
+        "src": "assets/covers/cylinder-post-1.jpg",
+        "caption": "对岸的回信"
+      }
+    ]
   }
 ]
