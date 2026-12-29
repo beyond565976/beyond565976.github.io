@@ -2139,5 +2139,32 @@
         "caption": "巨鸡掀车入海"
       }
     ]
+  },
+  {
+    "id": "wardrobe-lift",
+    "title": "衣柜上楼",
+    "subtitle": "Wardrobe Lift",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/wardrobe-lift-web/",
+    "accent": "#5bc7b1",
+    "description": "一只靛蓝大衣柜堵住了老公寓的楼梯。试试抬高一端挤过转角，或打开窗户搭上滑轮，看看飘出来的衣服落到谁家。",
+    "highlights": [
+      "转角搬运",
+      "开窗吊柜",
+      "邻居借道"
+    ],
+    "controls": "拖柜子两端改变倾角，点窗后把绳圈拖到右把手，下拉红绳头。拖空白环看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/wardrobe-lift-0.jpg",
+        "caption": "楼梯口堵车了"
+      },
+      {
+        "src": "assets/covers/wardrobe-lift-1.jpg",
+        "caption": "从天井吊起衣柜"
+      }
+    ]
   }
 ]
