@@ -2220,5 +2220,32 @@
         "caption": "三顶礼帽挡住了拳头"
       }
     ]
+  },
+  {
+    "id": "banyan-stage",
+    "title": "过百年的一笔",
+    "subtitle": "A Century in a Stroke",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/banyan-stage-web/",
+    "accent": "#ce4635",
+    "description": "榕下水戏台，台前一排猫。岁月笔能朽掉朱柱，也能催生气根。下一折戏，绣球会滚到谁脚边？",
+    "highlights": [
+      "岁月笔",
+      "气根接梁",
+      "水袖与绣球"
+    ],
+    "controls": "持续按刷台下的朱柱或青根，拖空白旋转，滚轮或双指缩放。右上角重置。",
+    "screenshots": [
+      {
+        "src": "assets/covers/banyan-stage-0.jpg",
+        "caption": "榕荫下的水袖戏"
+      },
+      {
+        "src": "assets/covers/banyan-stage-1.jpg",
+        "caption": "柱朽台斜，绣球滚进猫儿席"
+      }
+    ]
   }
 ]
