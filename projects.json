@@ -3840,5 +3840,275 @@
         "caption": "阁楼外的浴缸阳台"
       }
     ]
+  },
+  {
+    "id": "pack-flat",
+    "title": "旧楼打包",
+    "subtitle": "Pack Flat",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/pack-flat-web/",
+    "accent": "#eaac67",
+    "description": "一面共墙把两户邻居折在一起。床垫顶住了书架，抬起地板把床滑到阳台，再把旧楼合成一只手提箱。",
+    "highlights": [
+      "双户剖面",
+      "家具串门",
+      "反折解卡"
+    ],
+    "controls": "上下拖铜边抬地板，往左上拖折墙，反拖展开。拖空白转动，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pack-flat-0.jpg",
+        "caption": "窗帘还在飘的最后两户"
+      },
+      {
+        "src": "assets/covers/pack-flat-1.jpg",
+        "caption": "旧楼合成了手提箱"
+      }
+    ]
+  },
+  {
+    "id": "marble-ball",
+    "title": "盲区舞会",
+    "subtitle": "Marble Ball",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/marble-ball-web/",
+    "accent": "#78dddf",
+    "description": "闭馆后，四只白石猫在月光里跳舞。扭转门神的金下巴，让舞伴溜进柱影，或让两尊门神只看着彼此。",
+    "highlights": [
+      "转动石像",
+      "柱影藏身",
+      "双猫对视"
+    ],
+    "controls": "左右拖门神的金下巴转头，拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/marble-ball-0.jpg",
+        "caption": "月窗下的石猫圆厅"
+      },
+      {
+        "src": "assets/covers/marble-ball-1.jpg",
+        "caption": "门神对视，舞池沸腾"
+      }
+    ]
+  },
+  {
+    "id": "snow-letter",
+    "title": "雪崩邮局",
+    "subtitle": "Snow Letter",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/snow-letter-web/",
+    "accent": "#82cdea",
+    "description": "从红邮筒旁划开积雪，让整片雪板滑下，找回埋在坡里的旧街。换两道竖切，看看街角电话亭还剩几格玻璃。",
+    "highlights": [
+      "雪板断裂",
+      "树根支撑",
+      "冰壳断面"
+    ],
+    "controls": "拖雪面切开，拖空处旋转，滚轮或双指缩放。重置雪坡可重新下刀。",
+    "screenshots": [
+      {
+        "src": "assets/covers/snow-letter-0.jpg",
+        "caption": "红帽旁的裂纹"
+      },
+      {
+        "src": "assets/covers/snow-letter-1.jpg",
+        "caption": "雪停后的旧街"
+      }
+    ]
+  },
+  {
+    "id": "storm-belt",
+    "title": "红斑来客",
+    "subtitle": "Storm Belt",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/storm-belt-web/",
+    "accent": "#89e5ec",
+    "description": "沿白色云丝卷起一枚风眼，追着它绕过巨行星。再把圈画到两股急流之间，看风眼被扯成一串逗号。",
+    "highlights": [
+      "反向急流",
+      "手绘风眼",
+      "极顶观测"
+    ],
+    "controls": "在星球上画圈，拖星空或选环看旋转，滚轮或双指缩放，点追风跟随上一笔。",
+    "screenshots": [
+      {
+        "src": "assets/covers/storm-belt-0.jpg",
+        "caption": "白色雷暴与红斑"
+      },
+      {
+        "src": "assets/covers/storm-belt-1.jpg",
+        "caption": "急流里的新风眼"
+      }
+    ]
+  },
+  {
+    "id": "prop-panic",
+    "title": "后台救场",
+    "subtitle": "Prop Panic",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/prop-panic-web/",
+    "accent": "#ef5874",
+    "description": "猫咪剧团正演月下悲剧。趁剑客换装把剑藏远一点，或让月亮早升一会儿，看台上谁来救场。",
+    "highlights": [
+      "道具掉包",
+      "拉绳升月",
+      "幕后换装"
+    ],
+    "controls": "拖道具到空钩，下拉右侧月绳。拖空处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/prop-panic-0.jpg",
+        "caption": "猫咪剧团的月下决斗"
+      },
+      {
+        "src": "assets/covers/prop-panic-1.jpg",
+        "caption": "恋人相会，伯爵独唱"
+      }
+    ]
+  },
+  {
+    "id": "late-bell",
+    "title": "错拍钟城",
+    "subtitle": "Late Bell",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/late-bell-web/",
+    "accent": "#efb45b",
+    "description": "在怀表小城背面，换一枚齿轮。面包房迟开几拍，黄帽子们就得空手去上学。拆下校钟，看看广场上的鸽子。",
+    "highlights": [
+      "齿轮换装",
+      "错峰开门",
+      "学童与鸽群"
+    ],
+    "controls": "拖动旋转，滚轮或双指缩放。点店铺或背面的齿轮换装，点开走观察，重置回到第一拍。",
+    "screenshots": [
+      {
+        "src": "assets/covers/late-bell-0.jpg",
+        "caption": "表盘上的上学路"
+      },
+      {
+        "src": "assets/covers/late-bell-1.jpg",
+        "caption": "穿墙的报时轮系"
+      }
+    ]
+  },
+  {
+    "id": "rib-camp",
+    "title": "借宿巨人",
+    "subtitle": "Rib Camp",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/rib-camp-web/",
+    "accent": "#fbc164",
+    "description": "在沉睡的石巨人身上搭床。吸气时肋骨夹起一张吊床，翻个身，谁会连人带睡袋滑进耳窝？",
+    "highlights": [
+      "起伏的营地",
+      "拖钉搭床",
+      "耳后探险队"
+    ],
+    "controls": "拖亮钉接到白环，点翻个身试坡度。拖空处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/rib-camp-0.jpg",
+        "caption": "巨人胸口的营地"
+      },
+      {
+        "src": "assets/covers/rib-camp-1.jpg",
+        "caption": "石脊间的吊床"
+      }
+    ]
+  },
+  {
+    "id": "tile-whale",
+    "title": "百叶海",
+    "subtitle": "Tile Whale",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/tile-whale-web/",
+    "accent": "#4fcbd0",
+    "description": "废弃泳馆里，一尾彩瓷巨鱼悬在泳道上方。拂过它的鳞片，看银浪逐排翻过鱼背，再从头尾对扫，让两道浪停在相遇的地方。",
+    "highlights": [
+      "双面彩瓷",
+      "对扫消浪",
+      "池壁回波"
+    ],
+    "controls": "划过鱼身，双指对扫或单指先后反扫。拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/tile-whale-0.jpg",
+        "caption": "深池里的彩瓷巨鱼"
+      },
+      {
+        "src": "assets/covers/tile-whale-1.jpg",
+        "caption": "银浪翻过鱼身"
+      }
+    ]
+  },
+  {
+    "id": "brine-joints",
+    "title": "卤池焊架",
+    "subtitle": "Brine Joints",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/brine-joints-web/",
+    "accent": "#7ad8d4",
+    "description": "拖着观星台沉进盐湖，让浓卤在铰轴上析出盐晶。松手看看木链能撑多高，再提到浅水里把盐洗掉。",
+    "highlights": [
+      "深卤结晶",
+      "关节定形",
+      "水下剖面"
+    ],
+    "controls": "上下拖亮铜环，深浸焊接，提洗解锁。拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/brine-joints-0.jpg",
+        "caption": "残栈间的观星台"
+      },
+      {
+        "src": "assets/covers/brine-joints-1.jpg",
+        "caption": "盐晶锁住木拱"
+      }
+    ]
+  },
+  {
+    "id": "cap-flip",
+    "title": "沼林翻蕈",
+    "subtitle": "Cap Flip",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/cap-flip-web/",
+    "accent": "#fb7352",
+    "description": "在沼林水面托起一顶巨大的碗菇。顶起碗心把林蛙弹上高枝，或折低伞缘，让金色孢粉滑到湿木上。",
+    "highlights": [
+      "翻伞弹蛙",
+      "孢粉育菇",
+      "伞下环筋"
+    ],
+    "controls": "点按伞心或伞缘，拖动旋转，滚轮或双指缩放。可切到伞下观察，重置后换侧试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/cap-flip-0.jpg",
+        "caption": "碗菇里的林蛙"
+      },
+      {
+        "src": "assets/covers/cap-flip-1.jpg",
+        "caption": "折低伞缘，湿木生菇"
+      }
+    ]
   }
 ]
