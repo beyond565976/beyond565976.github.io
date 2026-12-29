@@ -2355,5 +2355,32 @@
         "caption": "字锤搭梯，跳蛛牵纸"
       }
     ]
+  },
+  {
+    "id": "echo-grotto",
+    "title": "回声盐洞",
+    "subtitle": "Echo Grotto",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/echo-grotto-web/",
+    "accent": "#49dce3",
+    "description": "从珊瑚红勘探艇放下探头，发出一圈声波。发光的透明虾会把水下石拱的轮廓描出来。",
+    "highlights": [
+      "拖缆探洞",
+      "声波反射",
+      "虾群照拱"
+    ],
+    "controls": "拖缆调整探头位置，轻点探头发波。拖空白旋转视角，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/echo-grotto-0.jpg",
+        "caption": "盐晶下的勘探艇"
+      },
+      {
+        "src": "assets/covers/echo-grotto-1.jpg",
+        "caption": "虾群照出水下石拱"
+      }
+    ]
   }
 ]
