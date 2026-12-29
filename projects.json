@@ -2328,5 +2328,32 @@
         "caption": "穿窗轴吊起双车"
       }
     ]
+  },
+  {
+    "id": "typejam",
+    "title": "字篓卡锤",
+    "subtitle": "Typejam",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/typejam-web/",
+    "accent": "#1692ab",
+    "description": "试试这台海蓝老打字机。相邻字锤卡在一起，跳蛛就有了梯子。慢慢打完一行，回车杆会把火漆章推下托架。",
+    "highlights": [
+      "邻键卡锤",
+      "跳蛛牵纸",
+      "回车落章"
+    ],
+    "controls": "点圆键打字，快按邻键卡锤，再点卡住的键解开。拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/typejam-0.jpg",
+        "caption": "跳蛛守着老打字机"
+      },
+      {
+        "src": "assets/covers/typejam-1.jpg",
+        "caption": "字锤搭梯，跳蛛牵纸"
+      }
+    ]
   }
 ]
