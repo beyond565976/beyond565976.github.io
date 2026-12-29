@@ -2706,5 +2706,329 @@
         "caption": "书页之间"
       }
     ]
+  },
+  {
+    "id": "yester-cart",
+    "title": "昨天的车",
+    "subtitle": "Yester Cart",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/yester-cart-web/",
+    "accent": "#ed6941",
+    "description": "车轮记得昨天走过的路，也记得你停了多久。今天去摇一树金果，还是跟着旱獭翻出冬粮？",
+    "highlights": [
+      "一笔录下一天",
+      "摇果装车",
+      "旱獭寻宝"
+    ],
+    "controls": "拖车到树下或洞前停四秒再放。次日按住果树，绿圈亮起松手。拖空处转向，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/yester-cart-0.jpg",
+        "caption": "追着空车跑的旱獭"
+      },
+      {
+        "src": "assets/covers/yester-cart-1.jpg",
+        "caption": "昨天停在树下，今天装满金果"
+      }
+    ]
+  },
+  {
+    "id": "unseen-garden",
+    "title": "背面花园",
+    "subtitle": "Unseen Garden",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/unseen-garden-web/",
+    "accent": "#4ba89d",
+    "description": "石猫只在你看不见的地方养花和筑巢。绕到另一面，看看是谁先占了双耳间的石冠。",
+    "highlights": [
+      "凝视静止",
+      "花鸟争冠",
+      "环池观像"
+    ],
+    "controls": "左右拖动绕行，上下拖动俯仰，滚轮或双指缩放。重置后换一面凝视。",
+    "screenshots": [
+      {
+        "src": "assets/covers/unseen-garden-0.jpg",
+        "caption": "石猫颊边的嫩须"
+      },
+      {
+        "src": "assets/covers/unseen-garden-1.jpg",
+        "caption": "绕回正面，蜂停在花冠旁"
+      }
+    ]
+  },
+  {
+    "id": "copy-claws",
+    "title": "借一只手",
+    "subtitle": "Copy Claws",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/copy-claws-web/",
+    "accent": "#ffba21",
+    "description": "废车场里，四只机械爪轮流挠头。拖起一只扫倒红桶，绕到背后看看是谁在偷学。",
+    "highlights": [
+      "延迟模仿",
+      "机械传动",
+      "敲桶合奏"
+    ],
+    "controls": "拖爪尖横扫或轻叩，拖空地旋转，滚轮或双指缩放，点重置复原。",
+    "screenshots": [
+      {
+        "src": "assets/covers/copy-claws-0.jpg",
+        "caption": "一号爪招手"
+      },
+      {
+        "src": "assets/covers/copy-claws-1.jpg",
+        "caption": "一排接一排"
+      }
+    ]
+  },
+  {
+    "id": "misprint-town",
+    "title": "满城错字",
+    "subtitle": "Misprint Town",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/misprint-town-web/",
+    "accent": "#66e5dc",
+    "description": "夜班列车开过屋顶，书店却排满了猫。把雨棚下的两枚活字塞进招牌，再绕到楼后追一追那几根会动的长柄。",
+    "highlights": [
+      "活字换招牌",
+      "乘客飞上高架",
+      "叠字飞猫"
+    ],
+    "controls": "把猫或鹰拖到店面，也可先点字再点店。拖回雨棚退字。拖空处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/misprint-town-0.jpg",
+        "caption": "雨棚下的两枚活字"
+      },
+      {
+        "src": "assets/covers/misprint-town-1.jpg",
+        "caption": "把猫和鹰一起放进书店"
+      }
+    ]
+  },
+  {
+    "id": "drum-dunes",
+    "title": "鼓面沙漠",
+    "subtitle": "Drum Dunes",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/drum-dunes-web/",
+    "accent": "#f3ba55",
+    "description": "一只树蛙敲响悬在山间的蓝鼓。拨动金砂，给两群背着彩石的小甲虫搭一座会振动的桥。",
+    "highlights": [
+      "鼓面聚沙",
+      "甲虫换石",
+      "蛙蹼心跳"
+    ],
+    "controls": "点鼓心成环，点鼓边接路。拖动环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/drum-dunes-0.jpg",
+        "caption": "蓝鼓上的金砂环"
+      },
+      {
+        "src": "assets/covers/drum-dunes-1.jpg",
+        "caption": "鼓底的树蛙"
+      }
+    ]
+  },
+  {
+    "id": "hollow-dig",
+    "title": "空腔遗址",
+    "subtitle": "Hollow Dig",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/hollow-dig-web/",
+    "accent": "#f0ac63",
+    "description": "灰壳下露出一截白角。先刷，甲虫从邻洞四散。先灌白浆，能留下蜷尾角兽，却会堵住虫路。",
+    "highlights": [
+      "剖面探方",
+      "三腔铸型",
+      "甲虫改道"
+    ],
+    "controls": "选刷子点灰壳，或先选浆壶点虫孔。拖空处绕看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/hollow-dig-0.jpg",
+        "caption": "灰层初露白角"
+      },
+      {
+        "src": "assets/covers/hollow-dig-1.jpg",
+        "caption": "蜷尾角兽的铸型"
+      }
+    ]
+  },
+  {
+    "id": "molar-camp",
+    "title": "雾兽洗牙",
+    "subtitle": "Molar Camp",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/molar-camp-web/",
+    "accent": "#6dc8b0",
+    "description": "登山队把帐篷系在雾兽的晃牙上。轻轻刷掉青苔，留神偷粮的甲虫，也别把雾兽挠得打喷嚏！",
+    "highlights": [
+      "苔牙清洁",
+      "甲虫偷粮",
+      "喷嚏搬家"
+    ],
+    "controls": "在牙面慢扫或原地快刷，拖空处绕行，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/molar-camp-0.jpg",
+        "caption": "睡在云谷里的雾兽"
+      },
+      {
+        "src": "assets/covers/molar-camp-1.jpg",
+        "caption": "臼齿外壁上的登山营地"
+      }
+    ]
+  },
+  {
+    "id": "binary-pebbles",
+    "title": "盘星场",
+    "subtitle": "Binary Pebbles",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/binary-pebbles-web/",
+    "accent": "#b199fa",
+    "description": "在两颗紫星之间甩出一颗金石，撞散石群或聚成小月亮。翻到星盘背面，找找逆行的月列。",
+    "highlights": [
+      "双星引力",
+      "碎石碰撞",
+      "逆行月列"
+    ],
+    "controls": "拖金石顺势长甩或反向轻拨，拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/binary-pebbles-0.jpg",
+        "caption": "双星之间的金色尾迹"
+      },
+      {
+        "src": "assets/covers/binary-pebbles-1.jpg",
+        "caption": "星盘下的逆行月列"
+      }
+    ]
+  },
+  {
+    "id": "bower-heist",
+    "title": "窃宝鸟庭",
+    "subtitle": "Bower Heist",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/bower-heist-web/",
+    "accent": "#57cdb7",
+    "description": "把蓝瓶盖送到一座编枝小亭，趁蓝冠离巢看邻居偷宝。绕去灌木背后，还有两件旧藏。",
+    "highlights": [
+      "三庭争宝",
+      "掀叶寻藏",
+      "访客选庭"
+    ],
+    "controls": "拖动宝物到草席，点灌木揭开旧藏。拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/bower-heist-0.jpg",
+        "caption": "一枚蓝瓶盖，三座求偶亭"
+      },
+      {
+        "src": "assets/covers/bower-heist-1.jpg",
+        "caption": "溪心岛上的窃宝客"
+      }
+    ]
+  },
+  {
+    "id": "antler-spring",
+    "title": "角上春",
+    "subtitle": "Antler Spring",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/antler-spring-web/",
+    "accent": "#418e89",
+    "description": "山一样的白鹿低头啃苔，松林跟着鹿角穿过流云。用三剪养出两片不同的春天。",
+    "highlights": [
+      "托枝接松子",
+      "高角引归鸟",
+      "绕背寻旧角"
+    ],
+    "controls": "点角梢的顶或侧来修剪，拖空处环看，滚轮或双指缩放。重置可再试三剪。",
+    "screenshots": [
+      {
+        "src": "assets/covers/antler-spring-0.jpg",
+        "caption": "白鹿低首，云雾漫过角上松林"
+      },
+      {
+        "src": "assets/covers/antler-spring-1.jpg",
+        "caption": "一角接松子，一角迎归鸟"
+      }
+    ]
+  },
+  {
+    "id": "tension-belfry",
+    "title": "悬丝竹阁",
+    "subtitle": "Tension Belfry",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/tension-belfry-web/",
+    "accent": "#bf3928",
+    "description": "竹塘上方，六杆墨竹只借红绳相连。剪掉一侧外索，让陶铃碰响洒谷，再收起母绳，看泥块落进水里。",
+    "highlights": [
+      "悬竹扭摆",
+      "碰铃引虫",
+      "换结偏载"
+    ],
+    "controls": "点铃轻叩，剪一侧外索，按住收母绳。拖空处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/tension-belfry-0.jpg",
+        "caption": "竹塘听风"
+      },
+      {
+        "src": "assets/covers/tension-belfry-1.jpg",
+        "caption": "瓷铃与朱索"
+      }
+    ]
+  },
+  {
+    "id": "ember-cones",
+    "title": "火籽松林",
+    "subtitle": "Ember Cones",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/ember-cones-web/",
+    "accent": "#ef713a",
+    "description": "松鼠刚埋下果子。耙开一条落针隔带，再点燃坡脚，看哪枚松球会张开、哪棵老松会住进啄木鸟。",
+    "highlights": [
+      "划出隔带",
+      "受热开果",
+      "枯木鸟巢"
+    ],
+    "controls": "拖划红针露出泥土，选点火轻点落针。拖空处绕背，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/ember-cones-0.jpg",
+        "caption": "老松下的藏果地"
+      },
+      {
+        "src": "assets/covers/ember-cones-1.jpg",
+        "caption": "隔带前的火与新芽"
+      }
+    ]
   }
 ]
