@@ -2166,5 +2166,32 @@
         "caption": "从天井吊起衣柜"
       }
     ]
+  },
+  {
+    "id": "timber-run",
+    "title": "峡口放排",
+    "subtitle": "Timber Run",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/timber-run-web/",
+    "accent": "#249a96",
+    "description": "雪峡里一根横木抵住了暗礁。用长钩把原木顺进水锯，看轮叶带起白浪，木板一层层码上岸。",
+    "highlights": [
+      "抓点与转矩",
+      "白水漂木",
+      "水轮锯房"
+    ],
+    "controls": "拖木身放排，拖空白转动视角，滚轮或双指缩放。木头横卡时先往回拉。",
+    "screenshots": [
+      {
+        "src": "assets/covers/timber-run-0.jpg",
+        "caption": "暗礁前的木排"
+      },
+      {
+        "src": "assets/covers/timber-run-1.jpg",
+        "caption": "顺流入锯，板架渐满"
+      }
+    ]
   }
 ]
