@@ -4650,5 +4650,283 @@
         "caption": "叶背的记忆波纹"
       }
     ]
+  },
+  {
+    "id": "punch-stage",
+    "title": "卷耳剧院",
+    "subtitle": "Punch Stage",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/punch-stage-web/",
+    "accent": "#22918c",
+    "description": "剪一段纸带，指挥三只卷耳木偶。抬脚让扫帚车钻过去，或是齐齐低头，用鼻尖顶开星空幕墙。",
+    "highlights": [
+      "剪孔编舞",
+      "长鼻顶幕",
+      "交错传帽"
+    ],
+    "controls": "在纸带上竖剪长孔、横剪一排，拖孔移位，点孔补纸。拖空白处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/punch-stage-0.jpg",
+        "caption": "山谷中的卷耳剧院"
+      },
+      {
+        "src": "assets/covers/punch-stage-1.jpg",
+        "caption": "幕墙后的铜管乐队"
+      }
+    ]
+  },
+  {
+    "id": "radish-burrow",
+    "title": "田埂菜畦",
+    "subtitle": "Radish Burrow",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/radish-burrow-web/",
+    "accent": "#e86a52",
+    "description": "清晨，菜地里拱起一道土脊。拔开萝卜给花猫留一口井，或把长根按进岔道，看田鼠从哪儿钻出来。",
+    "controls": "抓住萝卜上拔或下按，空处拖动环绕，滚轮或双指缩放。点复位重来。",
+    "highlights": [
+      "透土追踪",
+      "根尖改道",
+      "猫鼠捉迷藏"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/covers/radish-burrow-0.jpg",
+        "caption": "晨光下的菜畦与双层鼠道"
+      },
+      {
+        "src": "assets/covers/radish-burrow-1.jpg",
+        "caption": "花猫探井，田鼠弃粮"
+      }
+    ]
+  },
+  {
+    "id": "clip-flight",
+    "title": "折翼档案馆",
+    "subtitle": "Clip Flight",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/clip-flight-web/",
+    "accent": "#eab873",
+    "description": "借一枚黄铜夹改变纸飞机的重心，让它俯冲撞开卡片抽屉，或侧滚掠过倒挂的纸燕。",
+    "highlights": [
+      "折翼配重",
+      "挂架连落",
+      "航图展开"
+    ],
+    "controls": "沿折线拖铜夹，拖红印改折角，点纸翼放飞。拖空白环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/clip-flight-0.jpg",
+        "caption": "暮色中的航图纸翼"
+      },
+      {
+        "src": "assets/covers/clip-flight-1.jpg",
+        "caption": "档案卡飞出抽屉"
+      }
+    ]
+  },
+  {
+    "id": "paper-prowl",
+    "title": "旧墙纸猎场",
+    "subtitle": "Paper Prowl",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/paper-prowl-web/",
+    "accent": "#57bca9",
+    "description": "老屋里，三只纸鹿正沿剥落的花纹散步。撕开一角，草原会绕过隔墙，深处的虎也可能醒来。",
+    "highlights": [
+      "跨墙迁徙",
+      "深层虎影",
+      "避虎藤纹"
+    ],
+    "controls": "拖白色翘角向右或向下撕。拖空白环绕，滚轮或双指拉近，点复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/paper-prowl-0.jpg",
+        "caption": "花纸下的草原"
+      },
+      {
+        "src": "assets/covers/paper-prowl-1.jpg",
+        "caption": "深层跃出的纸虎"
+      }
+    ]
+  },
+  {
+    "id": "soup-orbit",
+    "title": "罐头星环",
+    "subtitle": "Soup Orbit",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/soup-orbit-web/",
+    "accent": "#ff573a",
+    "description": "失重食堂里，番茄汤飘成一颗红星。用餐盘把汤珠和勺子一起黏走，或竖起锯齿，把面包丁送进两只罐头。",
+    "highlights": [
+      "盘背聚汤",
+      "斜切分流",
+      "失重餐台"
+    ],
+    "controls": "上拖餐盘沾汤，拨起黄柄后上拖盘身切汤。拖空白环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/soup-orbit-0.jpg",
+        "caption": "失重食堂的番茄汤"
+      },
+      {
+        "src": "assets/covers/soup-orbit-1.jpg",
+        "caption": "两股汤流裹上面包丁"
+      }
+    ]
+  },
+  {
+    "id": "cheese-tumble",
+    "title": "奶酪山道",
+    "subtitle": "Cheese Tumble",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/cheese-tumble-web/",
+    "accent": "#ffbe38",
+    "description": "在风车下削一片金黄的奶酪，看后面的小轮挤成一串。摘走轮缘的榛子，山脚的野猪就有了新目标。",
+    "highlights": [
+      "自由切片",
+      "偏心滚动",
+      "野猪追榛"
+    ],
+    "controls": "在大轮面上划出切线，或点褐色榛子。拖空白环绕，滚轮或双指缩放，复位再试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/cheese-tumble-0.jpg",
+        "caption": "风车下的奶酪山道"
+      },
+      {
+        "src": "assets/covers/cheese-tumble-1.jpg",
+        "caption": "平边落地，小轮追来"
+      }
+    ]
+  },
+  {
+    "id": "neighbor-dial",
+    "title": "拧楼认邻居",
+    "subtitle": "Neighbor Dial",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/neighbor-dial-web/",
+    "accent": "#5abbb7",
+    "description": "雨巷七号的楼层可以拧。给独自下棋的爷爷找个隔窗棋友，或把鼓手转到他头顶，看看猫和鸽子往哪儿跑。",
+    "highlights": [
+      "三层转楼",
+      "隔窗对弈",
+      "猫惊鸽飞"
+    ],
+    "controls": "横拖楼层，让上下窗框亮起青灯。拖空处环绕，滚轮或双指缩放，点复位重新试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/neighbor-dial-0.jpg",
+        "caption": "雨巷七号，爷爷在等棋友"
+      },
+      {
+        "src": "assets/covers/neighbor-dial-1.jpg",
+        "caption": "两扇窗开局，整条阳台都来观棋"
+      }
+    ]
+  },
+  {
+    "id": "yak-sieve",
+    "title": "漏种牦牛",
+    "subtitle": "Yak Sieve",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/yak-sieve-web/",
+    "accent": "#21988f",
+    "description": "牦牛背着没编完的藤筐走向垭口。绳结松一寸，金黄的种子落在半路，尾随的田鼠就有了新家。",
+    "highlights": [
+      "双面编筐",
+      "田鼠追籽",
+      "高原商队"
+    ],
+    "controls": "上拖红结编紧，下拖挑松。两侧青结分别调孔，拖空白环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/yak-sieve-0.jpg",
+        "caption": "风马旗下的牦牛商队"
+      },
+      {
+        "src": "assets/covers/yak-sieve-1.jpg",
+        "caption": "垭口开花，商队扎营"
+      }
+    ]
+  },
+  {
+    "id": "whale-pneumatic",
+    "title": "睡鲸升降港",
+    "subtitle": "Whale Post",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/whale-pneumatic-web/",
+    "accent": "#298b9e",
+    "description": "白鲸背上的货亭在云海里一呼一吸。顺着腹下的褶皱推一掌，看燕子接住喷上天的信。捏窄管口，薄明信片就会滑进低盘。",
+    "highlights": [
+      "呼吸货亭",
+      "挤囊送信",
+      "管口分拣"
+    ],
+    "controls": "从囊尾向鲸头拖动，拖红夹珠调管径。拖空白处环绕，滚轮或双指缩放，右上角复位。",
+    "screenshots": [
+      {
+        "src": "assets/covers/whale-pneumatic-0.jpg",
+        "caption": "云海中的睡鲸与腹下邮囊"
+      },
+      {
+        "src": "assets/covers/whale-pneumatic-1.jpg",
+        "caption": "燕群衔起高空来信"
+      },
+      {
+        "src": "assets/covers/whale-pneumatic-2.jpg",
+        "caption": "厚信留在囊里，薄片滑入分拣盘"
+      }
+    ]
+  },
+  {
+    "id": "frost-sling",
+    "title": "甩冰成环",
+    "subtitle": "Frost Sling",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/frost-sling-web/",
+    "accent": "#75e6ff",
+    "description": "在巨星升起的冰卫星上甩出一块冰。看冰泉把游光引向裂口，或让小月化成一道会遮住湖面的星环。",
+    "highlights": [
+      "引力甩冰",
+      "破湖冰泉",
+      "逐光迁徙"
+    ],
+    "controls": "向右拖冰晶再松手，拉远加速，上下调角。拖空白处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/frost-sling-0.jpg",
+        "caption": "陨坑边的冰晶"
+      },
+      {
+        "src": "assets/covers/frost-sling-1.jpg",
+        "caption": "裂冰喷泉"
+      },
+      {
+        "src": "assets/covers/frost-sling-2.jpg",
+        "caption": "小月化环"
+      }
+    ]
   }
 ]
