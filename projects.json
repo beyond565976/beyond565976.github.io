@@ -4380,5 +4380,275 @@
         "caption": "下室碗沿的青釉"
       }
     ]
+  },
+  {
+    "id": "beam-beat",
+    "title": "楼上在排练",
+    "subtitle": "Beam Beat",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/beam-beat-web/",
+    "accent": "#6bd9ce",
+    "description": "跟小猫练踢踏，踩响两根老木梁。楼上鱼缸掀起浪，晾着的红帽子也跟着晃。",
+    "highlights": [
+      "踢踏叠浪",
+      "金鱼跳缸",
+      "双灯夹帽"
+    ],
+    "controls": "点猫脚下的亮缝，同侧跟拍叠浪，左右交替夹帽。拖动旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/beam-beat-0.jpg",
+        "caption": "踢踏猫的两层公寓"
+      },
+      {
+        "src": "assets/covers/beam-beat-1.jpg",
+        "caption": "金鱼跃过水花"
+      }
+    ]
+  },
+  {
+    "id": "eddy-eaves",
+    "title": "涡街逆风檐",
+    "subtitle": "Eddy Eaves",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/eddy-eaves-web/",
+    "accent": "#188591",
+    "description": "青瓦檐下，顺风的鱼旗响个不停。沿柳絮找出柱后的回流，收绳救卵，或调转尖劈让蓝雀安心落脚。",
+    "highlights": [
+      "柱后涡街",
+      "逆转卷绳",
+      "落雀醒蛙"
+    ],
+    "controls": "下拖铜尖劈，横拖调角。沿轨移动风车，拖空白环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/eddy-eaves-0.jpg",
+        "caption": "青瓦檐下甩铃的鲤鱼旗"
+      },
+      {
+        "src": "assets/covers/eddy-eaves-1.jpg",
+        "caption": "柱背逆风收起蛛卵篮"
+      }
+    ]
+  },
+  {
+    "id": "face-taffy",
+    "title": "一刀一张脸",
+    "subtitle": "Face Taffy",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/face-taffy-web/",
+    "accent": "#ff657d",
+    "description": "拉斜两根瞳仁糖，折弯一条莓果嘴。十二刀切出十二张猫脸，摇动糖果铺的走马灯，让猫咪翻个白眼。",
+    "highlights": [
+      "彩糖切面",
+      "手摇灯轮",
+      "倒排动画"
+    ],
+    "controls": "上下拖糖珠，切片后拖动灯轮。拖空白处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/face-taffy-0.jpg",
+        "caption": "猫脸糖果铺"
+      },
+      {
+        "src": "assets/covers/face-taffy-1.jpg",
+        "caption": "十二片糖的走马灯"
+      }
+    ]
+  },
+  {
+    "id": "mimic-market",
+    "title": "鹦鹉早市",
+    "subtitle": "Mimic Market",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/mimic-market-web/",
+    "accent": "#38ad90",
+    "description": "绿铁棚下，鹦鹉听两声就学会卖桃。把它拎到空筐上，看看谁会来排队。",
+    "highlights": [
+      "拖鸟换位",
+      "空筐排队",
+      "鸽楼传唱"
+    ],
+    "controls": "拖鹦鹉到亮圈换位，拖空处旋转，滚轮或双指缩放。回正只复原视角，重置重新开市。",
+    "screenshots": [
+      {
+        "src": "assets/covers/mimic-market-0.jpg",
+        "caption": "铁棚上的小贩"
+      },
+      {
+        "src": "assets/covers/mimic-market-1.jpg",
+        "caption": "空筐前的队伍"
+      }
+    ]
+  },
+  {
+    "id": "nest-tension",
+    "title": "悬骨张拉塔",
+    "subtitle": "Nest Tension",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/nest-tension-web/",
+    "accent": "#53aa96",
+    "description": "九根竹竿悬在山谷里。收紧底索让两窝蓝雀靠拢，或顺风放开顶索，扫一颗柿子给树下的豪猪。",
+    "highlights": [
+      "三层张拉",
+      "双巢相接",
+      "顺风扫果"
+    ],
+    "controls": "上下拖动绳结收紧或放松，拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/nest-tension-0.jpg",
+        "caption": "山谷里的悬竹塔"
+      },
+      {
+        "src": "assets/covers/nest-tension-1.jpg",
+        "caption": "双巢合拢，蛇路断开"
+      }
+    ]
+  },
+  {
+    "id": "orbit-pasture",
+    "title": "离心圆城",
+    "subtitle": "Orbit Pasture",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/orbit-pasture-web/",
+    "accent": "#86e4da",
+    "description": "倒挂的羊在头顶吃草。拨快巨筒，让飘散的种子落地成林，或慢下来，看羊群穿过失重的湖水，跃向对岸。",
+    "highlights": [
+      "轮缘调速",
+      "飞种成林",
+      "羊跃轴心"
+    ],
+    "controls": "沿金色轮缘拖动调速，拖空处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/orbit-pasture-0.jpg",
+        "caption": "头顶的牧场"
+      },
+      {
+        "src": "assets/covers/orbit-pasture-1.jpg",
+        "caption": "跨越轴心"
+      }
+    ]
+  },
+  {
+    "id": "rain-cast",
+    "title": "雨印侦探",
+    "subtitle": "Rain Cast",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/rain-cast-web/",
+    "accent": "#6ad3c1",
+    "description": "雨廊下，三只幼兽睡得四脚朝天。把软泥滚过积水的爪印，翻起模片，循着缺趾找失主。",
+    "highlights": [
+      "滚泥取印",
+      "缺趾比对",
+      "交叠足迹"
+    ],
+    "controls": "从滚柄或泥面拖动取印，松手翻模，拖到脚底比对。拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/rain-cast-0.jpg",
+        "caption": "檐下三只酣睡的小兽"
+      },
+      {
+        "src": "assets/covers/rain-cast-1.jpg",
+        "caption": "翻起软泥里的趾痕"
+      }
+    ]
+  },
+  {
+    "id": "seed-geode",
+    "title": "晶洞种向",
+    "subtitle": "Seed Geode",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/seed-geode-web/",
+    "accent": "#70eadc",
+    "description": "在地下湖畔插下三颗晶种。让紫晶撑起洞顶，或铺出通往高池的晶台，看看蝙蝠和盲虾会去哪儿。",
+    "highlights": [
+      "定向生长",
+      "盲虾攀阶",
+      "蝠群改道"
+    ],
+    "controls": "选择朝向，点金色晶种插下。拖动环视，滚轮或双指缩放，重置后重新种植。",
+    "screenshots": [
+      {
+        "src": "assets/covers/seed-geode-0.jpg",
+        "caption": "气缝下的地下湖"
+      },
+      {
+        "src": "assets/covers/seed-geode-1.jpg",
+        "caption": "沿晶台攀向高池"
+      }
+    ]
+  },
+  {
+    "id": "silver-split",
+    "title": "鲱鱼剪刀",
+    "subtitle": "Silver Split",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/silver-split-web/",
+    "accent": "#51c9e2",
+    "description": "给两只海狮各画一条潜泳路线。并排把鲱鱼托向海鸟，或交叉穿过鱼球，看银鳞从哪一道缝逃走。",
+    "highlights": [
+      "双线潜泳",
+      "鱼群避让",
+      "海鸟俯冲"
+    ],
+    "controls": "拖白沫里的海狮画路线，第二条画完一起出发。拖空处转动，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/silver-split-0.jpg",
+        "caption": "水线下的银色鱼球"
+      },
+      {
+        "src": "assets/covers/silver-split-1.jpg",
+        "caption": "两只海狮交叉穿心"
+      }
+    ]
+  },
+  {
+    "id": "snap-memory",
+    "title": "双触记忆沼",
+    "subtitle": "Snap Memory",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/snap-memory-web/",
+    "accent": "#56c8ab",
+    "description": "雨打不动捕虫夹，草蜢迈两步却会被锁住。挂一粒慢籽，或牵丝让邻叶记住同一次触碰。",
+    "highlights": [
+      "叶背余波",
+      "挂籽引蝇",
+      "并接捕虫夹"
+    ],
+    "controls": "点叶轻碰，点露珠挂籽，拖到邻夹并接。点草蜢试步，拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/snap-memory-0.jpg",
+        "caption": "雨中试步"
+      },
+      {
+        "src": "assets/covers/snap-memory-1.jpg",
+        "caption": "叶背的记忆波纹"
+      }
+    ]
   }
 ]
