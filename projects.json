@@ -4110,5 +4110,275 @@
         "caption": "折低伞缘，湿木生菇"
       }
     ]
+  },
+  {
+    "id": "fleece-slope",
+    "title": "山羊理发铺",
+    "subtitle": "Fleece Slope",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/fleece-slope-web/",
+    "accent": "#7fd9db",
+    "description": "雪线上，巨羊正打盹。给卷毛剪一道滑梯，把蓝斑蛋送进草棚，或留一道毛埂，等山雀来筑窝。",
+    "highlights": [
+      "剪毛开沟",
+      "滚蛋汇流",
+      "衔草围窝"
+    ],
+    "controls": "从蓝蛋向坡脚拖剪，横剪留埂。拖空处旋转，滚轮或双指缩放，重置可重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/fleece-slope-0.jpg",
+        "caption": "雪线上打盹的巨羊"
+      },
+      {
+        "src": "assets/covers/fleece-slope-1.jpg",
+        "caption": "山雀来给半坡的蛋围窝"
+      }
+    ]
+  },
+  {
+    "id": "sugar-caldera",
+    "title": "火山糖匠",
+    "subtitle": "Sugar Caldera",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/sugar-caldera-web/",
+    "accent": "#ffab39",
+    "description": "在黑岩钉间拉一张琥珀糖网。果子能不能穿过去，决定了蚂蚁爬上糖丝还是钻进地壳。",
+    "highlights": [
+      "绕钉拉糖",
+      "大小果筛分",
+      "蚁群觅食"
+    ],
+    "controls": "拖亮糖头织网，松手冷却落果。拖空白旋转，滚轮或双指缩放，重置再织。",
+    "screenshots": [
+      {
+        "src": "assets/covers/sugar-caldera-0.jpg",
+        "caption": "火山口的糖泉与悬果"
+      },
+      {
+        "src": "assets/covers/sugar-caldera-1.jpg",
+        "caption": "蚂蚁沿冷糖丝来分果"
+      }
+    ]
+  },
+  {
+    "id": "tack-dance",
+    "title": "钉鞋舞厅",
+    "subtitle": "Tack Dance",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/tack-dance-web/",
+    "accent": "#28c6b6",
+    "description": "给铁皮蜈蚣换一枚长鞋钉，跟着舞步找出哪只活塞会打翻酒杯，哪两把软椅能接力抛垫。",
+    "highlights": [
+      "换钉踩拍",
+      "台下活塞",
+      "椅间传垫"
+    ],
+    "controls": "点红鞋切换钉长，拖动旋转，滚轮或双指缩放。点复位重新编排。",
+    "screenshots": [
+      {
+        "src": "assets/covers/tack-dance-0.jpg",
+        "caption": "红舞鞋与软木舞台"
+      },
+      {
+        "src": "assets/covers/tack-dance-1.jpg",
+        "caption": "后排坐垫接力"
+      }
+    ]
+  },
+  {
+    "id": "floe-lines",
+    "title": "冰湖裂线",
+    "subtitle": "Floe Lines",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/floe-lines-web/",
+    "accent": "#77ddeb",
+    "description": "冰面低鸣，渔人围炉。凿开气泡，看看谁会从水里探头，谁会跟着浮冰搬家。",
+    "highlights": [
+      "凿冰开路",
+      "浮冰搬家",
+      "冰下巡游"
+    ],
+    "controls": "点气泡凿冰，拖动环绕，滚轮或双指缩放，点重置再试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/floe-lines-0.jpg",
+        "caption": "冰湾的两家渔人"
+      },
+      {
+        "src": "assets/covers/floe-lines-1.jpg",
+        "caption": "浮冰上的新邻居"
+      }
+    ]
+  },
+  {
+    "id": "orbit-laundry",
+    "title": "九号洗衣舱",
+    "subtitle": "Orbit Laundry",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/orbit-laundry-web/",
+    "accent": "#67decf",
+    "description": "六只彩袜在太空洗衣舱里兜圈。拉下制动杆，试着把袜子甩进侧袋，或让兔耳清洁机伸手接住。",
+    "highlights": [
+      "切线抛袜",
+      "机械臂接力",
+      "六架配对"
+    ],
+    "controls": "右拖制动杆，松手开夹。急拉快放进侧袋，缓刹让机械臂接住，半程瞄准衣架。拖空白处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/orbit-laundry-0.jpg",
+        "caption": "正在自转的九号洗衣舱"
+      },
+      {
+        "src": "assets/covers/orbit-laundry-1.jpg",
+        "caption": "清洁机接力打包"
+      }
+    ]
+  },
+  {
+    "id": "beak-baggage",
+    "title": "鹈鹕行李舱",
+    "subtitle": "Beak Baggage",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/beak-baggage-web/",
+    "accent": "#ff824b",
+    "description": "栈桥边，打盹的鹈鹕把三只皮箱含在嘴里。托起喉袋给码头工卸货，或捻开暗兜，找找哪只箱子贴着失物标签。",
+    "highlights": [
+      "缝线变形",
+      "暗兜分箱",
+      "伸钩卸货"
+    ],
+    "controls": "上拖袋底环卸货，上拖侧环张开暗兜。拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/beak-baggage-0.jpg",
+        "caption": "打盹的鹈鹕船长"
+      },
+      {
+        "src": "assets/covers/beak-baggage-1.jpg",
+        "caption": "栈桥边伸钩卸货"
+      }
+    ]
+  },
+  {
+    "id": "pouch-ring",
+    "title": "袋鼠拳馆",
+    "subtitle": "Pouch Ring",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/pouch-ring-web/",
+    "accent": "#dd5038",
+    "description": "红土拳台上，拍动沙袋让绳子绕柱，看小袋鼠追着训练铃往上爬。接停再松手，听铃声招来陪练。",
+    "highlights": [
+      "绕柱收绳",
+      "幼崽攀爬",
+      "响铃陪练"
+    ],
+    "controls": "轻拍袋侧或横划甩动，按住接停再松手。拖空处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pouch-ring-0.jpg",
+        "caption": "红土拳台上的训练铃"
+      },
+      {
+        "src": "assets/covers/pouch-ring-1.jpg",
+        "caption": "追着铃声爬上缠绳柱"
+      }
+    ]
+  },
+  {
+    "id": "cicada-rig",
+    "title": "蝉蜕剧院",
+    "subtitle": "Cicada Rig",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/cicada-rig-web/",
+    "accent": "#41d9c4",
+    "description": "换个铜钉挂起提线，看看谁的手会掀开邻座的礼帽，谁又能给后场的小丑让路。",
+    "highlights": [
+      "共用提线",
+      "碰帽放蛾",
+      "双偶谢幕"
+    ],
+    "controls": "拖动青色肘环或粉色腰环换钉。拖空白旋转，滚轮或双指缩放，右上角重置。",
+    "screenshots": [
+      {
+        "src": "assets/covers/cicada-rig-0.jpg",
+        "caption": "幕间的共用提线"
+      },
+      {
+        "src": "assets/covers/cicada-rig-1.jpg",
+        "caption": "礼帽里飞出的小客人"
+      }
+    ]
+  },
+  {
+    "id": "moth-tailor",
+    "title": "斑衣裁缝",
+    "subtitle": "Moth Tailor",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/moth-tailor-web/",
+    "accent": "#f69c54",
+    "description": "从虎皮沙发上剪下花布，替三只小蛾藏好翅膀。猫爪勾起的线头，竟成了钻进沙发的入口。",
+    "highlights": [
+      "量翅裁衣",
+      "猫爪勾丝",
+      "扶手暗道"
+    ],
+    "controls": "拖框剪布，点靠背或坐垫落脚。拖空白环绕，滚轮或双指拉近。",
+    "screenshots": [
+      {
+        "src": "assets/covers/moth-tailor-0.jpg",
+        "caption": "虎纹靠背与格纹坐垫"
+      },
+      {
+        "src": "assets/covers/moth-tailor-1.jpg",
+        "caption": "猫爪勾出棉絮"
+      }
+    ]
+  },
+  {
+    "id": "kiln-run",
+    "title": "龙窑火路",
+    "subtitle": "Kiln Run",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/kiln-run-web/",
+    "accent": "#42a99a",
+    "description": "沿山坡烧一窑青瓷。低火让碗沿挂下青釉，高火让瓶身绽出冰纹，连茶棚和山路也跟着改变。",
+    "highlights": [
+      "三室引火",
+      "青釉垂滴",
+      "冰纹铺路"
+    ],
+    "controls": "点柴口添柴，上下拖动窑门铜环调风。拖空白处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/kiln-run-0.jpg",
+        "caption": "雾山三室龙窑"
+      },
+      {
+        "src": "assets/covers/kiln-run-1.jpg",
+        "caption": "下室碗沿的青釉"
+      }
+    ]
   }
 ]
