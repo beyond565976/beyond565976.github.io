@@ -2382,5 +2382,329 @@
         "caption": "枯枝掉落，树洞里探出一只小鸮"
       }
     ]
+  },
+  {
+    "id": "orange-bounce",
+    "title": "雨棚马戏团",
+    "subtitle": "Orange Bounce",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/orange-bounce-web/",
+    "accent": "#f57847",
+    "description": "小浣熊在火梯上松开了橙子。摇紧条纹雨棚，把果子弹向铁窗，或放松棚布，让它裹着雨水一路滚回摊车。",
+    "highlights": [
+      "雨棚松紧",
+      "橙子弹跳",
+      "转动巷景"
+    ],
+    "controls": "上下拖金色摇柄调松紧，拖空处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/orange-bounce-0.jpg",
+        "caption": "浣熊的雨后杂技场"
+      },
+      {
+        "src": "assets/covers/orange-bounce-1.jpg",
+        "caption": "橙子压出一兜水"
+      }
+    ]
+  },
+  {
+    "id": "borrowed-skin",
+    "title": "章鱼借皮",
+    "subtitle": "Borrowed Skin",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/borrowed-skin-web/",
+    "accent": "#43d6c7",
+    "description": "把珊瑚枝和条纹蜕皮拖到章鱼身旁，看腕足变装，引来剔藻的清洁虾和爱探头的海鳗。",
+    "highlights": [
+      "腕足拟态",
+      "清洁虾护卵",
+      "海鳗出洞"
+    ],
+    "controls": "拖样本靠近或远离章鱼，拖空白处环看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/borrowed-skin-0.jpg",
+        "caption": "礁石眨眼了"
+      },
+      {
+        "src": "assets/covers/borrowed-skin-1.jpg",
+        "caption": "长腕让鱼群散开"
+      }
+    ]
+  },
+  {
+    "id": "kickback-bay",
+    "title": "失重搬家",
+    "subtitle": "Kickback Bay",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/kickback-bay-web/",
+    "accent": "#ff823c",
+    "description": "夹在两个货柜中间的小宇航员，能用哪只脚够到金戒指？试试蹬开悬空的货柜，让它替你撞出折梯。",
+    "highlights": [
+      "失重反冲",
+      "折梯接力",
+      "舷窗行星"
+    ],
+    "controls": "按住宇航员向左下或右下拖，松手蹬柜。抓稳后再拖向戒指。拖空白转动视角，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/kickback-bay-0.jpg",
+        "caption": "两块不同的踏板"
+      },
+      {
+        "src": "assets/covers/kickback-bay-1.jpg",
+        "caption": "借反冲展开折梯"
+      }
+    ]
+  },
+  {
+    "id": "cloudline",
+    "title": "云线两城",
+    "subtitle": "Cloudline",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/cloudline-web/",
+    "accent": "#35b0d4",
+    "description": "守塔人在云上钓鱼，雨城在云下收衣。跟着红夹子穿过云层，或绕到塔背找一座会消失的球场。",
+    "highlights": [
+      "云海垂钓",
+      "雨中收衣",
+      "屋顶球场"
+    ],
+    "controls": "上下拖动升降，横拖环绕，滚轮或双指缩放。点回塔尖重看。",
+    "screenshots": [
+      {
+        "src": "assets/covers/cloudline-0.jpg",
+        "caption": "守塔人的晴天"
+      },
+      {
+        "src": "assets/covers/cloudline-1.jpg",
+        "caption": "云线下的雨窗"
+      }
+    ]
+  },
+  {
+    "id": "fault-stitch",
+    "title": "地心裁缝",
+    "subtitle": "Fault Stitch",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/fault-stitch-web/",
+    "accent": "#dd674d",
+    "description": "挤起红白岩层，看绿皮列车绕过陡坡。把深处的蓝顶旧站抬到阳光下，再试试接通半山高架。",
+    "highlights": [
+      "断层剪切",
+      "弯轨改道",
+      "地下旧站"
+    ],
+    "controls": "上下拖动两颗测钉改变岩层，拖空转镜，滚轮或双指缩放，点重置复原。",
+    "screenshots": [
+      {
+        "src": "assets/covers/fault-stitch-0.jpg",
+        "caption": "山口与断层"
+      },
+      {
+        "src": "assets/covers/fault-stitch-1.jpg",
+        "caption": "蓝顶旧站升到地表"
+      }
+    ]
+  },
+  {
+    "id": "crank-sea",
+    "title": "后台造海",
+    "subtitle": "Crank Sea",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/crank-sea-web/",
+    "accent": "#149ba3",
+    "description": "给五排木浪调拍子，把红纸船送到灯塔，或让它碰一碰月亮。绕到幕后，看看谁在踩踏板。",
+    "highlights": [
+      "五轴调浪",
+      "纸船碰月",
+      "剧院后台"
+    ],
+    "controls": "左右拖动红柄调整相位，拖空处绕台，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/crank-sea-0.jpg",
+        "caption": "木浪与纸船"
+      },
+      {
+        "src": "assets/covers/crank-sea-1.jpg",
+        "caption": "幕后的传动与场工"
+      }
+    ]
+  },
+  {
+    "id": "waggle-vote",
+    "title": "蜂群选家",
+    "subtitle": "Waggle Vote",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/waggle-vote-web/",
+    "accent": "#60c0a0",
+    "description": "在苹果树下画一段蜂舞。侦察蜂循着方向和距离找家，邮差和蓝雀也会跟着搬来的蜂群换位置。",
+    "highlights": [
+      "八字蜂舞",
+      "侦察回巢",
+      "双巢分票"
+    ],
+    "controls": "按住蜂团向左短划或向右上长划，换个方向再跳一次。拖空白转镜，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/waggle-vote-0.jpg",
+        "caption": "断枝下的八字舞"
+      },
+      {
+        "src": "assets/covers/waggle-vote-1.jpg",
+        "caption": "琴洞旁来了新邻居"
+      }
+    ]
+  },
+  {
+    "id": "twist-rail",
+    "title": "扭扣环轨",
+    "subtitle": "Twist Rail",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/twist-rail-web/",
+    "accent": "#28adb9",
+    "description": "在雪峰间扭动一截双面轨道，让送料车翻到轨底补漆，或与擦窗车并排开舱。",
+    "highlights": [
+      "半扭转轨",
+      "倒挂补漆",
+      "双车合闸"
+    ],
+    "controls": "上下拖红扣翻面，左右拖并轨。拖空白转镜，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/twist-rail-0.jpg",
+        "caption": "峡湾上的双面环轨"
+      },
+      {
+        "src": "assets/covers/twist-rail-1.jpg",
+        "caption": "两条轨道扭过半圈"
+      }
+    ]
+  },
+  {
+    "id": "night-parallel",
+    "title": "并行夜车",
+    "subtitle": "Night Parallel",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/night-parallel-web/",
+    "accent": "#60c7cf",
+    "description": "两列夜车驶过雪原。推杆追上餐窗，让小熊和小鸭喝上热汤，再与卧铺并行，等猫跳上车顶点亮天窗。",
+    "highlights": [
+      "双车配速",
+      "跨窗送汤",
+      "猫爪点灯"
+    ],
+    "controls": "上下推杆调整相对速度，对准后松手同速。拖动转镜，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/night-parallel-0.jpg",
+        "caption": "雪原上并行的两列夜车"
+      },
+      {
+        "src": "assets/covers/night-parallel-1.jpg",
+        "caption": "厨师伸出送餐板"
+      }
+    ]
+  },
+  {
+    "id": "soap-skid",
+    "title": "最后一块肥皂",
+    "subtitle": "Soap Skid",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/soap-skid-web/",
+    "accent": "#57cce1",
+    "description": "一块粉红肥皂溜进了澡堂。拿浴拖挤开积水，看它从湿边冲向搪瓷盆，或在干脚印里刹住。",
+    "highlights": [
+      "厚底浴拖",
+      "挤水留痕",
+      "搪瓷盆翻滚"
+    ],
+    "controls": "按住拖动浴拖，松开换一只。拖空地转镜，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/soap-skid-0.jpg",
+        "caption": "浴拖之间的粉红肥皂"
+      },
+      {
+        "src": "assets/covers/soap-skid-1.jpg",
+        "caption": "湿边冲刺，搪瓷盆散开"
+      }
+    ]
+  },
+  {
+    "id": "thunder-glass",
+    "title": "雷种玻璃林",
+    "subtitle": "Thunder Glass",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/thunder-glass-web/",
+    "accent": "#56dfd5",
+    "description": "在雷云下升起铜杆，让闪电沿白沙长出玻璃树。接亮东边的夜车信号，或剥开西边老站厅的砂壳。",
+    "highlights": [
+      "引雷造林",
+      "砂封车站",
+      "云上夜车"
+    ],
+    "controls": "点按或上下拖动杆头升降，按引雷放电。拖空转镜，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/thunder-glass-0.jpg",
+        "caption": "云海上的雷种"
+      },
+      {
+        "src": "assets/covers/thunder-glass-1.jpg",
+        "caption": "穿过玻璃枝的夜车"
+      }
+    ]
+  },
+  {
+    "id": "spine-street",
+    "title": "书脊街",
+    "subtitle": "Spine Street",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/spine-street-web/",
+    "accent": "#419b8d",
+    "description": "抽走一本精装书，看邻居歪出一条长坡，或给躲在书页间的乐手让开一条巷子。",
+    "highlights": [
+      "抽书搭坡",
+      "夹页乐队",
+      "街坊换位"
+    ],
+    "controls": "按住书向下拖，点加号插回。拖空处转镜，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/spine-street-0.jpg",
+        "caption": "绿荫下的书脊街"
+      },
+      {
+        "src": "assets/covers/spine-street-1.jpg",
+        "caption": "书页之间"
+      }
+    ]
   }
 ]
