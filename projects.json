@@ -4928,5 +4928,275 @@
         "caption": "小月化环"
       }
     ]
+  },
+  {
+    "id": "cloth-yank",
+    "title": "餐桌撤退",
+    "subtitle": "Cloth Yank",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/cloth-yank-web/",
+    "accent": "#d73f4e",
+    "description": "桌布的一角卡进了椅背，另一角耷拉在狗窝上。猛抽能把豌豆弹进吊盆，换个角度慢慢拉，看看谁还留在桌上。",
+    "highlights": [
+      "抽布留盘",
+      "豌豆入盆",
+      "颤颤果冻"
+    ],
+    "controls": "捏住红格布向右猛抽，或朝狗窝斜向慢拉。拖空白环绕，滚轮或双指缩放，复位重试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/cloth-yank-0.jpg",
+        "caption": "桌角的红格布绷紧了"
+      },
+      {
+        "src": "assets/covers/cloth-yank-1.jpg",
+        "caption": "豌豆跳进吊盆"
+      }
+    ]
+  },
+  {
+    "id": "ink-termites",
+    "title": "白蚁吃字",
+    "subtitle": "Ink Termites",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/ink-termites-web/",
+    "accent": "#63d4bf",
+    "description": "旧字典里住着一群追逐湿墨的白蚁。把末笔接到蛀孔，或圈住整个词条，看纸页从哪里断开。",
+    "highlights": [
+      "蘸墨引路",
+      "双层蚁穴",
+      "断纸卷落"
+    ],
+    "controls": "在右页拖笔画线或闭圈，拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/ink-termites-0.jpg",
+        "caption": "虫部的末笔"
+      },
+      {
+        "src": "assets/covers/ink-termites-1.jpg",
+        "caption": "连字卷落的断纸"
+      }
+    ]
+  },
+  {
+    "id": "kelp-comb",
+    "title": "浪里梳",
+    "subtitle": "Kelp Comb",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/kelp-comb-web/",
+    "accent": "#47cfb1",
+    "description": "巨藻在海沟里一排排俯身。沿着发亮的虾尾梳开叶尖，或把藻叶拢成兜，从海葵口边捞回小虾。",
+    "highlights": [
+      "单向涌浪",
+      "梳叶收虾",
+      "背面探礁"
+    ],
+    "controls": "拖叶梢顺浪挑开，拖叶腰逆浪收兜。拖空白环绕，滚轮或双指拉近，↺ 复位。",
+    "screenshots": [
+      {
+        "src": "assets/covers/kelp-comb-0.jpg",
+        "caption": "一丛随浪俯身的巨藻"
+      },
+      {
+        "src": "assets/covers/kelp-comb-1.jpg",
+        "caption": "虾尾点亮藻兜"
+      }
+    ]
+  },
+  {
+    "id": "berth-burst",
+    "title": "行李涨潮",
+    "subtitle": "Berth Burst",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/berth-burst-web/",
+    "accent": "#ec6452",
+    "description": "夜车拐弯，行李箱打了个嗝。试着从不同方向拉开拉链，让弹出来的床垫兜住茶壶，或把上铺掀起来。",
+    "highlights": [
+      "双向拉链",
+      "卷垫托壶",
+      "卧铺夜车"
+    ],
+    "controls": "沿箱沿拖动金色拉片，拖空白环绕，滚轮或双指缩放，复位后再试另一边。",
+    "screenshots": [
+      {
+        "src": "assets/covers/berth-burst-0.jpg",
+        "caption": "月夜卧铺，行李鼓起来了"
+      },
+      {
+        "src": "assets/covers/berth-burst-1.jpg",
+        "caption": "伸展开的卷垫兜住了茶壶"
+      }
+    ]
+  },
+  {
+    "id": "timber-vault",
+    "title": "无钉藻井",
+    "subtitle": "Timber Vault",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/timber-vault-web/",
+    "accent": "#48b9ae",
+    "description": "八角飞檐下，整座藻井靠一根朱柱咬合。托起它给雨燕让路，或压下它，听听风簧，看小鼠改走哪条屋脊。",
+    "highlights": [
+      "楔面传动",
+      "燕入暗层",
+      "飞檐风簧"
+    ],
+    "controls": "上下拖动中央朱柱，拖空处环绕，滚轮或双指缩放，点复位重试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/timber-vault-0.jpg",
+        "caption": "雷公柱下，一线天光"
+      },
+      {
+        "src": "assets/covers/timber-vault-1.jpg",
+        "caption": "斗拱散开，雨燕入井"
+      }
+    ]
+  },
+  {
+    "id": "ice-spoon",
+    "title": "云底捞",
+    "subtitle": "Ice Spoon",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/ice-spoon-web/",
+    "accent": "#74d4f3",
+    "description": "在冰湖下用热匙开沟，让银泡托起小海豹的观测舱。烫穿冰层，看看舱顶后藏着什么。",
+    "highlights": [
+      "融冰开沟",
+      "银泡浮舱",
+      "潜看冰穹"
+    ],
+    "controls": "向右上拖热匙引气，平拖留半舱，原地长按烫穿。拖空白处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/ice-spoon-0.jpg",
+        "caption": "冰下的热匙和银泡"
+      },
+      {
+        "src": "assets/covers/ice-spoon-1.jpg",
+        "caption": "小海豹的观测舱浮起来了"
+      }
+    ]
+  },
+  {
+    "id": "slow-strip",
+    "title": "折秒公园",
+    "subtitle": "Slow Strip",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/slow-strip-web/",
+    "accent": "#0b9dac",
+    "description": "拨动天鹅钟下的一截时间，留住喷泉的水珠，看看滑板少年会冲开水墙，还是一头栽进花池。",
+    "highlights": [
+      "拨动慢时区",
+      "破浪穿行",
+      "前轮急刹"
+    ],
+    "controls": "拖金色把手调整宽度，拖双箭头平移。拖空白环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/slow-strip-0.jpg",
+        "caption": "天鹅钟下的慢时区"
+      },
+      {
+        "src": "assets/covers/slow-strip-1.jpg",
+        "caption": "冲开水墙"
+      }
+    ]
+  },
+  {
+    "id": "cone-roost",
+    "title": "松鳞塔",
+    "subtitle": "Cone Roost",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/cone-roost-web/",
+    "accent": "#73cfb9",
+    "description": "给巨松果喷一阵雾，看红甲虫爬过塔脊。转到背面烘开湿鳞，惊醒倒挂的蝙蝠，让空巢接住滑落的金甲虫。",
+    "highlights": [
+      "干湿开合",
+      "越脊迁巢",
+      "落虫接力"
+    ],
+    "controls": "拖空白绕塔，滚轮或双指缩放。选喷雾或烘干后按住木鳞，短按分层，长按传到邻层。",
+    "screenshots": [
+      {
+        "src": "assets/covers/cone-roost-0.jpg",
+        "caption": "雾林里的三层晒台"
+      },
+      {
+        "src": "assets/covers/cone-roost-1.jpg",
+        "caption": "背阴面烘开，蝙蝠离巢"
+      }
+    ]
+  },
+  {
+    "id": "wax-neighbors",
+    "title": "热涌缸",
+    "subtitle": "Wax Neighbors",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/wax-neighbors-web/",
+    "accent": "#fa947c",
+    "description": "紫色的稠液中，三座小屋骑着蜡团漂游。把热石推向缸壁，看看沉在底下的邻居会遇见谁。",
+    "highlights": [
+      "热石引流",
+      "蜡岛擦肩",
+      "相遇记录"
+    ],
+    "controls": "左右拖动缸底热石，拖空白处环绕，滚轮或双指缩放，复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/wax-neighbors-0.jpg",
+        "caption": "紫晶缸里的两股回流"
+      },
+      {
+        "src": "assets/covers/wax-neighbors-1.jpg",
+        "caption": "蜡屋近邻"
+      }
+    ]
+  },
+  {
+    "id": "relief-flats",
+    "title": "空屋拓印",
+    "subtitle": "Relief Flats",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/relief-flats-web/",
+    "accent": "#54bda9",
+    "description": "拆迁前，用一张湿纸把老公寓的窗台拓回空墙。压一个窝接住晾衣杆，或抹出一条连槽，让它滚去敲开鸽舍。",
+    "highlights": [
+      "湿纸拓窗",
+      "揭纸成台",
+      "滑杆放鸽"
+    ],
+    "controls": "点左窗橙点，或从橙点拖到白点。松手再把黄角拉到右墙。拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/relief-flats-0.jpg",
+        "caption": "十七号的湿窗纸"
+      },
+      {
+        "src": "assets/covers/relief-flats-1.jpg",
+        "caption": "纸窗台接住晾衣杆"
+      }
+    ]
   }
 ]
