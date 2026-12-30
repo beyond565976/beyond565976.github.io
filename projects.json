@@ -5198,5 +5198,333 @@
         "caption": "纸窗台接住晾衣杆"
       }
     ]
+  },
+  {
+    "id": "stage-mice",
+    "title": "布景背后",
+    "subtitle": "Stage Mice",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/stage-mice-web/",
+    "accent": "#298581",
+    "description": "巨猫守着露天片场。推开两块带脚轮的街景，替小鼠藏好尾巴，给一根很长的法棍留出转弯的地方。",
+    "highlights": [
+      "推转布景",
+      "猫眼捉鼠",
+      "合抬法棍"
+    ],
+    "controls": "拖店面推移，横拖圆牌转动，拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/stage-mice-0.jpg",
+        "caption": "猫眼下的面包店"
+      },
+      {
+        "src": "assets/covers/stage-mice-1.jpg",
+        "caption": "猫爪拍向漏出的鼠尾"
+      }
+    ]
+  },
+  {
+    "id": "elephant-pools",
+    "title": "旱季大脚印",
+    "subtitle": "Elephant Pools",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/elephant-pools-web/",
+    "accent": "#48bcc2",
+    "description": "牵着小象穿过泥滩。慢步踩通一条蓝色水路，送弹涂鱼回河汊，或快步越过泥脊，看白鹭守着一个个脚印小塘。",
+    "highlights": [
+      "草环牵象",
+      "脚印连水",
+      "白鹭候鱼"
+    ],
+    "controls": "拖草环或小象带它走，拖空地环绕，滚轮或双指缩放，点复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/elephant-pools-0.jpg",
+        "caption": "草环与泥滩上的小象"
+      },
+      {
+        "src": "assets/covers/elephant-pools-1.jpg",
+        "caption": "小鱼沿脚印游回河汊"
+      }
+    ]
+  },
+  {
+    "id": "pollen-express",
+    "title": "花粉错车",
+    "subtitle": "Pollen Express",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/pollen-express-web/",
+    "accent": "#f46b59",
+    "description": "百合花车在山口打个照面。把花粉蹭上睡熊的背，或是窗边旅客的高帽，等下一圈看看哪排花结了荚。",
+    "highlights": [
+      "弯茎扫粉",
+      "绒毛留痕",
+      "双轨传粉"
+    ],
+    "controls": "拖动珊瑚百合擦过熊背或帽顶，松开发车。拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pollen-express-0.jpg",
+        "caption": "山口会车"
+      },
+      {
+        "src": "assets/covers/pollen-express-1.jpg",
+        "caption": "毛尖沾金"
+      }
+    ]
+  },
+  {
+    "id": "slice-flats",
+    "title": "斜切公寓",
+    "subtitle": "Slice Flats",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/slice-flats-web/",
+    "accent": "#ffb95d",
+    "description": "夜里，纸片住户端着热汤踱步。压斜一面光，让厨房通向浴池，或是转出一道楼梯，把屋顶的猫引进门。",
+    "highlights": [
+      "自由剖切",
+      "坡廊泡汤",
+      "猫咪串门"
+    ],
+    "controls": "向下拖铜环接通坡廊，向左拖贯穿楼梯井。拖空处环绕，双指或滚轮缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/slice-flats-0.jpg",
+        "caption": "灯下的三层公寓"
+      },
+      {
+        "src": "assets/covers/slice-flats-1.jpg",
+        "caption": "从厨房沿坡廊走到浴池"
+      }
+    ]
+  },
+  {
+    "id": "beetle-brass",
+    "title": "瓢虫听诊室",
+    "subtitle": "Beetle Brass",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/beetle-brass-web/",
+    "accent": "#edaa54",
+    "description": "一把住着瓢虫的铜号。推拉滑管，找出三枚茧各自最喜欢的音高，听听胖虫钻进号口之后的变化。",
+    "highlights": [
+      "铜号调音",
+      "共振破茧",
+      "瓢虫堵口"
+    ],
+    "controls": "左右拖青玉握把调音，点拨胖虫疏通号口。拖空白环绕，滚轮或双指缩放，右上角复位。",
+    "screenshots": [
+      {
+        "src": "assets/covers/beetle-brass-0.jpg",
+        "caption": "绒盒里的三枚虫茧"
+      },
+      {
+        "src": "assets/covers/beetle-brass-1.jpg",
+        "caption": "低音唤醒了堵住号口的胖瓢虫"
+      }
+    ]
+  },
+  {
+    "id": "unravel-ridge",
+    "title": "拆线雪岭",
+    "subtitle": "Unravel Ridge",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/unravel-ridge-web/",
+    "accent": "#84cbd9",
+    "description": "从红绒球抽走一圈雪峰，或在滑道上挑开一针。绕到山背后，看松线垂到哪只小熊身边。",
+    "highlights": [
+      "逐圈抽线",
+      "脱针吊桥",
+      "山腹熊窝"
+    ],
+    "controls": "拖峰顶绒球或轻点山腰针脚，拖动环绕，滚轮或双指缩放，复位换一针。",
+    "screenshots": [
+      {
+        "src": "assets/covers/unravel-ridge-0.jpg",
+        "caption": "针织雪坡上的滑雪小人"
+      },
+      {
+        "src": "assets/covers/unravel-ridge-1.jpg",
+        "caption": "垂到熊窝旁的软梯"
+      },
+      {
+        "src": "assets/covers/unravel-ridge-2.jpg",
+        "caption": "顺着脱针吊桥滑进山腹"
+      }
+    ]
+  },
+  {
+    "id": "hippo-wedge",
+    "title": "大嘴修理铺",
+    "subtitle": "Hippo Wedge",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/hippo-wedge-web/",
+    "accent": "#73d6bc",
+    "description": "河马打着盹，牙医鸟忙着叼鱼骨。把红绳木楔往里送半颗牙，看看后槽牙间的螺壳会怎么样。",
+    "highlights": [
+      "木楔撑牙",
+      "牙医鸟",
+      "薄荷浅滩"
+    ],
+    "controls": "拖木楔到不同牙位松手，拖空白处环绕，滚轮或双指缩放，复位再试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/hippo-wedge-0.jpg",
+        "caption": "浅滩上的牙医鸟"
+      },
+      {
+        "src": "assets/covers/hippo-wedge-1.jpg",
+        "caption": "后槽牙撑起，整条鱼骨飞出来"
+      }
+    ]
+  },
+  {
+    "id": "slime-transit",
+    "title": "黏菌通勤",
+    "subtitle": "Slime Transit",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/slime-transit-web/",
+    "accent": "#f6d54b",
+    "description": "在湿苔石上撒下燕麦，看明黄的菌脉爬上山丘，或钻过石缝，把一群白跳虫送进背阴的暗网。",
+    "highlights": [
+      "投喂改道",
+      "跳虫迁徙",
+      "穿石环线"
+    ],
+    "controls": "从碟里拖燕麦到丘顶或石缝。拖动环绕，滚轮或双指缩放，复位再试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/slime-transit-0.jpg",
+        "caption": "苔石上的早班车"
+      },
+      {
+        "src": "assets/covers/slime-transit-1.jpg",
+        "caption": "三丘之间的新干线"
+      }
+    ]
+  },
+  {
+    "id": "copper-curls",
+    "title": "铁花理发店",
+    "subtitle": "Copper Curls",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/copper-curls-web/",
+    "accent": "#ff9151",
+    "description": "在青灰工棚给铜棒理个发。小铁人正等着一圈铜屑补车轮，留得太长可要缠轴了。",
+    "highlights": [
+      "车床走刀",
+      "铜卷补轮",
+      "双轴缠绕"
+    ],
+    "controls": "按住红柄浅切，向下拖动深切，松手抬刀。拖空白处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/copper-curls-0.jpg",
+        "caption": "工棚里的理发师"
+      },
+      {
+        "src": "assets/covers/copper-curls-1.jpg",
+        "caption": "沿着铜卷爬上矿车"
+      }
+    ]
+  },
+  {
+    "id": "piggy-loft",
+    "title": "罐底找零",
+    "subtitle": "Piggy Loft",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/piggy-loft-web/",
+    "accent": "#55caba",
+    "description": "天青瓷猪的肚里，两只小鼠正踩着铜钱够塞环。立起一枚币撞个叮当，或放平它帮小鼠垫高一层。",
+    "highlights": [
+      "金缮裂窗",
+      "立币滚道",
+      "瓷鼠拔塞"
+    ],
+    "controls": "拖背上的铜钱，左右选落点，上立下平，松手投币。拖空白环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/piggy-loft-0.jpg",
+        "caption": "瓷猪肚里的小金库"
+      },
+      {
+        "src": "assets/covers/piggy-loft-1.jpg",
+        "caption": "小鼠踩上新钱，拉开塞环"
+      }
+    ]
+  },
+  {
+    "id": "creel-hoops",
+    "title": "移箍藤篓",
+    "subtitle": "Creel Hoops",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/creel-hoops-web/",
+    "accent": "#239d97",
+    "description": "浅溪里，一只大蟹撞得藤篓直响。挪动皮箍，看看谁能从篾缝里钻过去。",
+    "highlights": [
+      "束腰松尾",
+      "探须啄饵",
+      "断篾侧门"
+    ],
+    "controls": "拖皮箍沿篓身移动，上下拖动斜卡。拖水面环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/creel-hoops-0.jpg",
+        "caption": "浅溪里的藤篓"
+      },
+      {
+        "src": "assets/covers/creel-hoops-1.jpg",
+        "caption": "倒须外翻，红蟹出篓"
+      }
+    ]
+  },
+  {
+    "id": "cereal-fleet",
+    "title": "巨人吃早饭",
+    "subtitle": "Cereal Fleet",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2026",
+    "url": "https://beyond565976.github.io/cereal-fleet-web/",
+    "accent": "#e9a047",
+    "description": "小水手在巨人的牛奶碗里划桨。挑起救生圈接他上岸，或拿叉子拦出一条通往草莓岛的路。",
+    "highlights": [
+      "穿孔挑船",
+      "浮桥渡蚁",
+      "斜叉放行"
+    ],
+    "controls": "点麦圈瞄准，上下拖叉。复位后直接下压拦船，滑杆调倾角。拖空白环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/cereal-fleet-0.jpg",
+        "caption": "早饭碗里的小船队"
+      },
+      {
+        "src": "assets/covers/cereal-fleet-1.jpg",
+        "caption": "挑起会滴奶的救生圈"
+      }
+    ]
   }
 ]
