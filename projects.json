@@ -6337,5 +6337,275 @@
         "caption": "松雪里的大尾巴"
       }
     ]
+  },
+  {
+    "id": "egret-tug",
+    "title": "白鹭拔河",
+    "subtitle": "Egret Tug",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/egret-tug-web/",
+    "accent": "#1b997e",
+    "description": "粉蚯蚓两头各咬着一只鼓腮蛙。让白鹭夹住中间，看它们荡起来碰肚皮，或偏向一头，试着把另一只送上荷叶。",
+    "highlights": [
+      "长喙选夹点",
+      "双蛙碰肚皮",
+      "落叶压水纹"
+    ],
+    "controls": "拖橙喙碰蚯蚓，或直接按住蚯蚓上提。松手停住，接着拖可改变摆向。空处转视角，滚轮或双指缩放，点复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/egret-tug-0.jpg",
+        "caption": "稻梗下的拔河"
+      },
+      {
+        "src": "assets/covers/egret-tug-1.jpg",
+        "caption": "两只鼓腮蛙碰肚皮"
+      }
+    ]
+  },
+  {
+    "id": "doze-coach",
+    "title": "午睡大巴",
+    "subtitle": "Doze Coach",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/doze-coach-web/",
+    "accent": "#ee5732",
+    "description": "林荫线开进午后。抽走窗边的条纹枕，看三颗脑袋挨个歪倒。后座飞来的纸团，这回能落进售票员的帽子吗？",
+    "highlights": [
+      "条纹枕",
+      "连环打盹",
+      "纸团弹跳"
+    ],
+    "controls": "拖下条纹枕，或把它塞在两肩之间。拖空白处环看，滚轮或双指缩放，点重置再试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/doze-coach-0.jpg",
+        "caption": "林荫线上的午睡"
+      },
+      {
+        "src": "assets/covers/doze-coach-1.jpg",
+        "caption": "抽走条纹枕，纸团落进大帽"
+      }
+    ]
+  },
+  {
+    "id": "snail-twist",
+    "title": "蜗牛翻一面",
+    "subtitle": "Snail Twist",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/snail-twist-web/",
+    "accent": "#db612e",
+    "description": "两根枫枝间挂着一圈纸。扭一扭接头，让橘壳蜗牛把银亮的湿痕送到纸的另一面。",
+    "highlights": [
+      "纸环翻面",
+      "湿痕养苔",
+      "跳虫与蓝蝶"
+    ],
+    "controls": "向上拖金色扣眼，扭到半圈或整圈后松手。轻点接缝可断开或接回。拖背景环看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/snail-twist-0.jpg",
+        "caption": "枫枝下的纸环"
+      },
+      {
+        "src": "assets/covers/snail-twist-1.jpg",
+        "caption": "背面的苔叶醒了"
+      }
+    ]
+  },
+  {
+    "id": "felt-basin",
+    "title": "揉一窝羊毛",
+    "subtitle": "Rain & Wool",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/felt-basin-web/",
+    "accent": "#65c7b7",
+    "description": "雨落在竹架上。把绣花湿毡揉成山雀的褶窝，或沿外圈收口，给小蛙留一池水。",
+    "highlights": [
+      "局部缩绒",
+      "低檐溢流",
+      "山雀与蛙"
+    ],
+    "controls": "在羊毛上来回揉搓，拖水面转动视角，滚轮或双指缩放，复位可重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/felt-basin-0.jpg",
+        "caption": "雨间的山雀窝"
+      },
+      {
+        "src": "assets/covers/felt-basin-1.jpg",
+        "caption": "绣边收起一池雨"
+      }
+    ]
+  },
+  {
+    "id": "pendulum-nests",
+    "title": "鸟窝对摆",
+    "subtitle": "Pendulum Nests",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/pendulum-nests-web/",
+    "accent": "#f3b761",
+    "description": "晨雾里拉开一只编巢，看横藤把摆幅传给同样长的伙伴。放长一扣，苔洞边的小树蛙也能搭趟顺风车。",
+    "highlights": [
+      "共藤传摆",
+      "枯叶蝶惊飞",
+      "树蛙搭巢"
+    ],
+    "controls": "左右拉开红结巢后松手，调半扣或一扣改变绳长。拖空处转动，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pendulum-nests-0.jpg",
+        "caption": "雾林中的三只编巢"
+      },
+      {
+        "src": "assets/covers/pendulum-nests-1.jpg",
+        "caption": "小树蛙搭上低巢"
+      }
+    ]
+  },
+  {
+    "id": "swallow-bank",
+    "title": "沙燕造崖",
+    "subtitle": "Swallow Bank",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "accent": "#ed9950",
+    "url": "https://beyond565976.github.io/swallow-bank-web/",
+    "description": "扫湿河湾的沙壁，看燕群啄出深巢，细沙在脚下慢慢堆成小龟滩。水浇多了，整片沙崖会滑进浅湾。",
+    "controls": "按住沙壁拖动喷头，松手停水。拖空白处环看，滚轮或双指缩放。",
+    "highlights": [
+      "燕群试掘",
+      "湿沙滑塌",
+      "落沙成滩"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/covers/swallow-bank-0.jpg",
+        "caption": "沙燕试掘河湾"
+      },
+      {
+        "src": "assets/covers/swallow-bank-1.jpg",
+        "caption": "深巢与小龟滩"
+      }
+    ]
+  },
+  {
+    "id": "orbit-lasso",
+    "title": "失重套索",
+    "subtitle": "Orbit Lasso",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/orbit-lasso-web/",
+    "accent": "#44d7f3",
+    "description": "蓝色行星上空，拖起维修员手里的绳圈。搭上转动的天线飞进货舱，或绕过轴心把工具箱踢进太空。",
+    "highlights": [
+      "旋转天线",
+      "绳索牵引",
+      "失重碰撞"
+    ],
+    "controls": "拖橙色绳圈到任一青色挂点，途中可松绳。拖背景旋转，滚轮或双指缩放，复位重试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/orbit-lasso-0.jpg",
+        "caption": "舱外作业"
+      },
+      {
+        "src": "assets/covers/orbit-lasso-1.jpg",
+        "caption": "借力绕舱"
+      }
+    ]
+  },
+  {
+    "id": "caddis-coat",
+    "title": "急流小裁缝",
+    "subtitle": "Caddis Creek",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/caddis-coat-web/",
+    "accent": "#64d5c1",
+    "description": "在溪石上游撒下碎壳和草屑，看看幼虫缝出的外衣，能不能帮它顶住急流。",
+    "highlights": [
+      "漂流拾料",
+      "混织沙筒",
+      "贴石啃藻"
+    ],
+    "controls": "选料，按住水纹拖撒。拖空白处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/caddis-coat-0.jpg",
+        "caption": "水纹下的半截沙筒"
+      },
+      {
+        "src": "assets/covers/caddis-coat-1.jpg",
+        "caption": "缀满碎壳，贴石啃藻"
+      }
+    ]
+  },
+  {
+    "id": "rain-press",
+    "title": "雨点铅字铺",
+    "subtitle": "Rain Press",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/rain-press-web/",
+    "accent": "#d54a44",
+    "description": "在雨夜报社按低红布棚，让汇成的水滴敲响一排铜字杆。横拖能印下一行字，停得太久，小心打穿纸卷。",
+    "highlights": [
+      "红棚汇水",
+      "铜杆活字",
+      "滚纸穿孔"
+    ],
+    "controls": "按住红棚重印，横拖换字，拖空白处环看，滚轮或双指缩放，复位清纸。",
+    "screenshots": [
+      {
+        "src": "assets/covers/rain-press-0.jpg",
+        "caption": "夜雨中的报社"
+      },
+      {
+        "src": "assets/covers/rain-press-1.jpg",
+        "caption": "水滴落字"
+      }
+    ]
+  },
+  {
+    "id": "wax-waltz",
+    "title": "蜡烛散场舞",
+    "subtitle": "Wax Waltz",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/wax-waltz-web/",
+    "accent": "#ebad57",
+    "description": "散场的舞厅忽然卡住了。用一簇烛火解开金裙与燕尾，或让弯腰的绅士用帽檐拾起一圈花。",
+    "highlights": [
+      "烛火融蜡",
+      "发条舞伴",
+      "帽檐拾花"
+    ],
+    "controls": "拖小烛让火尖靠近裙缝或腰扣，松手降温。拖空白旋转，双指或滚轮缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/wax-waltz-0.jpg",
+        "caption": "烛光下卡住的舞伴"
+      },
+      {
+        "src": "assets/covers/wax-waltz-1.jpg",
+        "caption": "绅士的花环"
+      }
+    ]
   }
 ]
