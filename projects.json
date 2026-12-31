@@ -7147,5 +7147,275 @@
         "caption": "一桨划出两枚回旋的水涡"
       }
     ]
+  },
+  {
+    "id": "shag-shake",
+    "title": "巨犬甩水",
+    "subtitle": "Shag & Shake",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/shag-shake-web/",
+    "accent": "#34b9b6",
+    "description": "浅滩里，一身湿毛的大狗正要甩水。捏住一绺，看看水弧会把谁从午睡里叫醒。",
+    "highlights": [
+      "湿毛回弹",
+      "蛙群跳鼻尖",
+      "树梢水花"
+    ],
+    "controls": "按住颈后或臀部约一秒再松手。拖空白处转动视角，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/shag-shake-0.jpg",
+        "caption": "浅滩里的长毛巨犬"
+      },
+      {
+        "src": "assets/covers/shag-shake-1.jpg",
+        "caption": "一捏颈后，水弧越过长耳朵"
+      }
+    ]
+  },
+  {
+    "id": "forge-fan",
+    "title": "锻铁孔雀",
+    "subtitle": "Forge Fan",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/forge-fan-web/",
+    "accent": "#ffa85c",
+    "description": "炉边的孔雀抖落一把火星。趁铁羽还红，锤出卷钩把小铁雏围在里面，或敲出一口盛满余烬的暖窝。",
+    "highlights": [
+      "热锻尾羽",
+      "卷边成钩",
+      "聚火暖雏"
+    ],
+    "controls": "按住红羽蓄力，松手落锤。锤边卷羽，锤心聚火。拖空处旋转，双指或滚轮缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/forge-fan-0.jpg",
+        "caption": "蓝钢开屏，红羽待锻"
+      },
+      {
+        "src": "assets/covers/forge-fan-1.jpg",
+        "caption": "铁雏跳进盛火的羽碗"
+      }
+    ]
+  },
+  {
+    "id": "braid-snouts",
+    "title": "竹编套鼻",
+    "subtitle": "Braid Snouts",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/braid-snouts-web/",
+    "accent": "#42ad9c",
+    "description": "竹市里，两个贪玩的小家伙被编筒套住了鼻子。往后拉会把同伴拖进笼堆，往中间挤却有一只能溜走。",
+    "highlights": [
+      "交错竹篾",
+      "双向牵引",
+      "压筒松鼻"
+    ],
+    "controls": "左右拖小兽或向内压筒口，拖空处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/braid-snouts-0.jpg",
+        "caption": "竹市拔河"
+      },
+      {
+        "src": "assets/covers/braid-snouts-1.jpg",
+        "caption": "一只脱身，一只晃筒"
+      }
+    ]
+  },
+  {
+    "id": "jelly-kiln",
+    "title": "熔泡水母",
+    "subtitle": "Jelly Kiln",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/jelly-kiln-web/",
+    "accent": "#ff7659",
+    "description": "在黑蓝窑洞里吹一只玻璃水母。看准炉口烤红的那一面，停管吹出垂坠的大肚，或转起吹管，让亮丝包住海葵，给小鱼围个窝。",
+    "highlights": [
+      "分区受热",
+      "旋吹成伞",
+      "触丝绕花"
+    ],
+    "controls": "按住泡身或下方按钮吹气，向两侧拖远并保持可边转边轻吹。拖空处环视，滚轮或双指缩放，重置再试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/jelly-kiln-0.jpg",
+        "caption": "炉口的珊瑚红泡"
+      },
+      {
+        "src": "assets/covers/jelly-kiln-1.jpg",
+        "caption": "玻璃丝绕出鱼窝"
+      }
+    ]
+  },
+  {
+    "id": "snowball-relay",
+    "title": "借个脑袋",
+    "subtitle": "Snowball Relay",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/snowball-relay-web/",
+    "accent": "#76b9dd",
+    "description": "松林里的雪人摘下脑袋玩接力。每接一次就陷得更深，传得太高，小心吵醒树洞里的熊。",
+    "highlights": [
+      "换头接力",
+      "松雪深窝",
+      "雪球回滚"
+    ],
+    "controls": "拖动左边的脑袋，斜上抛或平推。拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/snowball-relay-0.jpg",
+        "caption": "红手套准备抛头"
+      },
+      {
+        "src": "assets/covers/snowball-relay-1.jpg",
+        "caption": "谁把熊吵醒了？"
+      }
+    ]
+  },
+  {
+    "id": "bean-lock",
+    "title": "豆袋巨怪",
+    "subtitle": "Bean Lock",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/bean-lock-web/",
+    "accent": "#e87858",
+    "description": "小鸟把打盹的巨怪当成了滑梯。捏一捏背上的气阀，软绵绵的豆袋也能撬起大石头。",
+    "highlights": [
+      "豆粒咬合",
+      "借力翻身",
+      "雏鸟滑梯"
+    ],
+    "controls": "把手掌拖到石下，点背阀抽紧再上抬。也可以先锁住再向右推。拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/bean-lock-0.jpg",
+        "caption": "石阶上的瞌睡虫"
+      },
+      {
+        "src": "assets/covers/bean-lock-1.jpg",
+        "caption": "雏鸟钻进石洞"
+      }
+    ]
+  },
+  {
+    "id": "shell-bazaar",
+    "title": "螺壳夜市",
+    "subtitle": "Shell Bazaar",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "accent": "#ffa157",
+    "url": "https://beyond565976.github.io/shell-bazaar-web/",
+    "description": "寄居蟹背着一座亮灯的夜市穿礁门。转动壳尖，留神楼上的晾鱼杆和底摊的铲沿。",
+    "highlights": [
+      "螺肋鱼市",
+      "错层礁门",
+      "章鱼与海胆"
+    ],
+    "controls": "拖壳尖左拧或下压，按住穿门或回退。拖空白环看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/shell-bazaar-0.jpg",
+        "caption": "月下出摊"
+      },
+      {
+        "src": "assets/covers/shell-bazaar-1.jpg",
+        "caption": "晾鱼杆上的新客人"
+      }
+    ]
+  },
+  {
+    "id": "mantis-mosaic",
+    "title": "石像上的叶虫",
+    "subtitle": "Mantis Mosaic",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/mantis-mosaic-web/",
+    "accent": "#abda50",
+    "description": "一列叶虫沿着石像的鼻梁向嫩芽挪动。趁翠鸟扭头躲进叶脉，也可以竖起前翅，再从另一座巢看看哪里露了馅。",
+    "highlights": [
+      "双巢视差",
+      "叶翅伪装",
+      "翠鸟俯冲"
+    ],
+    "controls": "拖领头虫沿叶脉走，点提翅或贴平。切换两巢看轮廓，拖空白处环绕，滚轮或捏合缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/mantis-mosaic-0.jpg",
+        "caption": "林间睁眼的石像和两巢翠鸟"
+      },
+      {
+        "src": "assets/covers/mantis-mosaic-1.jpg",
+        "caption": "从侧巢看，竖起的前翅遮不住虫腿"
+      }
+    ]
+  },
+  {
+    "id": "shed-sleeve",
+    "title": "蛇蜕翻筒",
+    "subtitle": "Shed Sleeve",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/shed-sleeve-web/",
+    "accent": "#49caa0",
+    "description": "把玉蛇嘴边的薄皮挂上石尖，让甲虫搬进蜕下的长廊。若从腰侧撕开，留神蛇尾旁的石窝。",
+    "highlights": [
+      "挂石翻蜕",
+      "甩尾扫石",
+      "甲虫搬家"
+    ],
+    "controls": "拖金边到石尖，或从腰侧外拉。拖空地旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/shed-sleeve-0.jpg",
+        "caption": "金边翘起，玉蛇正蹭着暖石"
+      },
+      {
+        "src": "assets/covers/shed-sleeve-1.jpg",
+        "caption": "三只甲虫住进透明长廊"
+      }
+    ]
+  },
+  {
+    "id": "sponge-caravan",
+    "title": "海绵驼队",
+    "subtitle": "Sponge Caravan",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/sponge-caravan-web/",
+    "accent": "#138d8e",
+    "description": "捏住驼峰，等三只海绵骆驼走过薄荷色浅池。水里松手，伙伴挨过来分水。岸上松手，当心被风吹走！",
+    "highlights": [
+      "驼峰吸水",
+      "贴身分水",
+      "咬尾牵行"
+    ],
+    "controls": "按住驼峰，入水或上岸时松手。拖空白处环视，滚轮或双指缩放，重来回到池中央。",
+    "screenshots": [
+      {
+        "src": "assets/covers/sponge-caravan-0.jpg",
+        "caption": "三只海绵骆驼踏过浅池"
+      },
+      {
+        "src": "assets/covers/sponge-caravan-1.jpg",
+        "caption": "左边的伙伴伸长脖子咬住了尾巴"
+      }
+    ]
   }
 ]
