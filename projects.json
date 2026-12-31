@@ -7687,5 +7687,275 @@
         "caption": "高腕扫袋，歌手开花"
       }
     ]
+  },
+  {
+    "id": "sugar-spindle",
+    "title": "糖珠转碟",
+    "subtitle": "Sugar Spindle",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/sugar-spindle-web/",
+    "accent": "#df5642",
+    "description": "灯笼下，五只青花碟在竹竿上轻摇。转快些，把糖珠送上邻盘，或压低盘沿搭座小桥，送糖回罐。两只白鼠正等着呢。",
+    "highlights": [
+      "转碟飞糖",
+      "盘沿搭桥",
+      "白鼠追珠"
+    ],
+    "controls": "抓盘画圈加速，低握竹竿朝糖罐慢转。拖空白处环看，滚轮或双指缩放，点右上角重置。",
+    "screenshots": [
+      {
+        "src": "assets/covers/sugar-spindle-0.jpg",
+        "caption": "梅枝灯下，五碟托珠"
+      },
+      {
+        "src": "assets/covers/sugar-spindle-1.jpg",
+        "caption": "两盘相接，糖珠过沿"
+      }
+    ]
+  },
+  {
+    "id": "reef-nibbles",
+    "title": "海扇开窗",
+    "subtitle": "Reef Nibbles",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/reef-nibbles-web/",
+    "accent": "#ff8073",
+    "description": "牵着鹦嘴鱼，在两层粉橘海扇间啃一扇小窗。看谁能挤过去，或咬断粗根，惊起藏在白沙里的比目鱼。",
+    "highlights": [
+      "逐口开窗",
+      "鱼群穿枝",
+      "断根扬沙"
+    ],
+    "controls": "点枝条咬一口，按住沿海扇拖动连续啃咬。拖空白处旋转，滚轮或双指缩放，重置可重玩。",
+    "screenshots": [
+      {
+        "src": "assets/covers/reef-nibbles-0.jpg",
+        "caption": "两扇之间的条纹鱼"
+      },
+      {
+        "src": "assets/covers/reef-nibbles-1.jpg",
+        "caption": "失去支撑的海扇落向沙窝"
+      }
+    ]
+  },
+  {
+    "id": "hose-havoc",
+    "title": "水管大逃亡",
+    "subtitle": "Hose Havoc",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/hose-havoc-web/",
+    "accent": "#139e8b",
+    "description": "院里的水管甩个不停。压住它让母鸡来踩水，或提起一截，看能不能把檐边的羽毛球冲下来。",
+    "highlights": [
+      "软管反甩",
+      "水弧碰撞",
+      "檐猫扑球"
+    ],
+    "controls": "按住绿管下压或轻提，左右拖换方向。拖空处转动，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/hose-havoc-0.jpg",
+        "caption": "午后，水管又跑了"
+      },
+      {
+        "src": "assets/covers/hose-havoc-1.jpg",
+        "caption": "水龙头边的小骑手"
+      }
+    ]
+  },
+  {
+    "id": "pebble-homing",
+    "title": "白石迷巢",
+    "subtitle": "Pebble Homing",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/pebble-homing-web/",
+    "accent": "#ffbc49",
+    "description": "带着花粉的砂蜂用白石认家。把石圈套到隔壁盲洞，再绕到沙坡背面，看跟踪它的青蜂钻去了哪里。",
+    "highlights": [
+      "白石定位",
+      "青蜂追踪",
+      "育儿室剖面"
+    ],
+    "controls": "拖白石移动整圈，切换聚成堆或挪单颗后再拖。拖空处环顾，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pebble-homing-0.jpg",
+        "caption": "携粉归来的砂蜂与枯枝上的青蜂"
+      },
+      {
+        "src": "assets/covers/pebble-homing-1.jpg",
+        "caption": "青蜂进了盲洞，幼蜂已经离巢"
+      }
+    ]
+  },
+  {
+    "id": "radish-skylight",
+    "title": "拔个天窗",
+    "subtitle": "Radish Skylight",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/radish-skylight-web/",
+    "accent": "#ef5840",
+    "description": "菜畦下藏着两间小餐厅。拔起萝卜让阳光落进洞里，或用根尖撬开隔墙，给戴矿帽的客人留条路。",
+    "highlights": [
+      "拔根掏土",
+      "提灯探洞",
+      "地底茶会"
+    ],
+    "controls": "拖红萝卜上拔或向右斜撬，松手悬停，往下推回插。拖空白处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/radish-skylight-0.jpg",
+        "caption": "菜畦下的两间小屋"
+      },
+      {
+        "src": "assets/covers/radish-skylight-1.jpg",
+        "caption": "鼹鼠赴宴"
+      }
+    ]
+  },
+  {
+    "id": "damper-mice",
+    "title": "琴腹住客",
+    "subtitle": "Damper Mice",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/damper-mice-web/",
+    "accent": "#59b7b3",
+    "description": "三角琴的金弦上晾着小袜子，弦下还睡着一家鼠。敲一下低键，或先抬起另一端的制音器，看看谁会搬家、谁会醒来。",
+    "highlights": [
+      "金弦晾袜",
+      "制音器共鸣",
+      "丝线吊床"
+    ],
+    "controls": "轻敲左边的白键。长按右边同色键，松手锁住，再敲左键。拖动环看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/damper-mice-0.jpg",
+        "caption": "月牙琴盖下的住客"
+      },
+      {
+        "src": "assets/covers/damper-mice-1.jpg",
+        "caption": "共鸣摇醒了吊床上的一家"
+      }
+    ]
+  },
+  {
+    "id": "amber-chaff",
+    "title": "琥珀选谷棚",
+    "subtitle": "Amber Mill",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/amber-chaff-web/",
+    "accent": "#ffac42",
+    "description": "在瓦檐下擦亮琥珀，试着从金色谷雨里吸走轻壳。斜阳穿窗之前，也可以先搭上铜夹，看糠壳往哪儿飞。",
+    "highlights": [
+      "摩擦选谷",
+      "压袋开窗",
+      "铜线放电"
+    ],
+    "controls": "上下擦琥珀，左右拖到谷流旁。点红柄铜夹接地或松开，拖空白绕看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/amber-chaff-0.jpg",
+        "caption": "瓦檐下的双槽与琥珀"
+      },
+      {
+        "src": "assets/covers/amber-chaff-1.jpg",
+        "caption": "轻壳贴上琥珀，谷袋拉开气窗"
+      }
+    ]
+  },
+  {
+    "id": "awn-climb",
+    "title": "倒着爬的麦穗",
+    "subtitle": "Awn Climb",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/awn-climb-web/",
+    "accent": "#f8ba4f",
+    "description": "石碾边的两根麦穗会逆着芒尖爬。让麻雀抖落一篓豆子，或让麦穗钻进布褶，给小鼠放下门帘。",
+    "highlights": [
+      "麦芒棘进",
+      "雀扑豆落",
+      "松扣垂帘"
+    ],
+    "controls": "点麦穗掉头，拖穗转向。沿坡短拖红色框把后松开，反复试几次。拖空白处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/awn-climb-0.jpg",
+        "caption": "靛蓝麻布上的两根麦穗"
+      },
+      {
+        "src": "assets/covers/awn-climb-1.jpg",
+        "caption": "麻雀扑下，彩豆滚向鼠篓"
+      }
+    ]
+  },
+  {
+    "id": "bead-borough",
+    "title": "绕珠邻里",
+    "subtitle": "Bead Borough",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/bead-borough-web/",
+    "accent": "#ea533c",
+    "description": "把兔子小屋送上弯弯的彩色钢丝，撞开花园的末班车，或在金环路口停下来，等蓝屋邻居翻窗串门。",
+    "highlights": [
+      "双轨六屋",
+      "重力碰撞",
+      "兔邻串门"
+    ],
+    "controls": "拖动屋珠后松开，拖空白旋转，滚轮或双指缩放。点重置再试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/bead-borough-0.jpg",
+        "caption": "积木花园上的双轨小镇"
+      },
+      {
+        "src": "assets/covers/bead-borough-1.jpg",
+        "caption": "金环路口的邻居"
+      }
+    ]
+  },
+  {
+    "id": "echo-dishes",
+    "title": "回声大碟",
+    "subtitle": "Echo Dishes",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/echo-dishes-web/",
+    "accent": "#e68184",
+    "description": "转动紫红峡谷里的白瓷碟，把脉冲折向夜蛾，或让回声跳过第二面碟，惊醒洞中倒挂的小蝙蝠。",
+    "highlights": [
+      "两跳反射",
+      "夜蛾与蜥蜴",
+      "双洞蝠群"
+    ],
+    "controls": "上下拖碟调俯仰，左右扭转。拖空处环视，滚轮或双指缩放，重置后试另一条波路。",
+    "screenshots": [
+      {
+        "src": "assets/covers/echo-dishes-0.jpg",
+        "caption": "晚霞下的听音碟"
+      },
+      {
+        "src": "assets/covers/echo-dishes-1.jpg",
+        "caption": "回声抵达高洞"
+      }
+    ]
   }
 ]
