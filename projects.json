@@ -6877,5 +6877,275 @@
         "caption": "独自扛下湿床单"
       }
     ]
+  },
+  {
+    "id": "griddle-hills",
+    "title": "饼上造山",
+    "subtitle": "Griddle Hills",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/griddle-hills-web/",
+    "accent": "#16877e",
+    "description": "拖着小压路机在葱油饼上绕圈。封住蒸汽，把芝麻摊车顶下坡，或留个口子吹转葱花风车。",
+    "highlights": [
+      "压痕蓄汽",
+      "芝麻摊车",
+      "葱花风车"
+    ],
+    "controls": "拖动小压路机或直接在饼面滚压，拖空白处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/griddle-hills-0.jpg",
+        "caption": "摊前的小压路机"
+      },
+      {
+        "src": "assets/covers/griddle-hills-1.jpg",
+        "caption": "热气顶出一座山"
+      }
+    ]
+  },
+  {
+    "id": "fan-cut",
+    "title": "一剪满堂",
+    "subtitle": "A Cut Above the Stage",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/fan-cut-web/",
+    "accent": "#da3745",
+    "description": "合起梨园的朱红纸屏，剪开一排连窗，看红缨枪挑得武生左右腾挪。换张纸，沿底角剪出能过花车的门。",
+    "highlights": [
+      "镜像剪纸",
+      "隔窗对枪",
+      "推车过门"
+    ],
+    "controls": "把两侧金边向里拖，合拢后从纸腰或底边斜剪一刀。拖空处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/fan-cut-0.jpg",
+        "caption": "鹤舞纸屏，武生候场"
+      },
+      {
+        "src": "assets/covers/fan-cut-1.jpg",
+        "caption": "折纸一刀，连门洞开"
+      }
+    ]
+  },
+  {
+    "id": "flour-hound",
+    "title": "面粉缉盗犬",
+    "subtitle": "Flour Hound",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/flour-hound-web/",
+    "accent": "#efab50",
+    "description": "小浣熊抱着面包藏在麻袋后。用拖把挪动粉印，看看猎犬会守住哪条路。",
+    "highlights": [
+      "搬运粉印",
+      "猎犬追嗅",
+      "浣熊择路"
+    ],
+    "controls": "拖动沾粉的拖把，松手让猎犬追嗅。拖空处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/flour-hound-0.jpg",
+        "caption": "仓里的新脚印"
+      },
+      {
+        "src": "assets/covers/flour-hound-1.jpg",
+        "caption": "贴地追嗅"
+      }
+    ]
+  },
+  {
+    "id": "wind-tandem",
+    "title": "双球借风",
+    "subtitle": "Wind Tandem",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/wind-tandem-web/",
+    "accent": "#2799c3",
+    "description": "两只吊篮，一条绳。看炊烟辨风向，给气球点火，让蓝篮越过峡谷敲响石门下的铜铃。",
+    "highlights": [
+      "双炉协作",
+      "分层峡谷风",
+      "绕柱解绳"
+    ],
+    "controls": "按住热气球或同色炉键升高，松手降温。拖动空白处环看，滚轮或双指缩放，复位重试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/wind-tandem-0.jpg",
+        "caption": "峡谷里的两只热气球"
+      },
+      {
+        "src": "assets/covers/wind-tandem-1.jpg",
+        "caption": "借风敲响石门下的铜铃"
+      }
+    ]
+  },
+  {
+    "id": "tape-trestle",
+    "title": "卷尺行军",
+    "subtitle": "Tape Trestle",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/tape-trestle-web/",
+    "accent": "#ffc631",
+    "description": "小锡兵正把黄钢尺当成一座桥。压下尺面送他跳进刨花堆，或是回钩拽走线轴，听令掉头。",
+    "highlights": [
+      "钢尺屈曲",
+      "回钩拖轴",
+      "锡兵行军"
+    ],
+    "controls": "拖黑钩向茶杯伸尺，按住尺面中段或按下盒顶红扣。拖空处环看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/tape-trestle-0.jpg",
+        "caption": "木工桌上的锡兵"
+      },
+      {
+        "src": "assets/covers/tape-trestle-1.jpg",
+        "caption": "刨花筐里落脚"
+      }
+    ]
+  },
+  {
+    "id": "weevil-roll",
+    "title": "象甲卷叶",
+    "subtitle": "Weevil Roll",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/weevil-roll-web/",
+    "accent": "#88c851",
+    "description": "帮铜绿象甲切开叶脉，把一片嫩叶卷成藏卵的小筒。换个位置试试，看晨露会滚到哪里。",
+    "highlights": [
+      "叶脉分区",
+      "卷叶藏卵",
+      "落露引蚁"
+    ],
+    "controls": "横划主脉或支脉，拖动空白处转动视角，滚轮或双指缩放，点复位重试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/weevil-roll-0.jpg",
+        "caption": "晨露间的象甲"
+      },
+      {
+        "src": "assets/covers/weevil-roll-1.jpg",
+        "caption": "卷起藏卵筒"
+      }
+    ]
+  },
+  {
+    "id": "huddle-drift",
+    "title": "企鹅换暖",
+    "subtitle": "Huddle Drift",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/huddle-drift-web/",
+    "accent": "#64dcca",
+    "description": "风把白气吹向雪脊另一头。推开一只护蛋的企鹅，看同伴踩着脚印挤回暖处。",
+    "highlights": [
+      "迎风换位",
+      "斜切回旋",
+      "极夜护蛋"
+    ],
+    "controls": "拖企鹅换位，拖空白处环视，滚轮或双指缩放。复位后换个方向试试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/huddle-drift-0.jpg",
+        "caption": "风雪中的企鹅团"
+      },
+      {
+        "src": "assets/covers/huddle-drift-1.jpg",
+        "caption": "脚下的暖意"
+      }
+    ]
+  },
+  {
+    "id": "tracing-hedge",
+    "title": "刺猬绘图桌",
+    "subtitle": "Hedgehog Drafting Club",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/tracing-hedge-web/",
+    "accent": "#218e95",
+    "description": "换个销孔，画同一道弧。笔杆能替小刺猬挪开墨瓶，也能放倒笔盒，给它围出一条回窝的小路。",
+    "highlights": [
+      "黄铜连杆",
+      "墨迹留痕",
+      "刺猬寻路"
+    ],
+    "controls": "把蓝销拖入前孔或后孔，沿半圈刻度拖红柄。拖空白转桌，滚轮或双指缩放，复位可重新换孔。",
+    "screenshots": [
+      {
+        "src": "assets/covers/tracing-hedge-0.jpg",
+        "caption": "刺猬和它的绘图机"
+      },
+      {
+        "src": "assets/covers/tracing-hedge-1.jpg",
+        "caption": "黄铜笔杆轻轻扫开墨瓶"
+      }
+    ]
+  },
+  {
+    "id": "crab-cue",
+    "title": "蟹钳桌球厅",
+    "subtitle": "Crab Cue",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/crab-cue-web/",
+    "accent": "#f97849",
+    "description": "在蓝石潮洼后拉大钳，借一枚贝壳撞散海胆，或让旋转的贝壳擦过礁壁，掀翻巡边的小旗手。",
+    "highlights": [
+      "双壳传力",
+      "擦边回弹",
+      "潮池虾群"
+    ],
+    "controls": "大钳向下拉再松手，向右下斜拉打旋球。拖水面转动，滚轮或双指缩放，复位再试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/crab-cue-0.jpg",
+        "caption": "蓝石潮池里的第一杆"
+      },
+      {
+        "src": "assets/covers/crab-cue-1.jpg",
+        "caption": "海胆散开，虾群出洞"
+      }
+    ]
+  },
+  {
+    "id": "petal-oar",
+    "title": "一桨两朵花",
+    "subtitle": "Petal Oar",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/petal-oar-web/",
+    "accent": "#ef819a",
+    "description": "在乌篷船边划一桨，让两枚水涡把落花送过石桥。贴着岸边再划，看蓝布木盆打转。",
+    "highlights": [
+      "双涡送花",
+      "岸边回流",
+      "乌篷春水"
+    ],
+    "controls": "拖水面划桨，拖岸边转动视角，滚轮或双指缩放。点复位重新试划。",
+    "screenshots": [
+      {
+        "src": "assets/covers/petal-oar-0.jpg",
+        "caption": "乌篷船边春水初涨"
+      },
+      {
+        "src": "assets/covers/petal-oar-1.jpg",
+        "caption": "一桨划出两枚回旋的水涡"
+      }
+    ]
   }
 ]
