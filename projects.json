@@ -7957,5 +7957,275 @@
         "caption": "回声抵达高洞"
       }
     ]
+  },
+  {
+    "id": "pour-a-cat",
+    "title": "倒一杯猫",
+    "subtitle": "Pour a Cat",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/pour-a-cat-web/",
+    "accent": "#ef8855",
+    "description": "海风吹过青瓷窗台，玻璃罐里睡着一大杯橘猫。慢慢倾出一座猫桥，或一甩手，看看谁藏进了猫肚子。",
+    "highlights": [
+      "软猫出罐",
+      "小鸡过桥",
+      "伸爪捞鱼"
+    ],
+    "controls": "向右拖红把手倾罐，向左拖回。拖空白转动，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pour-a-cat-0.jpg",
+        "caption": "罐里打呼的橘猫"
+      },
+      {
+        "src": "assets/covers/pour-a-cat-1.jpg",
+        "caption": "小鸡走过软软的猫背"
+      }
+    ]
+  },
+  {
+    "id": "parade-tail",
+    "title": "倒车请摆尾",
+    "subtitle": "Parade Tail",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/parade-tail-web/",
+    "accent": "#ed4c3c",
+    "description": "小鸭乐队倒进面包巷。轻拨方向盘，晾衣杆上三件衬衫就能给乐手换装。打满方向，让刚出炉的面包顺着花车长尾滚上鼓面。",
+    "highlights": [
+      "双节花车",
+      "晾衣杆换装",
+      "鼓面弹面包"
+    ],
+    "controls": "横拖红车前轮倒车，松手回正。拖空白旋转，滚轮或双指缩放。点复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/parade-tail-0.jpg",
+        "caption": "小鸭乐队倒进面包巷"
+      },
+      {
+        "src": "assets/covers/parade-tail-1.jpg",
+        "caption": "衬衫套住了整支乐队"
+      }
+    ]
+  },
+  {
+    "id": "honey-coils",
+    "title": "蜜绳盘楼",
+    "subtitle": "Honey Coils",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/honey-coils-web/",
+    "accent": "#f2a21b",
+    "description": "从木勺上牵一缕金蜜，在蓝瓷盘里绕圈。给蚂蚁搭一座上花的楼，或给熊蜂盘个新巢。",
+    "highlights": [
+      "提勺叠蜜",
+      "蚂蚁上花",
+      "熊蜂入巢"
+    ],
+    "controls": "拖木勺上下、横移，拖空白处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/honey-coils-0.jpg",
+        "caption": "蓝瓷盘里的金蜜圈"
+      },
+      {
+        "src": "assets/covers/honey-coils-1.jpg",
+        "caption": "蚂蚁沿着蜜柱上花"
+      }
+    ]
+  },
+  {
+    "id": "wingtip-lift",
+    "title": "半空搭便车",
+    "subtitle": "Wingtip Lift",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/wingtip-lift-web/",
+    "accent": "#38bcbc",
+    "description": "在海崖前横移白鹈鹕，用翼尖卷起的两股金草屑捎起幼鸟。正对它领飞，看看浪下藏着什么。",
+    "highlights": [
+      "翼尖上升流",
+      "崖边筑巢",
+      "银虾跃浪"
+    ],
+    "controls": "左右拖白鹈鹕，拖空白绕看，滚轮或双指缩放。点重新起飞复位。",
+    "screenshots": [
+      {
+        "src": "assets/covers/wingtip-lift-0.jpg",
+        "caption": "白翼卷起金草屑"
+      },
+      {
+        "src": "assets/covers/wingtip-lift-1.jpg",
+        "caption": "海崖上的搭车客"
+      }
+    ]
+  },
+  {
+    "id": "almond-porters",
+    "title": "杏仁搬家公司",
+    "subtitle": "Almond Porters",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/almond-porters-web/",
+    "accent": "#e89b43",
+    "description": "树根下，一颗月牙杏仁堵住了菜叶队。用糖笔招来蚂蚁，看它们合力把杏仁转进石缝，或搬开碎石，露出卵室。",
+    "highlights": [
+      "糖点引路",
+      "蚁队合力",
+      "树根卵室"
+    ],
+    "controls": "点按或划过杏仁洒糖，搬运中可补糖。拖空地环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/almond-porters-0.jpg",
+        "caption": "月牙下的搬运队"
+      },
+      {
+        "src": "assets/covers/almond-porters-1.jpg",
+        "caption": "牵住杏仁尖"
+      }
+    ]
+  },
+  {
+    "id": "squash-brims",
+    "title": "南瓜礼帽厂",
+    "subtitle": "Squash Brims",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/squash-brims-web/",
+    "accent": "#ffa83d",
+    "description": "在晨露里挪动铜栅，把两只南瓜的帽檐种成一座小桥，或托起一把藤椅。",
+    "highlights": [
+      "铜栅塑形",
+      "瓢虫过桥",
+      "卷须藤椅"
+    ],
+    "controls": "横拖青色把手并拢或拉开铜栅，拖空白处环顾，滚轮或双指缩放，点重新种复位。",
+    "screenshots": [
+      {
+        "src": "assets/covers/squash-brims-0.jpg",
+        "caption": "瓢虫踏上相扣的帽檐"
+      },
+      {
+        "src": "assets/covers/squash-brims-1.jpg",
+        "caption": "宽檐托起藤尖"
+      }
+    ]
+  },
+  {
+    "id": "mountain-hoops",
+    "title": "给山戴耳环",
+    "subtitle": "Mountain Hoops",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/mountain-hoops-web/",
+    "accent": "#48ab99",
+    "description": "云海里打盹的兔耳山，耳下一串开口金环。给小猴搭一架果园梯，或借耳朵的力气摇一树熟柿。",
+    "highlights": [
+      "错口金环",
+      "猴群换握",
+      "抖耳摇柿"
+    ],
+    "controls": "沿亮边转环，上环缺口对下环，底环缺口对树枝。拖空白环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/mountain-hoops-0.jpg",
+        "caption": "云上兔耳山"
+      },
+      {
+        "src": "assets/covers/mountain-hoops-1.jpg",
+        "caption": "小猴上果园"
+      }
+    ]
+  },
+  {
+    "id": "chestnut-tumbler",
+    "title": "斜笼磕栗",
+    "subtitle": "Chestnut Tumbler",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/chestnut-tumbler-web/",
+    "accent": "#eda144",
+    "description": "栗鼠在竹滚笼里跑个不停。抬平笼口，看刺栗翻磕，等栗仁漏进雏雀的苔篮。压低笼口，瞄准篱下探头的黄鼬。",
+    "highlights": [
+      "竹笼翻栗",
+      "筛仁喂雀",
+      "整栗堵篱"
+    ],
+    "controls": "上下拖彩绳木把抬压笼口，左右拖动转向。拖空处环看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/chestnut-tumbler-0.jpg",
+        "caption": "栗鼠踏笼，刺栗翻滚"
+      },
+      {
+        "src": "assets/covers/chestnut-tumbler-1.jpg",
+        "caption": "抬平竹笼，栗仁落入苔篮"
+      }
+    ]
+  },
+  {
+    "id": "frost-sheets",
+    "title": "冻住一阵风",
+    "subtitle": "A Wind in Winter",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/frost-sheets-web/",
+    "accent": "#bf3042",
+    "description": "按住布角的黄铜夹，把一阵风冻成红格拱棚或滑雪斜板。跟着鼠群找一条通往厨房的雪路。",
+    "highlights": [
+      "随风定形",
+      "坡面积雪",
+      "檐雀与鼠群"
+    ],
+    "controls": "长按任一金夹直到结霜，拖动转身，滚轮或双指缩放。点再吹一次，换个时机试试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/frost-sheets-0.jpg",
+        "caption": "雪院里鼓起的红格布"
+      },
+      {
+        "src": "assets/covers/frost-sheets-1.jpg",
+        "caption": "白霜结成的拱棚"
+      }
+    ]
+  },
+  {
+    "id": "pecking-monkey",
+    "title": "叩竿木猴",
+    "subtitle": "Pecking Monkey",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/pecking-monkey-web/",
+    "accent": "#d24d32",
+    "description": "翠竹上，一只木猴翘尾抱环。挂上黄瓢，让它滑进熊窝旁的草筐，或向外推一推，看看尾巴能不能把果子弹给松鼠。",
+    "highlights": [
+      "偏心咬环",
+      "卷尾弹果",
+      "竹林木作"
+    ],
+    "controls": "把黄瓢拖上左钩，或沿横臂拖动木猴。拖空白处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pecking-monkey-0.jpg",
+        "caption": "竹节上的朱漆木猴"
+      },
+      {
+        "src": "assets/covers/pecking-monkey-1.jpg",
+        "caption": "木猴翘尾，松鼠接果"
+      }
+    ]
   }
 ]
