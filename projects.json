@@ -5797,5 +5797,275 @@
         "caption": "布袋滴汁，壁虎循着果蝇爬来"
       }
     ]
+  },
+  {
+    "id": "octo-pawn",
+    "title": "八臂当铺",
+    "subtitle": "Octo Pawn",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/octo-pawn-web/",
+    "accent": "#ff754b",
+    "description": "珊瑚拱门下，章鱼掌柜一边递货，一边撑窗、压箱、堵漏。递上一只重锚或一颗滑珠，看看哪只腕先松开。",
+    "highlights": [
+      "八腕接货",
+      "宝箱探秘",
+      "水柱掀瓦"
+    ],
+    "controls": "拖托盘上的重锚或滑珠到宝箱、管口附近松手。可换边、拿回，拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/octo-pawn-0.jpg",
+        "caption": "珊瑚拱门下的八臂掌柜"
+      },
+      {
+        "src": "assets/covers/octo-pawn-1.jpg",
+        "caption": "腾腕接锚，小鱼趁机翻宝箱"
+      }
+    ]
+  },
+  {
+    "id": "pebble-sub",
+    "title": "玻璃胃潜艇",
+    "subtitle": "Pebble Sub",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/pebble-sub-web/",
+    "accent": "#2dbeb3",
+    "description": "橙虾在浅湾里踩着踏板。沿玻璃肚皮把彩石推向嘴边，让尾桨钻出水面，或把石头揉进尾窝，看鳐鱼躲开桨下的飞沙。",
+    "highlights": [
+      "揉压玻璃",
+      "彩石配平",
+      "尾桨惊鳐"
+    ],
+    "controls": "沿透明艇腹左右拖动彩石。拖空白处转动视角，滚轮或双指缩放，点复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pebble-sub-0.jpg",
+        "caption": "橙虾的玻璃艇"
+      },
+      {
+        "src": "assets/covers/pebble-sub-1.jpg",
+        "caption": "浅湾里的配重实验"
+      }
+    ]
+  },
+  {
+    "id": "noodle-loft",
+    "title": "面条钟楼",
+    "subtitle": "Noodle Loft",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/noodle-loft-web/",
+    "accent": "#ee6443",
+    "description": "夜市开锅了。转动朱漆钟楼的双叉，把长面卷出热汤，或张开面兜接住鱼丸，看看捧碗的小猫等在哪里。",
+    "highlights": [
+      "双叉卷面",
+      "张兜接丸",
+      "夜市绕游"
+    ],
+    "controls": "上拖红轮提面。重置后把青轮向左推到底，再向下拖一圈。拖背景绕看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/noodle-loft-0.jpg",
+        "caption": "朱漆钟楼下的夜面摊"
+      },
+      {
+        "src": "assets/covers/noodle-loft-1.jpg",
+        "caption": "一兜长面接住鱼丸"
+      }
+    ]
+  },
+  {
+    "id": "honey-gimbal",
+    "title": "银球蜜盏",
+    "subtitle": "Honey Gimbal",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/honey-gimbal-web/",
+    "accent": "#41baa9",
+    "description": "绛红绒盘上，银球双环悬着一盏金蜜。滚动花窗让绒蜂钻进来，或推入轴销，看它追到洒蜜的下窗。",
+    "highlights": [
+      "镂花银球",
+      "双环自平衡",
+      "绒蜂寻蜜"
+    ],
+    "controls": "上拖球壳转动花窗，点按或滑动青玉销锁轴。拖空白绕看，滚轮或双指缩放，复位补蜜。",
+    "screenshots": [
+      {
+        "src": "assets/covers/honey-gimbal-0.jpg",
+        "caption": "绒蜂停在银花窗"
+      },
+      {
+        "src": "assets/covers/honey-gimbal-1.jpg",
+        "caption": "活轴托平金盏，绒蜂穿窗入内"
+      }
+    ]
+  },
+  {
+    "id": "peck-mill",
+    "title": "磨坊偷齿",
+    "subtitle": "Peck Mill",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/peck-mill-web/",
+    "accent": "#ed9569",
+    "description": "山墙下的彩绘木鸟轮流偷麦。绕到背后拨动木轮上的活齿，试试几张鸟嘴能压翻一盘麦子。",
+    "highlights": [
+      "木鸟联动",
+      "可调活齿",
+      "翻盘落麦"
+    ],
+    "controls": "绕背后上下拖动彩齿或对应轮带，回正面开轮。拖背景旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/peck-mill-0.jpg",
+        "caption": "山墙下的三只偷麦鸟"
+      },
+      {
+        "src": "assets/covers/peck-mill-1.jpg",
+        "caption": "绕背调整彩色活齿"
+      }
+    ]
+  },
+  {
+    "id": "prism-snail",
+    "title": "彩窗蜗居",
+    "subtitle": "Prism Snail",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/prism-snail-web/",
+    "accent": "#43cfc5",
+    "description": "转动彩窗上的楔形玻璃，看两束光把宽叶烘卷，或绕到叶背，找找蜗牛新啃的小洞。",
+    "highlights": [
+      "铜扣调光",
+      "卷叶滑落",
+      "叶背咬痕"
+    ],
+    "controls": "左右拖两枚铜扣，让光带相聚或分开。拖背景绕窗，滚轮或双指缩放，点复位还原花园。",
+    "screenshots": [
+      {
+        "src": "assets/covers/prism-snail-0.jpg",
+        "caption": "蜗牛爬上彩窗下的宽叶"
+      },
+      {
+        "src": "assets/covers/prism-snail-1.jpg",
+        "caption": "双光汇聚，叶尖卷起"
+      }
+    ]
+  },
+  {
+    "id": "rug-burrow",
+    "title": "地毯夜车",
+    "subtitle": "The Midnight Rug",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/rug-burrow-web/",
+    "accent": "#b64254",
+    "description": "两束车灯钻出波斯花毯。把褶皱推到一起，看甲虫夜车会合，或卷起流苏，揭开藏在地板下的车站。",
+    "highlights": [
+      "余布合拱",
+      "糖罐滚落",
+      "地下车站"
+    ],
+    "controls": "横拖毯拱，拖空白处环视，滚轮或双指缩放。重置可复原茶桌和车队。",
+    "screenshots": [
+      {
+        "src": "assets/covers/rug-burrow-0.jpg",
+        "caption": "花毯上的午夜茶会"
+      },
+      {
+        "src": "assets/covers/rug-burrow-1.jpg",
+        "caption": "两列夜车会合"
+      }
+    ]
+  },
+  {
+    "id": "awning-cats",
+    "title": "挤伞雨巷",
+    "subtitle": "Awning Cats",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/awning-cats-web/",
+    "accent": "#f05246",
+    "description": "雨水从青伞流到石板上。撑开红伞挤走水线，或抬高伞柄替猫遮出一条上阁楼的路。",
+    "highlights": [
+      "纸伞碰撞",
+      "雨水改道",
+      "猫咪寻路"
+    ],
+    "controls": "向右拖红伞撑开，向左拖收拢。上下拖黄铜环调高度，拖空白处转动，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/awning-cats-0.jpg",
+        "caption": "雨落青瓦，猫等在石板边"
+      },
+      {
+        "src": "assets/covers/awning-cats-1.jpg",
+        "caption": "一高一低的油纸伞"
+      }
+    ]
+  },
+  {
+    "id": "feather-vane",
+    "title": "羽钩兜风",
+    "subtitle": "Feather Vane",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/feather-vane-web/",
+    "accent": "#36c9ad",
+    "description": "顺着巨羽捋拢倒钩，让风托起瓢虫登上果枝。反向拨开羽枝，看谁藏在羽腹下面。",
+    "highlights": [
+      "逐段梳羽",
+      "风托羽桥",
+      "岩隙虫客"
+    ],
+    "controls": "在羽毛上向羽尖捋合、向根部拨开。拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/feather-vane-0.jpg",
+        "caption": "岩脊上的孔雀羽"
+      },
+      {
+        "src": "assets/covers/feather-vane-1.jpg",
+        "caption": "羽尖搭上果枝"
+      }
+    ]
+  },
+  {
+    "id": "pitcher-perch",
+    "title": "笼唇雨蛙",
+    "subtitle": "Pitcher Perch",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/pitcher-perch-web/",
+    "accent": "#80d6a2",
+    "description": "抬起猪笼草的盖尖，看蚂蚁抖落花粉，引雨蛙跃上笼唇。压低盖尖，让露水淌成滑带，再绕到腰槽看它追食。",
+    "highlights": [
+      "偏转露滴",
+      "干湿分路",
+      "绿蛙追食"
+    ],
+    "controls": "上下拖盖尖，左右偏转露滴。拖空白环看，滚轮或双指缩放，点复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pitcher-perch-0.jpg",
+        "caption": "雨林中的红斑猪笼草"
+      },
+      {
+        "src": "assets/covers/pitcher-perch-1.jpg",
+        "caption": "唇沿晾干，绿蛙循花粉跃起"
+      }
+    ]
   }
 ]
