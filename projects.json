@@ -6607,5 +6607,275 @@
         "caption": "绅士的花环"
       }
     ]
+  },
+  {
+    "id": "parallax-tongue",
+    "title": "两眼一条舌",
+    "subtitle": "Parallax Tongue",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/parallax-tongue-web/",
+    "accent": "#30cb90",
+    "description": "雨林里，一只倒挂的变色龙盯着两只虫。拨动金鳞眼，试试一条舌头能探到多远。",
+    "highlights": [
+      "双眼测距",
+      "卷舌捕虫",
+      "叶弹荚摇"
+    ],
+    "controls": "拖金眼，向左瞄近蜂，向右瞄远处金龟。松开弹舌，拖背景环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/parallax-tongue-0.jpg",
+        "caption": "倒挂在晨光里的猎手"
+      },
+      {
+        "src": "assets/covers/parallax-tongue-1.jpg",
+        "caption": "金鳞眼与卷舌"
+      }
+    ]
+  },
+  {
+    "id": "pudding-shunt",
+    "title": "布丁挂钩",
+    "subtitle": "Pudding Shunt",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/pudding-shunt-web/",
+    "accent": "#f2a23e",
+    "description": "兔子司机倒着小火车送早餐。看准车钩的空挡，让焦糖布丁稳稳停靠，或一脚急刹把它送进茶杯。",
+    "highlights": [
+      "三车连挂",
+      "惯性滑盘",
+      "黄铜推杆"
+    ],
+    "controls": "向右拖红球调速，松手刹车。拖背景转动，滚轮或双指缩放，复位再试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pudding-shunt-0.jpg",
+        "caption": "晨光里的甜点列车"
+      },
+      {
+        "src": "assets/covers/pudding-shunt-1.jpg",
+        "caption": "布丁落进茶杯"
+      }
+    ]
+  },
+  {
+    "id": "sinker-ring",
+    "title": "铅环潜港",
+    "subtitle": "Sinker Ring",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/sinker-ring-web/",
+    "accent": "#40c5c4",
+    "description": "银鲹在沉船上方打旋。放下朱红浮球下的网裙，试着从烟囱凸缘旁收回金绳，看看那条宽背大鱼往哪儿游。",
+    "highlights": [
+      "浮球移网",
+      "抽绳收口",
+      "潜看沉船"
+    ],
+    "controls": "上下拖浮球调深浅，横拖移网，下拉金绳收口。拖海水转视角，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/sinker-ring-0.jpg",
+        "caption": "银鲹与朱红浮球"
+      },
+      {
+        "src": "assets/covers/sinker-ring-1.jpg",
+        "caption": "烟囱旁斜吊的铅环"
+      }
+    ]
+  },
+  {
+    "id": "bowl-busker",
+    "title": "套碗杂耍摊",
+    "subtitle": "Porcelain Circus",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/bowl-busker-web/",
+    "accent": "#eb5965",
+    "description": "红白棚下，戴尖帽的小鼠抱着瓜子坐在青花碗沿。托住底碗轻轻一送，看看空出的手能不能接住它。",
+    "highlights": [
+      "双碗套叠",
+      "甩碗碰撞",
+      "帽鼠飞棚"
+    ],
+    "controls": "按住下碗等半拍，往右上轻抛。复位后试试斜向右上快甩。拖空白处转动，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/bowl-busker-0.jpg",
+        "caption": "两手交替抛碗，帽鼠抱紧瓜子"
+      },
+      {
+        "src": "assets/covers/bowl-busker-1.jpg",
+        "caption": "碗沿相磕，帽鼠跃上红白棚"
+      }
+    ]
+  },
+  {
+    "id": "zip-camp",
+    "title": "错齿露营夜",
+    "subtitle": "Zip Camp",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/zip-camp-web/",
+    "accent": "#ff994a",
+    "description": "松林里，小刺猬牵着一枚铜拉头。帐篷多出三颗齿，余下的帆布会挤到哪里？",
+    "highlights": [
+      "逐齿拉合",
+      "错齿布兜",
+      "林间夜宿"
+    ],
+    "controls": "向上拖铜环。退到底，先提右侧绿带再拉。拖空地旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/zip-camp-0.jpg",
+        "caption": "鼾声里的小营地"
+      },
+      {
+        "src": "assets/covers/zip-camp-1.jpg",
+        "caption": "给刺猬留个兜"
+      }
+    ]
+  },
+  {
+    "id": "cape-blindspot",
+    "title": "牛鼻尖下",
+    "subtitle": "Plaza del Toro",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/cape-blindspot-web/",
+    "accent": "#e73348",
+    "description": "彩釉拱廊下，发条牛正盯着红斗篷。把金环甩向高处，或让布角从鼻尖下溜走，看看哪一车花要遭殃。",
+    "highlights": [
+      "布角追踪",
+      "鼻下盲区",
+      "牛角挑篮"
+    ],
+    "controls": "拖金环往右上方高扫，复位后向下贴地抽回。拖空白处环视，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/cape-blindspot-0.jpg",
+        "caption": "彩釉廊下的发条牛"
+      },
+      {
+        "src": "assets/covers/cape-blindspot-1.jpg",
+        "caption": "牛角挑飞花篮"
+      }
+    ]
+  },
+  {
+    "id": "walnut-rise",
+    "title": "核桃浮上来",
+    "subtitle": "Walnut Rise",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/walnut-rise-web/",
+    "accent": "#6cd9c6",
+    "description": "铜耳小罐里藏着一只瓢虫。把核桃抖到豆堆顶上，或让彩豆盖住它，看看瓢虫会从哪里探头。",
+    "highlights": [
+      "颗粒挤排",
+      "开缝核桃",
+      "瓢虫寻路"
+    ],
+    "controls": "抓铜耳或罐身上下快抖、左右慢摇。拖空白处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/walnut-rise-0.jpg",
+        "caption": "彩豆里的小住客"
+      },
+      {
+        "src": "assets/covers/walnut-rise-1.jpg",
+        "caption": "爬上罐沿"
+      }
+    ]
+  },
+  {
+    "id": "bollard-launch",
+    "title": "水獭放大船",
+    "subtitle": "Otter Shipyard",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/bollard-launch-web/",
+    "accent": "#26b6aa",
+    "description": "帮水獭把青漆船滑下木坡。缆桩上少绕两圈，船尾掀起的浪能把小艇送上草坡。",
+    "highlights": [
+      "绕桩控速",
+      "偏缆转向",
+      "浪推小艇"
+    ],
+    "controls": "拖红绳绕黄铜桩，向桩心收手缓放，或直接松手。拖空白转视角，滚轮或双指缩放，右上角复位。",
+    "screenshots": [
+      {
+        "src": "assets/covers/bollard-launch-0.jpg",
+        "caption": "水獭紧抱绳尾，青漆船等着下水"
+      },
+      {
+        "src": "assets/covers/bollard-launch-1.jpg",
+        "caption": "绕紧偏缆，水獭跳上甲板"
+      }
+    ]
+  },
+  {
+    "id": "rooster-fold",
+    "title": "公鸡照双镜",
+    "subtitle": "Two Brass Mirrors",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/rooster-fold-web/",
+    "accent": "#d79437",
+    "description": "晒谷场里，公鸡正侧着脑袋打量铜镜。拖一拖红绸，看它会扑向对手，还是绕着镜架踩出一串谷痕。",
+    "highlights": [
+      "鸡眼倒影",
+      "双镜合页",
+      "谷粒爪印"
+    ],
+    "controls": "左拖红绸转镜，右拖收拢。拖空白处环看，滚轮或双指缩放，点复位重试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/rooster-fold-0.jpg",
+        "caption": "晒谷场里的红绸与双镜"
+      },
+      {
+        "src": "assets/covers/rooster-fold-1.jpg",
+        "caption": "合页收拢，两边都冒出了红鸡冠"
+      }
+    ]
+  },
+  {
+    "id": "antler-hanger",
+    "title": "白鹿晾衣架",
+    "subtitle": "Antler Creek",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/antler-hanger-web/",
+    "accent": "#408d80",
+    "description": "溪边两只白鹿帮你晾衣服。转一转木衣架，猜猜哪只鹿会独自扛下湿床单。",
+    "highlights": [
+      "鹿角挂衣",
+      "溪水涟漪",
+      "双鹿抬头"
+    ],
+    "controls": "竖拖衣架立起，向左平拖搭上长叉。拖空处环看，双指或滚轮缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/antler-hanger-0.jpg",
+        "caption": "溪上晾衣"
+      },
+      {
+        "src": "assets/covers/antler-hanger-1.jpg",
+        "caption": "独自扛下湿床单"
+      }
+    ]
   }
 ]
