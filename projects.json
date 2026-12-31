@@ -5526,5 +5526,276 @@
         "caption": "挑起会滴奶的救生圈"
       }
     ]
+  },
+  {
+    "id": "clay-grafts",
+    "title": "红土兽医",
+    "subtitle": "Clay Grafts",
+    "category": "3D 互动沙盒",
+    "badge": "在线可玩",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/clay-grafts-web/",
+    "accent": "#49baa4",
+    "description": "长脖泥兽追虫追得散了架。把两根摆尾粘回肚皮，刨开沙丘找虫窝。也可以把弹腿装在下巴上，借一蹬的力气去咬飞虫。",
+    "highlights": [
+      "指纹陶泥和湿接缝",
+      "双尾横扫刨出虫窝",
+      "下巴撑地弹跳",
+      "反装摆尾抵消推力"
+    ],
+    "controls": "拖动肢件到亮圈 · 点已接的尾巴反装 · 拖空地环绕 · 滚轮或双指缩放 · 复位重玩",
+    "screenshots": [
+      {
+        "src": "assets/covers/clay-grafts-0.jpg",
+        "caption": "会蹦的弹腿和两根摆尾，哪块该粘到下巴？"
+      },
+      {
+        "src": "assets/covers/clay-grafts-1.jpg",
+        "caption": "双尾扫沙，虫窝从肚皮底下露出来"
+      }
+    ]
+  },
+  {
+    "id": "sentinel-slope",
+    "title": "哨兵脖子",
+    "subtitle": "Sentinel Slope",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/sentinel-slope-web/",
+    "accent": "#da7442",
+    "description": "红土坡上的小狐獴爱跟着大个子扭头。草里有蛇，树上有只馋嘴的犀鸟。谁来守住那堆甲虫？",
+    "highlights": [
+      "扭头跟看",
+      "围蛇跺脚",
+      "树梢窃贼"
+    ],
+    "controls": "拖鼻尖指方向，拖空白处环绕，滚轮或双指缩放。点复位再试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/sentinel-slope-0.jpg",
+        "caption": "红土坡上的一家哨兵"
+      },
+      {
+        "src": "assets/covers/sentinel-slope-1.jpg",
+        "caption": "青领巾带着两只幼崽围住了蛇"
+      }
+    ]
+  },
+  {
+    "id": "kernel-block",
+    "title": "玉米摩天楼",
+    "subtitle": "Kernel Block",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/kernel-block-web/",
+    "accent": "#f5aa26",
+    "description": "巨大的甜玉米上，瓢虫推着小摊赶早市。赶在炭炉转来前剥开一排玉米粒，看爆米花在车轮下铺出露台。",
+    "highlights": [
+      "环塔炭炉",
+      "爆花露台",
+      "瓢虫摊车"
+    ],
+    "controls": "横拖剥出腰圈，竖划挤出花墙。拖动空白处环绕，滚轮或双指缩放，点复位重玩。",
+    "screenshots": [
+      {
+        "src": "assets/covers/kernel-block-0.jpg",
+        "caption": "玉米腰间的瓢虫集市"
+      },
+      {
+        "src": "assets/covers/kernel-block-1.jpg",
+        "caption": "刚刚爆开的花瓣露台"
+      }
+    ]
+  },
+  {
+    "id": "paper-contours",
+    "title": "夜班装订工",
+    "subtitle": "Paper Contours",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/paper-contours-web/",
+    "accent": "#55cdb5",
+    "description": "在午夜的印刷台上把三张山页压成湖。抽出一张转半圈，看看纸鹿这一跳，会踩到岸，还是只剩耳朵露在水面？",
+    "highlights": [
+      "转页改岸",
+      "纸鹿饮水",
+      "点雨寻檐"
+    ],
+    "controls": "依次点 01、02、03 压页。下拖抽页，转半圈再推回。合页后点山湖落雨，拖空白环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/paper-contours-0.jpg",
+        "caption": "午夜印刷台的三张山页"
+      },
+      {
+        "src": "assets/covers/paper-contours-1.jpg",
+        "caption": "翻过中页，鹿在纸檐边饮水"
+      }
+    ]
+  },
+  {
+    "id": "snow-canes",
+    "title": "雪竹弹林",
+    "subtitle": "Snow Canes",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/snow-canes-web/",
+    "accent": "#328975",
+    "description": "竹梢压成一扇雪门，底下有只红胸竹鸡。拉一拉红穗，看雪是落成暖窝，还是滚开露出一簇嫩笋。",
+    "highlights": [
+      "弯竹回弹",
+      "落雪筑窝",
+      "竹鸡觅食"
+    ],
+    "controls": "下拉右上或左下的红穗再松手。拖空白环绕，滚轮或双指缩放，复位换个顺序。",
+    "screenshots": [
+      {
+        "src": "assets/covers/snow-canes-0.jpg",
+        "caption": "一扇雪压的竹门"
+      },
+      {
+        "src": "assets/covers/snow-canes-1.jpg",
+        "caption": "竹鸡寻笋"
+      }
+    ]
+  },
+  {
+    "id": "knot-hollow",
+    "title": "木纹峡谷",
+    "subtitle": "Knot Hollow",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/knot-hollow-web/",
+    "accent": "#f4b75a",
+    "description": "顺着金色木纹剥下木条，看看啄木鸟从虫廊里啄出了什么。换个角度，雨滴会在浅坑里养出一簇小蘑菇。",
+    "highlights": [
+      "绕节裂纹",
+      "虫廊取食",
+      "雨坑生菌"
+    ],
+    "controls": "在木面拖凿，沿纹剥开或横纹蓄雨。拖空白环绕，滚轮或双指缩放，复位重试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/knot-hollow-0.jpg",
+        "caption": "雨林倒木上的金色裂口"
+      },
+      {
+        "src": "assets/covers/knot-hollow-1.jpg",
+        "caption": "啄木鸟探入虫廊"
+      }
+    ]
+  },
+  {
+    "id": "gust-tins",
+    "title": "罐头气象台",
+    "subtitle": "Gust Tins",
+    "category": "互动沙盒",
+    "badge": "在线可玩",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/gust-tins-web/",
+    "accent": "#ffb624",
+    "description": "用一只黄罐头，在锯齿屋脊间收藏旋风。两股同向风能掀走条纹篷，反向风却会把帽子和报纸晾在绳上。",
+    "highlights": [
+      "风量随停留时间累积",
+      "正反旋向互相抵消",
+      "留半股风，送草帽回窗台"
+    ],
+    "controls": "拖罐接风，松手封罐，轻点罐身或掀盖按钮放风。拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/gust-tins-0.jpg",
+        "caption": "看清小旋风里的草帽和报纸"
+      },
+      {
+        "src": "assets/covers/gust-tins-1.jpg",
+        "caption": "两股同向风把条纹篷抛上烟囱"
+      }
+    ]
+  },
+  {
+    "id": "auk-ledge",
+    "title": "尖蛋海崖",
+    "subtitle": "Auk Ledge",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/auk-ledge-web/",
+    "accent": "#43cbbd",
+    "description": "在潮湿的赭石台上推一推青蛋。让它蹭到邻蛋，或调转尖头，让它沿弧线滚进石窝。留意谁悄悄占了亲鸟的空位。",
+    "highlights": [
+      "斑点青蛋",
+      "崖上鸟群",
+      "弧线推滚"
+    ],
+    "controls": "拖青蛋圆端施力，拖尖端转向。拖空白处环绕，滚轮或双指缩放，点复位重试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/auk-ledge-0.jpg",
+        "caption": "赭石台上的两窝蛋"
+      },
+      {
+        "src": "assets/covers/auk-ledge-1.jpg",
+        "caption": "石窝与不速之客"
+      }
+    ]
+  },
+  {
+    "id": "rhino-roll",
+    "title": "犀牛印花局",
+    "subtitle": "Rhino Roll",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/rhino-roll-web/",
+    "accent": "#28babe",
+    "description": "给白瓷小犀牛贴上沾蓝浆的凸甲。花纹怎么排，布辊就怎么跳，试着接出一整卷连花。",
+    "highlights": [
+      "环腹排甲",
+      "蓝染长卷",
+      "弹跳辊架"
+    ],
+    "controls": "点犀牛身体或下方格子贴甲，再点叠高，第三次取下。开印后可边印边补，拖空处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/rhino-roll-0.jpg",
+        "caption": "钴蓝工坊的白瓷小犀牛"
+      },
+      {
+        "src": "assets/covers/rhino-roll-1.jpg",
+        "caption": "蓝花沿着长布连成斜纹"
+      }
+    ]
+  },
+  {
+    "id": "fruit-roost",
+    "title": "催熟阁楼",
+    "subtitle": "Fruit Roost",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/fruit-roost-web/",
+    "accent": "#ffbc48",
+    "description": "横梁上倒挂着两只饥肠辘辘的狐蝠。把黑斑蕉塞进青果串，或用布袋把它藏起来，看看谁先闻到果香。",
+    "highlights": [
+      "邻果催熟",
+      "狐蝠播种",
+      "滴汁引客"
+    ],
+    "controls": "拖熟蕉进果串，或拖布袋罩住熟蕉。拖空处环绕，滚轮或双指缩放，点复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/fruit-roost-0.jpg",
+        "caption": "横梁下的狐蝠在等青果变黄"
+      },
+      {
+        "src": "assets/covers/fruit-roost-1.jpg",
+        "caption": "布袋滴汁，壁虎循着果蝇爬来"
+      }
+    ]
   }
 ]
