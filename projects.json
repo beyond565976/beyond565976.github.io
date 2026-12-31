@@ -6067,5 +6067,275 @@
         "caption": "唇沿晾干，绿蛙循花粉跃起"
       }
     ]
+  },
+  {
+    "id": "gecko-grip",
+    "title": "壁虎借脚",
+    "subtitle": "Gecko Grip",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/gecko-grip-web/",
+    "accent": "#55dfc8",
+    "description": "雨夜的青砖墙上，挪挪金色趾垫，让卷尾把小壁虎送上雨篷。也可以用尾尖吸住玻璃，倒挂着去够飞蛾。",
+    "highlights": [
+      "换爪摆荡",
+      "卷尾送崽",
+      "倒挂捉蛾"
+    ],
+    "controls": "拖金爪和尾尖，轻点揭爪或贴回。拖背景环顾，滚轮或双指缩放，右上角复位。",
+    "screenshots": [
+      {
+        "src": "assets/covers/gecko-grip-0.jpg",
+        "caption": "青砖墙上的萤光母子"
+      },
+      {
+        "src": "assets/covers/gecko-grip-1.jpg",
+        "caption": "借墙角一摆，把幼崽送上雨篷"
+      }
+    ]
+  },
+  {
+    "id": "melon-python",
+    "title": "瓜肚过山洞",
+    "subtitle": "Melon Python",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/melon-python-web/",
+    "accent": "#209e74",
+    "description": "红岩瓜田里，小青蟒想钻过石洞守住蛋窝。喂它一颗圆瓜或一条长茄，看看石台上的小鼠能不能搭上顺风车。",
+    "highlights": [
+      "随吞咽移动的鼓包",
+      "蛇尾滑梯",
+      "绕到洞后看蛋窝"
+    ],
+    "controls": "拖果实到嘴边松手，按住蛇身向下拖可后退。拖空处旋转，滚轮或双指缩放，点重置重玩。",
+    "screenshots": [
+      {
+        "src": "assets/covers/melon-python-0.jpg",
+        "caption": "青蟒在红岩瓜田里等着投喂"
+      },
+      {
+        "src": "assets/covers/melon-python-1.jpg",
+        "caption": "圆瓜卡在洞口，蛇尾搭成小鼠的滑梯"
+      }
+    ]
+  },
+  {
+    "id": "sneeze-eaves",
+    "title": "屋顶喷嚏连连",
+    "subtitle": "Sneeze Eaves",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/sneeze-eaves-web/",
+    "accent": "#db643a",
+    "description": "橘瓦晒暖了，四只猫正午睡。拿尾巴挠一挠邻猫的鼻子，看看几声喷嚏会把鸽巢送到檐边。",
+    "highlights": [
+      "尾尖挠痒",
+      "连环翻身",
+      "藏尾护巢"
+    ],
+    "controls": "拖尾尖蹭邻猫的鼻子，拖回自己的前爪下可截住连锁。拖空白处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/sneeze-eaves-0.jpg",
+        "caption": "在橘瓦屋顶午睡的四只猫"
+      },
+      {
+        "src": "assets/covers/sneeze-eaves-1.jpg",
+        "caption": "连打三个喷嚏，鸽巢滑到了檐边"
+      }
+    ]
+  },
+  {
+    "id": "onsen-pecking",
+    "title": "汤池分桃",
+    "subtitle": "Peach at the Hot Spring",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/onsen-pecking-web/",
+    "accent": "#ed7052",
+    "description": "一颗桃子能换来猴王的暖位吗？拖着桃子引红围巾小猴绕过积雪的巨石，看看谁能吃到，谁去泡汤。",
+    "highlights": [
+      "逐级抢桃",
+      "绕石藏果",
+      "雪中私汤"
+    ],
+    "controls": "拖桃引小猴，松手喂桃。拖空处旋转，滚轮或双指缩放，点复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/onsen-pecking-0.jpg",
+        "caption": "一颗桃，五只雪猴"
+      },
+      {
+        "src": "assets/covers/onsen-pecking-1.jpg",
+        "caption": "巨石背后的私汤"
+      }
+    ]
+  },
+  {
+    "id": "pillow-vent",
+    "title": "海底吐枕头",
+    "subtitle": "Pillow Vent",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/pillow-vent-web/",
+    "accent": "#ff753c",
+    "description": "在深海裂口戳开薄薄的熔岩壳。新岩枕能围出一湾暖水，也会越堆越歪，危及盲虾藏身的旧岩管。",
+    "highlights": [
+      "熔岩冷凝",
+      "重心倾倒",
+      "盲虾迁徙"
+    ],
+    "controls": "趁亮连戳侧边或顶部，拖动空处环看，滚轮或双指缩放，复位重试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pillow-vent-0.jpg",
+        "caption": "热泉上的第一颗岩枕"
+      },
+      {
+        "src": "assets/covers/pillow-vent-1.jpg",
+        "caption": "盲虾搬进暖湾"
+      }
+    ]
+  },
+  {
+    "id": "pearl-scrub",
+    "title": "扇贝洗澡",
+    "subtitle": "Pearl Scrub",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/pearl-scrub-web/",
+    "accent": "#ff736b",
+    "description": "海边澡堂里，泡沫中的珍珠偷偷长了腿。顺着黄刷洗一遍，它会飞进皂盒。倒过来刷，看看谁能勾住贝唇。",
+    "highlights": [
+      "八条短腿",
+      "转刷偏航",
+      "扇贝水炮"
+    ],
+    "controls": "拖珍珠在黄刷上往下或往上刷，放回红贝口。拖背景旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pearl-scrub-0.jpg",
+        "caption": "海边搪瓷澡堂"
+      },
+      {
+        "src": "assets/covers/pearl-scrub-1.jpg",
+        "caption": "短腿勾住贝唇，爬上池沿"
+      }
+    ]
+  },
+  {
+    "id": "bladder-metro",
+    "title": "峡谷挤地铁",
+    "subtitle": "Canyon Metro",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/bladder-metro-web/",
+    "accent": "#faad35",
+    "description": "在红岩峡谷给三节软鼓鼓的小地铁打气。挤出一条缝，让蜗牛快递员爬过去，或把整节车厢顶上高站台。",
+    "highlights": [
+      "充气车厢",
+      "蜗牛快递员",
+      "峡谷高架"
+    ],
+    "controls": "上下拖车顶红气嘴充放气，可同时拖两侧。拖空白处转动，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/bladder-metro-0.jpg",
+        "caption": "红岩高架上的早班车"
+      },
+      {
+        "src": "assets/covers/bladder-metro-1.jpg",
+        "caption": "中车被挤出谷口"
+      }
+    ]
+  },
+  {
+    "id": "gyro-den",
+    "title": "陀螺鼠宅",
+    "subtitle": "Gyro Den",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/gyro-den-web/",
+    "accent": "#28bcb2",
+    "description": "在青纹石盘上轻推彩漆陀螺，看它们绕弧借力。压低视线，找找藏在腹舱里跑圈的小鼠。",
+    "highlights": [
+      "弧线碰撞",
+      "接力续转",
+      "小鼠搬家"
+    ],
+    "controls": "拖动陀螺松手推出，拖得越远力越大。拖空白转动视角，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/gyro-den-0.jpg",
+        "caption": "纹石盘上的三座鼠宅"
+      },
+      {
+        "src": "assets/covers/gyro-den-1.jpg",
+        "caption": "镂空腹舱里的小跑手"
+      }
+    ]
+  },
+  {
+    "id": "soap-skaters",
+    "title": "一滴皂水塘",
+    "subtitle": "Summer Pond",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/soap-skaters-web/",
+    "accent": "#28bebe",
+    "description": "往睡莲间滴一滴皂液，看花岛散开、水黾划动长腿，再潜到水膜下追一群小鱼。",
+    "highlights": [
+      "花瓣漂流",
+      "水黾脚窝",
+      "水下追逐"
+    ],
+    "controls": "拖红滴管到水面松手，拖空白处旋转，滚轮或双指缩放。点潜水看水下，复位后换个落点。",
+    "screenshots": [
+      {
+        "src": "assets/covers/soap-skaters-0.jpg",
+        "caption": "围着花岛的水黾"
+      },
+      {
+        "src": "assets/covers/soap-skaters-1.jpg",
+        "caption": "一滴皂液推开整圈花瓣"
+      }
+    ]
+  },
+  {
+    "id": "fox-sounding",
+    "title": "听雪狐",
+    "subtitle": "Fox Sounding",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/fox-sounding-web/",
+    "accent": "#ee6627",
+    "description": "雪下有细小的窸窣声。按一按红狐面前的雪脊，绕到背面，看田鼠怎样穿过粮道和育儿窝。",
+    "controls": "点按或长按雪面，拖动旋转，滚轮或双指缩放，复位重玩。",
+    "highlights": [
+      "循声扑雪",
+      "双层鼠道",
+      "雪兔探头"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/covers/fox-sounding-0.jpg",
+        "caption": "红狐侧耳听雪"
+      },
+      {
+        "src": "assets/covers/fox-sounding-1.jpg",
+        "caption": "松雪里的大尾巴"
+      }
+    ]
   }
 ]
