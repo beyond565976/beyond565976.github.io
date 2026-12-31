@@ -7417,5 +7417,275 @@
         "caption": "左边的伙伴伸长脖子咬住了尾巴"
       }
     ]
+  },
+  {
+    "id": "leash-plaza",
+    "title": "遛狗打结",
+    "subtitle": "Leash Plaza",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/leash-plaza-web/",
+    "accent": "#247a76",
+    "description": "橘子港的遛狗人只有一只手，三条彩绳却各有各的主意。绕紧灯柱，鸽群就来偷吃。贴着椅脚折返，试试能不能兜住滚过的橘子。",
+    "highlights": [
+      "绕柱收绳",
+      "低绳截橘",
+      "俯看足迹"
+    ],
+    "controls": "拖金色手环牵狗，原路折返松绳。拖空地转视角，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/leash-plaza-0.jpg",
+        "caption": "橘子港，三条彩绳刚系好"
+      },
+      {
+        "src": "assets/covers/leash-plaza-1.jpg",
+        "caption": "三只小狗围住椅脚旁的橘子"
+      }
+    ]
+  },
+  {
+    "id": "tofu-jet",
+    "title": "豆腐码头",
+    "subtitle": "Tofu Jet",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/tofu-jet-web/",
+    "accent": "#e95737",
+    "description": "筷尖在嫩豆腐上戳个洞，让锅底的泡泡托起葱圈艇。斜着下筷，整块豆腐就成了会打转的码头。",
+    "highlights": [
+      "穿孔喷流",
+      "葱圈帆船",
+      "锅底探泡"
+    ],
+    "controls": "点豆腐直穿，按住拖偏再松手斜穿。拖空白处环看，滚轮或双指缩放。右上角重新开锅。",
+    "screenshots": [
+      {
+        "src": "assets/covers/tofu-jet-0.jpg",
+        "caption": "四艘葱圈艇，在清汤里等船靠岸"
+      },
+      {
+        "src": "assets/covers/tofu-jet-1.jpg",
+        "caption": "泡柱把小船送上嫩豆腐"
+      }
+    ]
+  },
+  {
+    "id": "orchid-ambush",
+    "title": "兰花开饭",
+    "subtitle": "Orchid Ambush",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/orchid-ambush-web/",
+    "accent": "#ee87a1",
+    "description": "温室里有一朵会洗脸的兰花。用金梨引小蝇靠近它，看看一双折刀和一滴露水，谁先惊动叶下的蚁队。",
+    "highlights": [
+      "金梨引蝇",
+      "螳螂合围",
+      "卷叶弹水"
+    ],
+    "controls": "拖住梨梗或梨身，上抬送蝇，贴低走叶背。划空处绕看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/orchid-ambush-0.jpg",
+        "caption": "花瓣在洗脸"
+      },
+      {
+        "src": "assets/covers/orchid-ambush-1.jpg",
+        "caption": "合围的一瞬"
+      }
+    ]
+  },
+  {
+    "id": "kappa-wax",
+    "title": "河童打蜡",
+    "subtitle": "Lotus Baths",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/kappa-wax-web/",
+    "accent": "#58cfc2",
+    "description": "四只小河童顶着荷叶端盆过弯。用黄蜡在青瓷池边画出长带或短斑，看谁能稳住木屐，谁会连盆滑进汤池。",
+    "highlights": [
+      "弧岸打蜡",
+      "木屐打滑",
+      "连环落水"
+    ],
+    "controls": "拖黄蜡或直接擦石岸，点放行。拖空处环看，滚轮或双指缩放，冲洗重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/kappa-wax-0.jpg",
+        "caption": "莲叶汤的运水队"
+      },
+      {
+        "src": "assets/covers/kappa-wax-1.jpg",
+        "caption": "弧岸急刹"
+      }
+    ]
+  },
+  {
+    "id": "millet-parasol",
+    "title": "米仓野餐",
+    "subtitle": "Millet Parasol",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/millet-parasol-web/",
+    "accent": "#d9472f",
+    "description": "两只田鼠把餐布铺在米丘顶上。留条小缝，让它们沿木梯爬上横梁，或一把拉开闸门，看看红伞会滑到哪儿。",
+    "highlights": [
+      "米丘滑坡",
+      "木梯逃生",
+      "收闸救餐篮"
+    ],
+    "controls": "向右拖仓底红柄开闸，往左推回。拖空处环看，滚轮或双指缩放，右上可切换机位或重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/millet-parasol-0.jpg",
+        "caption": "红伞下的米丘野餐"
+      },
+      {
+        "src": "assets/covers/millet-parasol-1.jpg",
+        "caption": "田鼠抱着饭团，守着一篮果子"
+      }
+    ]
+  },
+  {
+    "id": "vine-chair",
+    "title": "豆藤抢椅",
+    "subtitle": "Vine & Chair",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/vine-chair-web/",
+    "accent": "#ed493b",
+    "description": "两支豆藤绕过木桶，追着一把小红椅。把椅腿递给藤梢，或让它们扑个空，看看母鸡会去哪里乘凉。",
+    "highlights": [
+      "双藤探路",
+      "绕腿抬椅",
+      "叶下乘凉"
+    ],
+    "controls": "拖红椅迎接或避开藤梢，拖空地旋转，滚轮或双指缩放。再种一次可重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/vine-chair-0.jpg",
+        "caption": "午后小院，两支豆藤绕桶探头"
+      },
+      {
+        "src": "assets/covers/vine-chair-1.jpg",
+        "caption": "红椅升起，母鸡来乘凉"
+      }
+    ]
+  },
+  {
+    "id": "spring-attic",
+    "title": "弹簧下楼",
+    "subtitle": "Spring Attic",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/spring-attic-web/",
+    "accent": "#ef9066",
+    "description": "斜阳照进阁楼，推一把彩虹弹簧，看它翻过五阶木梯。虎斑猫等在梯脚，踏板下还藏着五只小蝙蝠。",
+    "highlights": [
+      "彩虹弹簧",
+      "倒挂蝙蝠",
+      "虎斑猫探头"
+    ],
+    "controls": "拖动顶圈再松手。短推逐阶翻，长推能越阶。拖空白处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/spring-attic-0.jpg",
+        "caption": "阁楼里的彩虹"
+      },
+      {
+        "src": "assets/covers/spring-attic-1.jpg",
+        "caption": "惊醒了整串蝙蝠"
+      }
+    ]
+  },
+  {
+    "id": "burr-donkey",
+    "title": "驴背星图",
+    "subtitle": "Stars in the Brambles",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/burr-donkey-web/",
+    "accent": "#71decf",
+    "description": "暮色漫过天文台。引小黑驴蹭过花丛，把一串星光带走。再挨着矮墙走一趟，看看谁会来追蛾子。",
+    "highlights": [
+      "两侧挂果",
+      "飞蛾逐光",
+      "墙上壁虎"
+    ],
+    "controls": "点地或拖胡萝卜引驴，贴花丛挂果，擦墙落果。拖空处旋转，滚轮或双指缩放，右上角重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/burr-donkey-0.jpg",
+        "caption": "天文台外的星光刺果"
+      },
+      {
+        "src": "assets/covers/burr-donkey-1.jpg",
+        "caption": "随驴而来的飞蛾"
+      }
+    ]
+  },
+  {
+    "id": "bamboo-plume",
+    "title": "蒸笼藏客",
+    "subtitle": "Bamboo Plume",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/bamboo-plume-web/",
+    "accent": "#3ba797",
+    "description": "转动青竹屉，让白汽托起编盖，或把热气送进卷叶，看看谁会从屉缝里跳出来。",
+    "highlights": [
+      "半孔偏吹",
+      "荷叶展卷",
+      "兔包出笼"
+    ],
+    "controls": "左右拖青色中屉调孔，拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/bamboo-plume-0.jpg",
+        "caption": "竹屉小灶"
+      },
+      {
+        "src": "assets/covers/bamboo-plume-1.jpg",
+        "caption": "荷叶上的客人"
+      }
+    ]
+  },
+  {
+    "id": "chalk-palms",
+    "title": "石膏换岗",
+    "subtitle": "Chalk Palms",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/chalk-palms-web/",
+    "accent": "#f77757",
+    "description": "雕塑课下课了。给白石膏像装上一只手，看小手捧走粉笔，或让隔壁的歌手口吐鲜花。",
+    "highlights": [
+      "方榫换腕",
+      "掌心滚笔",
+      "小手画花"
+    ],
+    "controls": "拖白手到金色腕口，上下拖掌调角度，点红袋再落笔。拖空处绕看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/chalk-palms-0.jpg",
+        "caption": "下课后的石膏教室"
+      },
+      {
+        "src": "assets/covers/chalk-palms-1.jpg",
+        "caption": "高腕扫袋，歌手开花"
+      }
+    ]
   }
 ]
