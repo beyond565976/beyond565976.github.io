@@ -8497,5 +8497,279 @@
         "caption": "鼓起来的河豚"
       }
     ]
+  },
+  {
+    "id": "lash-strip",
+    "title": "睫毛降落场",
+    "subtitle": "Lash Strip",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/lash-strip-web/",
+    "accent": "#31bcb1",
+    "description": "一架红色双翼机停在巨人的睫毛上。捻拢轮轴下的两束毛，或在尾翼旁打个叉，看看下一次眨眼会把它送到哪儿。",
+    "highlights": [
+      "卷翘跑道",
+      "眨眼翻飞",
+      "草原午睡"
+    ],
+    "controls": "横拖金环改变轮轴支撑，交叉青珠夹住机尾。拖空白绕看，滚轮或双指缩放，点复位重试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/lash-strip-0.jpg",
+        "caption": "巨人的午睡跑道"
+      },
+      {
+        "src": "assets/covers/lash-strip-1.jpg",
+        "caption": "睫毛上的双翼机"
+      }
+    ]
+  },
+  {
+    "id": "ferric-mane",
+    "title": "磁砂狮鬃",
+    "subtitle": "Ferric Mane",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/ferric-mane-web/",
+    "accent": "#36aabc",
+    "description": "白盐原上的卧狮由黑铁砂凝成。将磁石举过狮顶，看看谁从腹下穿过。沿尾巴把砂拖远，再回头数数巢里的蛋。",
+    "highlights": [
+      "磁砂流转",
+      "驼队穿腹",
+      "沿堤偷蛋"
+    ],
+    "controls": "拖红磁石到狮顶或贴地拉向尾外。拖空白绕看，滚轮或双指缩放，点复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/ferric-mane-0.jpg",
+        "caption": "盐原上的磁砂巨狮"
+      },
+      {
+        "src": "assets/covers/ferric-mane-1.jpg",
+        "caption": "鬃冠下的商路"
+      },
+      {
+        "src": "assets/covers/ferric-mane-2.jpg",
+        "caption": "狐狸趁着尾堤偷蛋"
+      }
+    ]
+  },
+  {
+    "id": "shard-parade",
+    "title": "碎瓮画民",
+    "subtitle": "Shard Parade",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/shard-parade-web/",
+    "accent": "#1a9b99",
+    "description": "画民在陶瓮断口前收住了脚。嵌回河纹片，让画船渡兵、群鹿饮水。转半圈再试，看看谁会被跃出瓮口的鱼引来。",
+    "highlights": [
+      "双面陶绘",
+      "接河渡兵",
+      "逆流引狐"
+    ],
+    "controls": "轻点河纹片转半圈，拖到金边裂口嵌入。点已嵌的陶片取下。拖空白绕看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/shard-parade-0.jpg",
+        "caption": "裂口前的画民与内壁鹿群"
+      },
+      {
+        "src": "assets/covers/shard-parade-1.jpg",
+        "caption": "倒嵌河纹片，画鱼跃出瓮沿"
+      }
+    ]
+  },
+  {
+    "id": "stamp-flock",
+    "title": "邮票迁徙季",
+    "subtitle": "Stamp Flock",
+    "category": "3D 互动沙盒",
+    "date": "2027",
+    "badge": "试玩 Demo",
+    "accent": "#e14336",
+    "url": "https://beyond565976.github.io/stamp-flock-web/",
+    "description": "长着纸翅膀的信封掠过绒花草地。刷一点胶，让它们牵手飞过红邮筒，或带走一身蒲公英。",
+    "controls": "点涂或拖刷翼尖和信腹，拖空白绕看，滚轮或双指缩放，右上角复位。",
+    "highlights": [
+      "纸翼相粘",
+      "绒花堵信",
+      "筒顶蜥蜴"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/covers/stamp-flock-0.jpg",
+        "caption": "红邮筒上空的迁徙季"
+      },
+      {
+        "src": "assets/covers/stamp-flock-1.jpg",
+        "caption": "绒花塞满投信口"
+      }
+    ]
+  },
+  {
+    "id": "shepherd-ripple",
+    "title": "小月牧环",
+    "subtitle": "Shepherd Ripple",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/shepherd-ripple-web/",
+    "accent": "#ffc476",
+    "description": "在巨行星腰间拖动金色小月，看领艇循着冰浪前行。把小月高高抬起，松手让它穿过冰环，看看哪里的矿工会搬家。",
+    "highlights": [
+      "逐粒冰潮",
+      "领艇逐浪",
+      "矿村迁居"
+    ],
+    "controls": "从小月向左拖入内圈，向上抬高后松手穿环。拖空白绕看，滚轮或双指缩放，点复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/shepherd-ripple-0.jpg",
+        "caption": "冰环上的领艇和矿村"
+      },
+      {
+        "src": "assets/covers/shepherd-ripple-1.jpg",
+        "caption": "小月穿环激起冰浪"
+      }
+    ]
+  },
+  {
+    "id": "cormorant-cradle",
+    "title": "借个鱼篓",
+    "subtitle": "Cormorant Cradle",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/cormorant-cradle-web/",
+    "accent": "#38bdb9",
+    "description": "借一只开底的竹篓，接住鸬鹚嘴边的长鱼。换个托点，看谁能先碰到鱼，是船底的鱼苗，还是船头那只猫？",
+    "highlights": [
+      "托鱼翻身",
+      "竹篓过鱼",
+      "船底鱼群"
+    ],
+    "controls": "上拖橙色下巴或鱼尾，松手落鱼。拖空白绕看，滚轮或双指缩放，复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/cormorant-cradle-0.jpg",
+        "caption": "橙喉囊旁的鱼尾"
+      },
+      {
+        "src": "assets/covers/cormorant-cradle-1.jpg",
+        "caption": "船头伸来的猫爪"
+      }
+    ]
+  },
+  {
+    "id": "bobbin-pocket",
+    "title": "缝纫机走线",
+    "subtitle": "Bobbin Pocket",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/bobbin-pocket-web/",
+    "accent": "#177973",
+    "description": "转动老缝纫机的张力轮，推移针距滑块。看花布隆起推走线轴，或让底线织成一只兜。",
+    "highlights": [
+      "机械走针",
+      "抽褶坡道",
+      "底线网兜"
+    ],
+    "controls": "左右拖红色张力轮和针距滑块，拖空白绕看，滚轮或双指缩放，点复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/bobbin-pocket-0.jpg",
+        "caption": "裁缝桌上的老机器"
+      },
+      {
+        "src": "assets/covers/bobbin-pocket-1.jpg",
+        "caption": "垂下的线兜与花布卷"
+      }
+    ]
+  },
+  {
+    "id": "floss-gantry",
+    "title": "龙须糖厂",
+    "subtitle": "Floss Gantry",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/floss-gantry-web/",
+    "accent": "#ff8791",
+    "description": "海盐岛的糖匠小猪正在踩糖。把糖头绕过对钩，一层层卷入空气，或把整条糖拉到地面，看看谁来偷吃。",
+    "highlights": [
+      "往返折糖",
+      "糖粉蚁气廊",
+      "野熊偷糖"
+    ],
+    "controls": "拖动金圈糖头越过左钩，再返回右钩。下拉绳身增加垂度，拖空白绕看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/floss-gantry-0.jpg",
+        "caption": "海盐岛上的糖匠"
+      },
+      {
+        "src": "assets/covers/floss-gantry-1.jpg",
+        "caption": "八股糖丝和糖粉蚁"
+      }
+    ]
+  },
+  {
+    "id": "pucker-peaks",
+    "title": "接吻的山峰",
+    "subtitle": "Pucker Peaks",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/pucker-peaks-web/",
+    "accent": "#e94d65",
+    "description": "两座山隔着云谷吹口哨。捏起红唇把金果送到巢里，或沿山坡弹给追着果核跑的小羊。",
+    "highlights": [
+      "捏唇抛射",
+      "雏鸟剥果",
+      "山羊撞盐花"
+    ],
+    "controls": "拖红唇调弧线，斜拖改变方向，松手吐核。拖空白绕看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pucker-peaks-0.jpg",
+        "caption": "云谷两侧的石峰"
+      },
+      {
+        "src": "assets/covers/pucker-peaks-1.jpg",
+        "caption": "追着金果撞碎盐花"
+      }
+    ]
+  },
+  {
+    "id": "pitfall-pine",
+    "title": "蚁狮沙漏",
+    "subtitle": "Pitfall Pine",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/pitfall-pine-web/",
+    "accent": "#ffc46e",
+    "description": "在岩檐下倒一捧砂，追着蚂蚁绕过落石。横架松针，看看甲虫能不能赶在针脚被掏空前过桥。",
+    "highlights": [
+      "沙坡回落",
+      "松针搭桥",
+      "岩背暗道"
+    ],
+    "controls": "选粗砂、细沙或松针，点坑面或拖到落点松手。拖空白绕看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/pitfall-pine-0.jpg",
+        "caption": "守在坑心的蚁狮"
+      },
+      {
+        "src": "assets/covers/pitfall-pine-1.jpg",
+        "caption": "横架松针"
+      }
+    ]
   }
 ]
