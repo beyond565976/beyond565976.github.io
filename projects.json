@@ -9041,5 +9041,275 @@
         "caption": "奶奶捎来的橘子"
       }
     ]
+  },
+  {
+    "id": "slit-express",
+    "title": "末班车合影",
+    "subtitle": "Slit Express",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/slit-express-web/",
+    "accent": "#ffc47e",
+    "description": "跟着雨夜的末班车拉动相纸，拼出一张熟睡的脸。车厢交接时往回推，让下一扇窗叠进上一扇窗。",
+    "highlights": [
+      "狭缝摄影",
+      "反向重曝",
+      "雨夜高架"
+    ],
+    "controls": "按住相纸向右跟车拖动，松开定格。反拖重曝，点换相纸回到车厢接缝。拖空白处旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/slit-express-0.jpg",
+        "caption": "高架桥下的长窗"
+      },
+      {
+        "src": "assets/covers/slit-express-1.jpg",
+        "caption": "趁他打盹，印下整节车厢"
+      }
+    ]
+  },
+  {
+    "id": "celadon-fins",
+    "title": "瓷原开片",
+    "subtitle": "Celadon Fins",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/celadon-fins-web/",
+    "accent": "#85d6bf",
+    "description": "一盘青釉，八尾金鱼。点冷盘心或盘沿，听一声细响，看新裂撞上旧纹，给金鱼分出另一片水域。",
+    "highlights": [
+      "青釉开片",
+      "裂纹截停",
+      "釉下游鱼"
+    ],
+    "controls": "轻点盘面开片，拖动侧看，滚轮或双指缩放。复位后交换点按次序。",
+    "screenshots": [
+      {
+        "src": "assets/covers/celadon-fins-0.jpg",
+        "caption": "青釉初凉，金尾游过刻莲"
+      },
+      {
+        "src": "assets/covers/celadon-fins-1.jpg",
+        "caption": "盘沿先冷，旧纹围出小池"
+      }
+    ]
+  },
+  {
+    "id": "puppet-loop",
+    "title": "三代提线偶",
+    "subtitle": "Puppet Loop",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/puppet-loop-web/",
+    "accent": "#f0b461",
+    "description": "大偶牵中偶，中偶牵小偶，谁又牵着大偶？拽一只手，压一顶王冠，绕到幕后追一追那根金线。",
+    "highlights": [
+      "木偶小剧场",
+      "闭环牵引",
+      "幕后回线"
+    ],
+    "controls": "下拽小偶的手或按低大偶的头。拖空白旋转，滚轮或双指缩放，复位可重试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/puppet-loop-0.jpg",
+        "caption": "开场前三个瞌睡虫"
+      },
+      {
+        "src": "assets/covers/puppet-loop-1.jpg",
+        "caption": "一根金线牵动整座戏台"
+      }
+    ]
+  },
+  {
+    "id": "uphill-inn",
+    "title": "上坡酒桶",
+    "subtitle": "Uphill Inn",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/uphill-inn-web/",
+    "accent": "#bd85ca",
+    "description": "葡萄坡上，一间会滚的酒馆。撑开金轨让它逆坡而上，捏拢轨道看看藏在桶底的酒窖。",
+    "highlights": [
+      "双锥滚动",
+      "葡萄酒窖",
+      "半坡平衡"
+    ],
+    "controls": "拖金色轨头或双指开合调宽窄，拖铜轮调坡度。拖空处旋转，滚轮或在空处双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/uphill-inn-0.jpg",
+        "caption": "葡萄园里的滚动酒馆"
+      },
+      {
+        "src": "assets/covers/uphill-inn-1.jpg",
+        "caption": "金轨收拢，酒窖开门"
+      }
+    ]
+  },
+  {
+    "id": "burrow-cast",
+    "title": "给地洞灌个像",
+    "subtitle": "Burrow Cast",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/burrow-cast-web/",
+    "accent": "#ed8352",
+    "description": "把铜管插进红砂井，趁白浆结壳前换一层。提起管子，看看地下藏着鹿角还是一串印着小爪子的葫芦。",
+    "highlights": [
+      "两层五岔",
+      "窄颈结壳",
+      "提模看爪印"
+    ],
+    "controls": "上下拖动铜管，按住灌浆，松手后提模。拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/burrow-cast-0.jpg",
+        "caption": "红砂井的五条岔道"
+      },
+      {
+        "src": "assets/covers/burrow-cast-1.jpg",
+        "caption": "从深室提出的爪印"
+      }
+    ]
+  },
+  {
+    "id": "neck-cinema",
+    "title": "长颈鹿打听事",
+    "subtitle": "Star Bay Cinema",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/neck-cinema-web/",
+    "accent": "#ffbf64",
+    "description": "星湾的露天影院开场了。挪一挪前排的耳朵，看看谁会从放映窗探出头，又是谁把鲸鱼挡住了。",
+    "highlights": [
+      "三排五只鹿",
+      "视线避让",
+      "光影穿隙"
+    ],
+    "controls": "拖鹿头左右探或压低，拖空白转动，滚轮或双指缩放，复位重试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/neck-cinema-0.jpg",
+        "caption": "星湾露天影院开场"
+      },
+      {
+        "src": "assets/covers/neck-cinema-1.jpg",
+        "caption": "绕过前排的耳朵"
+      }
+    ]
+  },
+  {
+    "id": "vortex-reef",
+    "title": "火山套圈",
+    "subtitle": "Vortex Reef",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/vortex-reef-web/",
+    "accent": "#fa6644",
+    "description": "轻拍朱红火山，让飞鱼随涡环跃出海面。给后圈加把劲穿过前圈，或让两口相对，撞出一圈小旋涡。",
+    "highlights": [
+      "蓄力追圈",
+      "迎撞碎环",
+      "飞鱼逐浪"
+    ],
+    "controls": "拍山腹吐圈，长按松手加力。拖动火山口改方向，拖海面旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/vortex-reef-0.jpg",
+        "caption": "朱砂群岛上的飞鱼"
+      },
+      {
+        "src": "assets/covers/vortex-reef-1.jpg",
+        "caption": "两股烟圈迎面绽开"
+      }
+    ]
+  },
+  {
+    "id": "twist-wyrm",
+    "title": "气球龙拧节",
+    "subtitle": "Twist Wyrm",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/twist-wyrm-web/",
+    "accent": "#f5345d",
+    "description": "云端双塔间睡着一条气球龙。拧紧尾巴送小乘客上塔，或者让龙低头，用尾巴抱住另一座塔。",
+    "highlights": [
+      "绕圈拧节",
+      "气量守恒",
+      "双塔环游"
+    ],
+    "controls": "按住金色旋纹画两圈封住气节，拖空白处环视，滚轮或双指缩放。复位后试试先拧另一节。",
+    "screenshots": [
+      {
+        "src": "assets/covers/twist-wyrm-0.jpg",
+        "caption": "双塔间打盹的气球龙"
+      },
+      {
+        "src": "assets/covers/twist-wyrm-1.jpg",
+        "caption": "拧紧尾节，送乘客上塔"
+      }
+    ]
+  },
+  {
+    "id": "bog-boots",
+    "title": "泥潭丢靴子",
+    "subtitle": "Bog Boots",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/bog-boots-web/",
+    "accent": "#ff902f",
+    "description": "在雨林伐木场拔一只越陷越深的大胶靴。猛提靴口，泥点能飞多高？试着从鞋尖放气，留下一汪带底纹的水。",
+    "highlights": [
+      "弹性靴筒",
+      "泥下气泡",
+      "积水鞋印"
+    ],
+    "controls": "向上拉前靴靴口，或把鞋尖向外掰住。拖空白旋转，滚轮或双指缩放，潜到泥下看鞋底。",
+    "screenshots": [
+      {
+        "src": "assets/covers/bog-boots-0.jpg",
+        "caption": "雨林里的橙胶靴"
+      },
+      {
+        "src": "assets/covers/bog-boots-1.jpg",
+        "caption": "沿鞋底进气"
+      }
+    ]
+  },
+  {
+    "id": "prairie-pull",
+    "title": "抽走草原",
+    "subtitle": "Prairie Pull",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/prairie-pull-web/",
+    "accent": "#54c697",
+    "description": "驼铃经过金线绣成的路，草原下面藏着海。慢慢拉，看驼队翻过桌沿。猛地一抽，谁还留在海上？",
+    "highlights": [
+      "绒毯垂挂",
+      "惯性滑移",
+      "水面涟漪"
+    ],
+    "controls": "捏住布角金环向右下拖动，改变速度和方向。拖空白旋转，滚轮或双指缩放，复位再试。",
+    "screenshots": [
+      {
+        "src": "assets/covers/prairie-pull-0.jpg",
+        "caption": "金线上的驼队"
+      },
+      {
+        "src": "assets/covers/prairie-pull-1.jpg",
+        "caption": "绒毯下的旧海"
+      }
+    ]
   }
 ]
