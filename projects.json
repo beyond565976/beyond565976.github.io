@@ -8771,5 +8771,275 @@
         "caption": "横架松针"
       }
     ]
+  },
+  {
+    "id": "tile-wyrm",
+    "title": "不服帖的地砖",
+    "subtitle": "Tile Wyrm",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/tile-wyrm-web/",
+    "accent": "#1da3b4",
+    "description": "云岫浴场的瓷龙把吞下的花砖铺回山道。给它喂一块水纹砖，看看送巾客能滑多远，再用粗纹砖把他接住。",
+    "highlights": [
+      "龙腹传砖",
+      "混铺山坡",
+      "木屐递巾"
+    ],
+    "controls": "把下方砖片拖到龙嘴前的金框。拖空白旋转，滚轮或双指缩放，点右上角复位。",
+    "screenshots": [
+      {
+        "src": "assets/covers/tile-wyrm-0.jpg",
+        "caption": "云岫浴场 · 瓷龙待食"
+      },
+      {
+        "src": "assets/covers/tile-wyrm-1.jpg",
+        "caption": "陡坡换砖，池畔递巾"
+      }
+    ]
+  },
+  {
+    "id": "denim-trench",
+    "title": "牛仔裤海沟",
+    "subtitle": "Denim Trench",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/denim-trench-web/",
+    "accent": "#38bdbb",
+    "description": "一条旧牛仔裤在珊瑚间倒悬。捻起条纹袋底，看星币沿翻边滚落，或留一道褶给吸盘鱼，看看藻斑下面藏着什么。",
+    "highlights": [
+      "翻折布袋",
+      "鳐鱼惊游",
+      "吸盘鱼觅食"
+    ],
+    "controls": "单指或两指捏住红布耳往上提，横移可压低一侧。拖空白绕看，滚轮或双指缩放，右上角复位。",
+    "screenshots": [
+      {
+        "src": "assets/covers/denim-trench-0.jpg",
+        "caption": "裤耳、星币与鳐鱼"
+      },
+      {
+        "src": "assets/covers/denim-trench-1.jpg",
+        "caption": "翻开里布，吸盘鱼清出铜扣"
+      }
+    ]
+  },
+  {
+    "id": "film-waist",
+    "title": "皂膜腰桥",
+    "subtitle": "Film Waist",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/film-waist-web/",
+    "accent": "#78dccf",
+    "description": "睡莲池上，水黾在虹彩皂膜上踩拍，飞蛾在膜里起舞。拉开珐琅环，让它们分台演出，或扯开一道空隙邀它们合舞。",
+    "highlights": [
+      "虹彩薄膜",
+      "水黾溜冰",
+      "双镜蛾舞"
+    ],
+    "controls": "左右拖红环拉伸，上下拖动倾斜。拖空白绕看，滚轮或双指缩放，点复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/film-waist-0.jpg",
+        "caption": "水黾在虹彩斜坡上踩拍"
+      },
+      {
+        "src": "assets/covers/film-waist-1.jpg",
+        "caption": "两面圆镜之间的飞蛾合舞"
+      }
+    ]
+  },
+  {
+    "id": "baleen-gate",
+    "title": "鲸口理发师",
+    "subtitle": "Baleen Gate",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/baleen-gate-web/",
+    "accent": "#52cfd5",
+    "description": "给冰海里的露脊鲸梳一梳鲸须。磷虾从两侧漏出，海雀追着红绸俯冲。再撑开嘴角，看看藏在后面的银鱼往哪儿逃。",
+    "highlights": [
+      "鲸须过筛",
+      "海雀潜猎",
+      "须后鱼群"
+    ],
+    "controls": "拖动金夹，向下夹拢、向上撑开、左右移位。拖空白绕看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/baleen-gate-0.jpg",
+        "caption": "浮冰下的宽夹"
+      },
+      {
+        "src": "assets/covers/baleen-gate-1.jpg",
+        "caption": "鲸须间的红虾"
+      }
+    ]
+  },
+  {
+    "id": "sunflower-seats",
+    "title": "向日葵看台",
+    "subtitle": "Sunflower Seats",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "accent": "#ffbb25",
+    "url": "https://beyond565976.github.io/sunflower-seats-web/",
+    "description": "金色飞艇掠过跑道，向日葵跟着转脸。拔掉座下的瓜子，送观众滑下花茎，或给卖汽水的小贩让出一条路。",
+    "highlights": [
+      "绕背拔籽",
+      "花茎滑道",
+      "汽水小贩"
+    ],
+    "controls": "点按或连拖座位上的瓜子，拖空白绕看，滚轮或双指缩放，复位重玩。",
+    "screenshots": [
+      {
+        "src": "assets/covers/sunflower-seats-0.jpg",
+        "caption": "飞艇下的满座花盘"
+      },
+      {
+        "src": "assets/covers/sunflower-seats-1.jpg",
+        "caption": "花萼里的条纹瓜子"
+      }
+    ]
+  },
+  {
+    "id": "clay-milliners",
+    "title": "泥脸帽匠",
+    "subtitle": "Clay Milliners",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/clay-milliners-web/",
+    "accent": "#df6847",
+    "description": "把窑顶的红泥慢慢推过几条槽，看眼镜匠爬梯给长鼻子试镜。戳圆窝，猜哪顶帽子会先滚下山？",
+    "highlights": [
+      "掌推塑鼻",
+      "圆窝送泥",
+      "翻看窑背"
+    ],
+    "controls": "横推长槽、连戳圆窝，拖空白绕看，滚轮或双指缩放，右上角复位。",
+    "screenshots": [
+      {
+        "src": "assets/covers/clay-milliners-0.jpg",
+        "caption": "陶山小窑开工"
+      },
+      {
+        "src": "assets/covers/clay-milliners-1.jpg",
+        "caption": "给长鼻子配眼镜"
+      }
+    ]
+  },
+  {
+    "id": "plait-villages",
+    "title": "巨人编辫",
+    "subtitle": "Villages in a Braid",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/plait-villages-web/",
+    "accent": "#51c3c7",
+    "description": "巨人睡着了。拖动发间的金环，让鸟村、蜂村和鼠村的窗挨到一起，看看谁会沿着辫子来串门。",
+    "highlights": [
+      "三股编发",
+      "借蜡封窗",
+      "发梢花园"
+    ],
+    "controls": "拖外股跨过中股，松一段可重编。拖空白绕看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/plait-villages-0.jpg",
+        "caption": "三村随呼吸轻轻晃荡"
+      },
+      {
+        "src": "assets/covers/plait-villages-1.jpg",
+        "caption": "采蜜归来，花开满发梢"
+      }
+    ]
+  },
+  {
+    "id": "silk-intruder",
+    "title": "蛛网门铃",
+    "subtitle": "Silk Intruder",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/silk-intruder-web/",
+    "accent": "#9fe3ff",
+    "description": "在晨雾峡口拨响露珠蛛网。胖蜘蛛循声离开时，背后的小偷蛛就会动手。连拨两根丝，看看谁会改道。",
+    "highlights": [
+      "循振寻源",
+      "网背偷茧",
+      "落露唤蛙"
+    ],
+    "controls": "拉动丝线后松手，拖空白绕看，滚轮或双指缩放，右上角复位。",
+    "screenshots": [
+      {
+        "src": "assets/covers/silk-intruder-0.jpg",
+        "caption": "晨露挂满峡口"
+      },
+      {
+        "src": "assets/covers/silk-intruder-1.jpg",
+        "caption": "门铃响了"
+      }
+    ]
+  },
+  {
+    "id": "spin-cycle",
+    "title": "洗衣机出走",
+    "subtitle": "Spin Cycle",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/spin-cycle-web/",
+    "accent": "#67d2c2",
+    "description": "塞入一团厚毯，让洗衣机一路蹦向粉盒。再把衣物抖散，绕到背后，看袜子穿过弯弯的排水管。",
+    "highlights": [
+      "偏心滚筒",
+      "喷嚏店猫",
+      "透明弯管"
+    ],
+    "controls": "拖衣物到滚筒，左右抖动可铺开。点把手开门，点旋钮调水位，拖空白绕看。",
+    "screenshots": [
+      {
+        "src": "assets/covers/spin-cycle-0.jpg",
+        "caption": "泡沫漫出门封"
+      },
+      {
+        "src": "assets/covers/spin-cycle-1.jpg",
+        "caption": "洗衣粉下雪了"
+      }
+    ]
+  },
+  {
+    "id": "curve-hello",
+    "title": "窗外的远亲",
+    "subtitle": "The Tangerine Loop",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/curve-hello-web/",
+    "accent": "#ed782c",
+    "description": "坐上橙绿小电车，向弯道两边的邻居挥手。跟住奶奶的阳台，看那袋橘子最后落在谁手里。",
+    "highlights": [
+      "内外弯道",
+      "隔窗招手",
+      "抛接橘子"
+    ],
+    "controls": "拖小黄手扫过阳台或跟住奶奶，拖空白绕看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/curve-hello-0.jpg",
+        "caption": "柑橘环线"
+      },
+      {
+        "src": "assets/covers/curve-hello-1.jpg",
+        "caption": "奶奶捎来的橘子"
+      }
+    ]
   }
 ]
