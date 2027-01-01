@@ -8227,5 +8227,275 @@
         "caption": "木猴翘尾，松鼠接果"
       }
     ]
+  },
+  {
+    "id": "knuckle-hamlet",
+    "title": "指尖五户",
+    "subtitle": "Knuckle Hamlet",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/knuckle-hamlet-web/",
+    "accent": "#198980",
+    "description": "五座彩瓦小屋住在木手上。拉弯手指，让孩子踩着阳台串门，或在虎口接住路过的飞艇。",
+    "highlights": [
+      "铜筋联动",
+      "指尖串门",
+      "飞艇停靠"
+    ],
+    "controls": "下拉彩色阳台并按住，松开让木手舒展。拖空白看手背，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/knuckle-hamlet-0.jpg",
+        "caption": "云谷里的五户人家"
+      },
+      {
+        "src": "assets/covers/knuckle-hamlet-1.jpg",
+        "caption": "吊篮停在虎口，乘客走上红台"
+      }
+    ]
+  },
+  {
+    "id": "bootwave",
+    "title": "百脚客车",
+    "subtitle": "Bootwave",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/bootwave-web/",
+    "accent": "#465bb0",
+    "description": "红靴咚咚踏上山茶石阶，茶客正捧着热茶。按住一只靴子，让车背拱起，或替车底的甲虫搭一架便梯。",
+    "highlights": [
+      "靴底踏尘",
+      "坡上滑座",
+      "逃票甲虫"
+    ],
+    "controls": "按住红靴，松手让车身回弹。拖动空处环看，滚轮或双指缩放。点看车底找甲虫。",
+    "screenshots": [
+      {
+        "src": "assets/covers/bootwave-0.jpg",
+        "caption": "山茶线上，红靴齐步"
+      },
+      {
+        "src": "assets/covers/bootwave-1.jpg",
+        "caption": "脊背拱起，茶客滑向车头"
+      }
+    ]
+  },
+  {
+    "id": "tongue-tunnels",
+    "title": "食蚁兽的长桌",
+    "subtitle": "Tongue Tunnels",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/tongue-tunnels-web/",
+    "accent": "#f98395",
+    "description": "红土拱洞里，蚂蚁正推着一车车谷粒。把长舌垂到粮道里试试，或让兵蚁钳住一截，顺势拐进暗仓。",
+    "highlights": [
+      "长舌回卷",
+      "兵蚁咬合",
+      "双层蚁道"
+    ],
+    "controls": "拖粉舌扫过货物，松手收回。拖空处转动，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/tongue-tunnels-0.jpg",
+        "caption": "红土下的长桌"
+      },
+      {
+        "src": "assets/covers/tongue-tunnels-1.jpg",
+        "caption": "长舌卷粮"
+      }
+    ]
+  },
+  {
+    "id": "yawn-platform",
+    "title": "哈欠站台",
+    "subtitle": "Yawn Platform",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/yawn-platform-web/",
+    "accent": "#e95749",
+    "description": "晨班车停稳了。把河马的哈欠送到驾驶室，或拉低检票员的报纸，看看哪几只白鹅会趁机溜过闸。",
+    "highlights": [
+      "隔轨传哈欠",
+      "翻帽打盹",
+      "白鹅过闸"
+    ],
+    "controls": "拖河马鼻尖转头，拉报纸改变遮挡。空白处环绕，双指或滚轮缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/yawn-platform-0.jpg",
+        "caption": "晨班车靠站"
+      },
+      {
+        "src": "assets/covers/yawn-platform-1.jpg",
+        "caption": "检票员打盹了"
+      }
+    ]
+  },
+  {
+    "id": "cactus-clutch",
+    "title": "仙人掌舞池",
+    "subtitle": "Cactus Clutch",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/cactus-clutch-web/",
+    "accent": "#31ad8c",
+    "description": "晚霞里，仙人掌咬着宽棱跳舞。搬动金根换一条传动路线，让小蜥蜴把礼帽递给鼓手。",
+    "highlights": [
+      "抓根移栽",
+      "反向递帽",
+      "三角卡舞"
+    ],
+    "controls": "拖动露出金根的球到空穴，拖空地环看，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/cactus-clutch-0.jpg",
+        "caption": "落日舞池"
+      },
+      {
+        "src": "assets/covers/cactus-clutch-1.jpg",
+        "caption": "蜥蜴乐队"
+      }
+    ]
+  },
+  {
+    "id": "keel-brush",
+    "title": "肚皮入坞",
+    "subtitle": "Keel Brush",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/keel-brush-web/",
+    "accent": "#ed5038",
+    "description": "给刚进坞的小船刷肚皮。斜着刷进龙骨沟，看看蓝蟹会在哪儿开饭。",
+    "highlights": [
+      "斜压入沟",
+      "藤壶伸扇",
+      "蓝蟹觅食"
+    ],
+    "controls": "拖刷筒移动，拖金球调整倾角。拖空白处环绕，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/keel-brush-0.jpg",
+        "caption": "朱红船腹进坞"
+      },
+      {
+        "src": "assets/covers/keel-brush-1.jpg",
+        "caption": "沿中沟开饭"
+      }
+    ]
+  },
+  {
+    "id": "bead-geyser",
+    "title": "珠链喷井",
+    "subtitle": "Bead Geyser",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/bead-geyser-web/",
+    "accent": "#159c9e",
+    "description": "一串金红珠从猫咪釉罐里拱起。挑高白瓷杆把绒球弹进鸡笼，压低它让水轮赶跑小鸭。",
+    "highlights": [
+      "定距珠链",
+      "双路机关",
+      "转动微景"
+    ],
+    "controls": "上下拖动罐口白瓷杆，松手固定角度。拖空白转动，滚轮或双指缩放，复位重来。",
+    "screenshots": [
+      {
+        "src": "assets/covers/bead-geyser-0.jpg",
+        "caption": "釉罐里的金红珠弧"
+      },
+      {
+        "src": "assets/covers/bead-geyser-1.jpg",
+        "caption": "越过近轮的珠链"
+      }
+    ]
+  },
+  {
+    "id": "flamingo-waltz",
+    "title": "火烈鸟婚宴",
+    "subtitle": "Flamingo Waltz",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/flamingo-waltz-web/",
+    "accent": "#fa859b",
+    "description": "金冠领舞在睡莲间踩出水纹，后排隔两拍跟上。试着把队伍绕开，让小企鹅把蛋糕送到对岸。",
+    "highlights": [
+      "水上华尔兹",
+      "延时跟舞",
+      "穿队送糕"
+    ],
+    "controls": "拖金冠火烈鸟领舞，拖空白处转动视角，滚轮或双指缩放。点重新开席复位。",
+    "screenshots": [
+      {
+        "src": "assets/covers/flamingo-waltz-0.jpg",
+        "caption": "水上婚宴开席"
+      },
+      {
+        "src": "assets/covers/flamingo-waltz-1.jpg",
+        "caption": "金冠与荷叶裙"
+      }
+    ]
+  },
+  {
+    "id": "coffee-grip",
+    "title": "咖啡渣吊车",
+    "subtitle": "Coffee Grip",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/coffee-grip-web/",
+    "accent": "#ffac65",
+    "description": "用装满咖啡渣的软袋抱住彩石，越过低槽送进响铃高筐。松手早一点，踏板会把咖啡豆弹过布帘。",
+    "highlights": [
+      "布袋锁形",
+      "铜铃高筐",
+      "弹豆踏板"
+    ],
+    "controls": "拖布袋压过石肩，捏泵后上提、横移，松夹放落。拖空白旋转，双指或滚轮缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/coffee-grip-0.jpg",
+        "caption": "铜管下的咖啡渣布袋"
+      },
+      {
+        "src": "assets/covers/coffee-grip-1.jpg",
+        "caption": "包住石肩，提过低槽"
+      }
+    ]
+  },
+  {
+    "id": "puffer-alley",
+    "title": "河豚牙医街",
+    "subtitle": "Puffer Alley",
+    "category": "3D 互动沙盒",
+    "badge": "试玩 Demo",
+    "date": "2027",
+    "url": "https://beyond565976.github.io/puffer-alley-web/",
+    "accent": "#ffb946",
+    "description": "珊瑚巷的清洁鱼在等一条路。顺着河豚的金刺划出缺口，或搓搓下巴，看哪只背虾先碰上海葵。",
+    "highlights": [
+      "金刺回弹",
+      "海葵刷虾",
+      "绕背观察"
+    ],
+    "controls": "沿背长划压刺，来回短搓下巴鼓身。拖空白旋转，滚轮或双指缩放。",
+    "screenshots": [
+      {
+        "src": "assets/covers/puffer-alley-0.jpg",
+        "caption": "金刺缝里的红虾"
+      },
+      {
+        "src": "assets/covers/puffer-alley-1.jpg",
+        "caption": "鼓起来的河豚"
+      }
+    ]
   }
 ]
